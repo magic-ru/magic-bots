@@ -86,8 +86,12 @@ impl Connection {
         let mut obj = body.as_object().cloned().unwrap_or_default();
         obj.entry("tag")
             .or_insert_with(|| json!(self.tag.to_string()));
-        self.stream
-            .write_all(&pack(kind, &Value::Object(obj), raw)?)?;
+        let frame = pack(kind, &Value::Object(obj), raw)?;
+        if let Err(error) = self.stream.write_all(&frame) {
+            // A partial frame cannot be followed by another valid command.
+            let _ = self.stream.shutdown(Shutdown::Both);
+            return Err(error.into());
+        }
         Ok(())
     }
     pub fn recv(&mut self, timeout: Duration) -> Result<Option<Value>> {
@@ -131,7 +135,7 @@ impl Connection {
             let bs = start + BEGIN.len();
             let Some(end) = find(&self.buffer, END, bs) else {
                 anyhow::ensure!(
-                    self.buffer.len() - bs <= MAX_FRAME_SIZE + END.len() - 1,
+                    self.buffer.len() - bs < MAX_FRAME_SIZE + END.len(),
                     "oversized packet"
                 );
                 if start > 0 {
@@ -194,12 +198,9 @@ pub(crate) fn unpack(frame: &[u8]) -> Result<Value> {
         .first()
         .and_then(Value::as_str)
         .ok_or_else(|| anyhow::anyhow!("invalid packet type"))?;
-    let mut body = match arr.as_slice() {
-        [_, body] | [_, _, body] => body.clone(),
-        [_] => json!({}),
-        _ => anyhow::bail!("invalid packet length"),
-    };
+    let mut body = arr.last().cloned().unwrap_or_else(|| json!({}));
     anyhow::ensure!(body.is_object(), "invalid packet body");
+    body.as_object_mut().unwrap().remove("raw_data");
     if let Some(raw) = raw {
         body["raw_data"] = json!(raw);
     }

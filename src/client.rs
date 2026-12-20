@@ -88,6 +88,7 @@ impl Client {
         c.state["uid"] = json!(crate::text(&id).trim_start_matches("person-"));
         c.state["stats"] = row["stats"].clone();
         c.state["char"] = row;
+        c.state["wire_id"] = id.clone();
         c.request(
             "CHARSELECT",
             json!({"id":id,"errorHandler":"CharSelectErrorHandler"}),
@@ -208,7 +209,7 @@ impl Client {
             Some("CHARROUND") if self.state["room_pending"] != true => {
                 self.send("CHARREADY", json!({}))?;
                 self.send("CHARPOSITION", json!({}))?;
-                self.send("GETCHARINFO", json!({"id":self.state["char"]["id"]}))?;
+                self.send("GETCHARINFO", json!({"id":self.state["wire_id"]}))?;
             }
             _ => {}
         }
@@ -265,10 +266,10 @@ mod tests {
             let n = stream.read(&mut chunk).unwrap();
             assert_ne!(n, 0, "client closed before request");
             buf.extend_from_slice(&chunk[..n]);
-            if let Some(start) = buf.windows(8).position(|w| w == b"<packet>") {
-                if let Some(end) = buf[start + 8..].windows(9).position(|w| w == b"</packet>") {
-                    return crate::net::unpack(&buf[start + 8..start + 8 + end]).unwrap();
-                }
+            if let Some(start) = buf.windows(8).position(|w| w == b"<packet>")
+                && let Some(end) = buf[start + 8..].windows(9).position(|w| w == b"</packet>")
+            {
+                return crate::net::unpack(&buf[start + 8..start + 8 + end]).unwrap();
             }
         }
     }

@@ -25,10 +25,10 @@ pub fn absorb(state: &mut Value, packet: &Value) {
         "OBJARRIVE" | "OBJAPPEAR" => remember_object(state, data, None),
         "OBJMOVE" => {
             let key = object_key(state, data.get("obj_id").or(data.get("id")));
-            if let Some(cell) = cell(data.get("finish")) {
-                if let Some(obj) = state["objects"].get_mut(&key) {
-                    obj["coords"] = crate::coords(cell);
-                }
+            if let Some(cell) = cell(data.get("finish"))
+                && let Some(obj) = state["objects"].get_mut(&key)
+            {
+                obj["coords"] = crate::coords(cell);
             }
         }
         "OBJABILITY" => absorb_stats(state, data),
@@ -128,10 +128,10 @@ pub fn absorb(state: &mut Value, packet: &Value) {
                 && (data["obj_id"].is_null() || is_self(state, &data["obj_id"])) =>
         {
             let r = crate::num(&data["result"]);
-            if r == 0 || r == 140 {
-                if let Some(c) = cell(Some(&data["finish"])) {
-                    state["cell"] = crate::coords(c);
-                }
+            if (r == 0 || r == 140)
+                && let Some(c) = cell(Some(&data["finish"]))
+            {
+                state["cell"] = crate::coords(c);
             }
         }
         _ => {}
@@ -211,7 +211,18 @@ fn remember_room(s: &mut Value, d: &Value, partial: bool) -> bool {
     {
         return false;
     }
-    let partial_merge = partial && (room_id.is_none() || room_id == s["room"].get("room_id"));
+    // The wire protocol is inconsistent about whether room ids are numbers or
+    // strings. Treat equivalent textual ids as the same room so a partial
+    // object refresh does not discard the full room snapshot.
+    let partial_merge = partial
+        && (room_id.is_none()
+            || s["room"]
+                .get("room_id")
+                .is_some_and(|old| crate::text(room_id.unwrap()) == crate::text(old))
+            || (s["room_pending"] == true
+                && s.get("room_target")
+                    .filter(|target| !target.is_null())
+                    .is_some_and(|target| crate::text(room_id.unwrap()) == crate::text(target))));
     if partial_merge {
         merge(&mut s["room"], room);
         let old = s["objects"].as_object().cloned().unwrap_or_default();
@@ -340,21 +351,22 @@ fn remember_self(s: &mut Value, c: &Value) {
         s["abilities"] = c["abilities"].clone();
     }
     let mut char = c.clone();
-    if s["room_pending"].as_bool() == Some(true) {
-        if let Some(m) = char.as_object_mut() {
-            m.remove("coords");
-            m.remove("x");
-            m.remove("y");
-        }
+    if s["room_pending"].as_bool() == Some(true)
+        && let Some(m) = char.as_object_mut()
+    {
+        m.remove("coords");
+        m.remove("x");
+        m.remove("y");
     }
     s["char"] = char;
     if c.get("color").is_some() {
         s["color"] = c["color"].clone()
     }
-    if s["cell"].is_null() && !s["room_pending"].as_bool().unwrap_or(false) {
-        if let Some(x) = cell(Some(c)) {
-            s["cell"] = crate::coords(x)
-        }
+    if s["cell"].is_null()
+        && !s["room_pending"].as_bool().unwrap_or(false)
+        && let Some(x) = cell(Some(c))
+    {
+        s["cell"] = crate::coords(x)
     }
     inc(s, "info_n");
 }
@@ -364,10 +376,10 @@ fn remember_group(s: &mut Value, d: &Value) {
     };
     let mut members = Vec::<String>::new();
     for row in rows {
-        if let Some(id) = person_uid(row.get("id")) {
-            if !members.contains(&id) {
-                members.push(id)
-            }
+        if let Some(id) = person_uid(row.get("id"))
+            && !members.contains(&id)
+        {
+            members.push(id)
         }
     }
     if !rows.is_empty() && members.is_empty() {
@@ -462,10 +474,10 @@ fn person_uid(v: Option<&Value>) -> Option<String> {
 fn cell(v: Option<&Value>) -> Option<(i32, i32)> {
     let v = v?;
     for a in [v.get("coords"), Some(v)] {
-        if let Some(a) = a {
-            if let Some(x) = crate::cell(a) {
-                return Some(x);
-            }
+        if let Some(a) = a
+            && let Some(x) = crate::cell(a)
+        {
+            return Some(x);
         }
     }
     None
