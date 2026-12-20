@@ -4,7 +4,7 @@ const { test } = require("node:test");
 const { setImmediate } = require("node:timers/promises");
 const vm = require("node:vm");
 
-const source = readFileSync("magic_bots/web/static/app.js", "utf8").split("\nmount();")[0];
+const source = readFileSync("web/app.js", "utf8").split("\nmount();")[0];
 const payload = { config: { squads: [] }, bots: [], kinds: [], accounts: 0 };
 const reply = (data) => ({ ok: true, status: 200, json: async () => data });
 const listed = ["/api/state", "/api/log?since=0"];

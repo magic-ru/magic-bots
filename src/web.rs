@@ -401,39 +401,39 @@ fn headers(r: &mut Response, c: Option<String>) {
 fn asset(p: &str) -> Option<(&'static [u8], &'static str)> {
     let x = match p {
         "/login" | "/login.html" => (
-            include_bytes!("../magic_bots/web/static/login.html").as_slice(),
+            include_bytes!("../web/login.html").as_slice(),
             "text/html; charset=utf-8",
         ),
         "/ui.js" => (
-            include_bytes!("../magic_bots/web/static/ui.js").as_slice(),
+            include_bytes!("../web/ui.js").as_slice(),
             "text/javascript; charset=utf-8",
         ),
         "/app.js" => (
-            include_bytes!("../magic_bots/web/static/app.js").as_slice(),
+            include_bytes!("../web/app.js").as_slice(),
             "text/javascript; charset=utf-8",
         ),
         "/ui.css" => (
-            include_bytes!("../magic_bots/web/static/ui.css").as_slice(),
+            include_bytes!("../web/ui.css").as_slice(),
             "text/css; charset=utf-8",
         ),
         "/icon.svg" => (
-            include_bytes!("../magic_bots/web/static/icon.svg").as_slice(),
+            include_bytes!("../web/icon.svg").as_slice(),
             "image/svg+xml",
         ),
         "/robots.txt" => (
-            include_bytes!("../magic_bots/web/static/robots.txt").as_slice(),
+            include_bytes!("../web/robots.txt").as_slice(),
             "text/plain; charset=utf-8",
         ),
         "/index.html" => (
-            include_bytes!("../magic_bots/web/static/index.html").as_slice(),
+            include_bytes!("../web/index.html").as_slice(),
             "text/html; charset=utf-8",
         ),
         "/fonts/inter-latin.woff2" => (
-            include_bytes!("../magic_bots/web/static/fonts/inter-latin.woff2").as_slice(),
+            include_bytes!("../web/fonts/inter-latin.woff2").as_slice(),
             "font/woff2",
         ),
         "/fonts/inter-cyrillic.woff2" => (
-            include_bytes!("../magic_bots/web/static/fonts/inter-cyrillic.woff2").as_slice(),
+            include_bytes!("../web/fonts/inter-cyrillic.woff2").as_slice(),
             "font/woff2",
         ),
         _ => return None,
