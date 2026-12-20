@@ -31,6 +31,7 @@ pub mod combat;
 pub mod fleet;
 pub mod human;
 pub mod net;
+pub mod protocol;
 pub mod settings;
 pub mod state;
 pub mod tools;
