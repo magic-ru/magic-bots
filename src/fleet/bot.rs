@@ -150,6 +150,57 @@ impl Bot {
         self.shared.ours.lock().unwrap().remove(&self.login);
         result
     }
+    fn poll_actions(&self, c: &mut Client, deadline: Option<Instant>) -> crate::Result<Vec<Value>> {
+        c.pump(Duration::from_millis(250))?;
+        let mut events = c.drain_events();
+        let delay = if events.iter().any(|e| e["type"] == "CHARROUND") {
+            "turn"
+        } else if events.iter().any(|e| e["type"] == "CHARABILITY") {
+            "hit"
+        } else if events
+            .iter()
+            .any(|e| e["type"] == "CHARMOVE" || e["type"] == "CHARSTOP")
+        {
+            "move"
+        } else if c.state["fight"] != true && events.iter().any(|e| e["type"] == "GETROOM") {
+            "touch"
+        } else if c.state["fight"] != true && events.is_empty() {
+            "think"
+        } else {
+            ""
+        };
+        let until = Instant::now() + human::pause(&self.human, delay);
+        while Instant::now() < until
+            && !self.stopping()
+            && deadline.is_none_or(|d| Instant::now() < d)
+        {
+            c.pump(
+                until
+                    .saturating_duration_since(Instant::now())
+                    .min(Duration::from_millis(100)),
+            )?;
+            let fresh = c.drain_events();
+            let urgent = fresh.iter().any(|e| {
+                matches!(
+                    e["type"].as_str(),
+                    Some(
+                        "STARTFIGHT"
+                            | "ENDFIGHT"
+                            | "CHARROUND"
+                            | "GROUPFIGHTCONFIRMSHOW"
+                            | "CHANGEROOM"
+                    )
+                )
+            });
+            events.extend(fresh);
+            if urgent {
+                break;
+            }
+        }
+
+        Ok(events)
+    }
+
     fn live(&self, c: &mut Client, deadline: Option<Instant>) -> crate::Result<()> {
         *self.name.lock().unwrap() = c.state["char"]["name"]
             .as_str()
@@ -166,22 +217,66 @@ impl Bot {
         };
         let mut acts = Activities::new(&self.login, self.options.clone(), self.shared.clone());
         let mut combat = Brain::default();
-        self.status.lock().unwrap()["doing"] = json!("вошёл");
-        self.status.lock().unwrap()["alive"] = json!(true);
+        let mut retreats = 0;
+        let mut waiting_since = None;
+        {
+            let mut status = self.status.lock().unwrap();
+            *status = crate::state::summary(&c.state);
+            status["doing"] = json!("вошёл");
+            status["alive"] = json!(true);
+            status["claim"] = Value::Null;
+            status["dungeon"] = json!(false);
+        }
         let result = (|| -> crate::Result<()> {
             loop {
                 if self.stopping() || deadline.is_some_and(|d| Instant::now() >= d) {
                     break;
                 }
-                c.pump(Duration::from_millis(250))?;
-                let events = c.drain_events();
-                let mut delta = crate::state::summary(&c.state);
+                let events = self.poll_actions(c, deadline)?;
+                if self.stopping() || deadline.is_some_and(|d| Instant::now() >= d) {
+                    break;
+                }
+                let delta;
                 if c.state["fight"].as_bool() == Some(true)
                     || c.state["my_turn"].as_bool() == Some(true)
                 {
-                    combat.tick(c, &self.options, &self.human, &events)?;
+                    let fight = &self.options["fight"];
+                    let placement = c.state["situation"] == "placement";
+                    let elapsed = if placement {
+                        waiting_since.get_or_insert_with(Instant::now).elapsed()
+                    } else {
+                        waiting_since = None;
+                        Duration::ZERO
+                    };
+                    let action = if placement && wait_for_party(&c.state, fight, elapsed) {
+                        "расстановка: жду своих"
+                    } else if c.state["my_turn"] == true
+                        && c.state["battle_class"] == "Battle::PvE"
+                        && acts.queued_for_arena()
+                        && fight["retreat"] == true
+                        && retreats < crate::num(&fight["retries"])
+                    {
+                        retreats += 1;
+                        c.send("CHARRETREAT", json!({}))?;
+                        c.pump(Duration::from_millis(500))?;
+                        if c.state["fight"] == true && c.state["my_turn"] == true {
+                            c.send("TURNFINISH", json!({}))?;
+                            c.state["my_turn"] = json!(false);
+                        }
+                        "отступаю"
+                    } else {
+                        combat.tick(c, &self.options, &self.human, &events)?;
+                        if c.state["my_turn"] == true {
+                            "мой ход"
+                        } else {
+                            "в бою"
+                        }
+                    };
+                    delta = json!({"doing":action});
                     acts.in_battle(c);
                 } else {
+                    retreats = 0;
+                    waiting_since = None;
                     delta = acts.tick(c, &self.human, &events)?;
                 }
                 if let Some(fields) = delta.as_object() {
@@ -224,6 +319,34 @@ impl Bot {
         self.halt.store(true, Ordering::Release)
     }
 }
+fn wait_for_party(state: &Value, opts: &Value, elapsed: Duration) -> bool {
+    let seconds = opts["hold"].as_f64().unwrap_or_default();
+    let remaining = state["place_left"].as_f64().unwrap_or_default();
+    if elapsed.as_secs_f64() >= seconds
+        || (remaining > 0.0 && remaining - elapsed.as_secs_f64() <= 5.0)
+    {
+        return false;
+    }
+    state["group"]["members"].as_array().is_some_and(|members| {
+        members.iter().any(|m| {
+            let uid = crate::text(m);
+            uid != crate::text(&state["uid"])
+                && state["objects"].get(format!("person-{uid}")).is_none()
+                && state["objects"].get(&uid).is_none()
+        })
+    })
+}
+
+#[test]
+fn placement_waits_only_for_absent_group_members() {
+    let mut state = json!({"group":{"members":["3","4"]},"uid":"3","objects":{},"place_left":30.0});
+    let opts = json!({"hold":8});
+    assert!(wait_for_party(&state, &opts, Duration::ZERO));
+    assert!(!wait_for_party(&state, &opts, Duration::from_secs(8)));
+    state["objects"]["person-4"] = json!({});
+    assert!(!wait_for_party(&state, &opts, Duration::ZERO));
+}
+
 struct ActiveGuard<'a>(&'a AtomicBool);
 impl Drop for ActiveGuard<'_> {
     fn drop(&mut self) {

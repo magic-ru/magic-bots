@@ -125,6 +125,9 @@ impl Activities {
         }
         self.dungeon.reset();
     }
+    pub fn queued_for_arena(&self) -> bool {
+        self.arena.as_ref().is_some_and(arena::Arena::busy)
+    }
     pub fn in_battle(&mut self, client: &Client) {
         if let Some(a) = self.arena.as_mut() {
             a.in_battle(client)

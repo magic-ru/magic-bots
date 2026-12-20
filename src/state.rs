@@ -51,6 +51,7 @@ pub fn absorb(state: &mut Value, packet: &Value) {
             state["my_turn"] = json!(false);
             state["turn_of"] = json!("");
             state["battle"] = json!("");
+            state["battle_class"] = Value::Null;
             state["place_left"] = json!(0);
         }
         "STARTPLACEMENT" => set_if(state, "color", data.get("color")),
@@ -437,6 +438,7 @@ fn remember_battle(s: &mut Value, d: &Value) {
     if let Some(id) = d["battle_id"].as_str() {
         s["battle"] = json!(id)
     }
+    s["battle_class"] = d["class"].clone();
     match d["status"].as_str() {
         Some("fight") => {
             start_battle(s);
@@ -460,6 +462,7 @@ fn end_battle(s: &mut Value) {
     s["situation"] = json!("normal");
     s["my_turn"] = json!(false);
     s["battle"] = json!("");
+    s["battle_class"] = Value::Null;
     s["turn_of"] = json!("");
     s["place_left"] = json!(0)
 }
