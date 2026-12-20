@@ -238,14 +238,13 @@ impl Brain {
                     .iter()
                     .find(|a| a.kind == "place" && self.available(a, ap, mp, rage))
                     .cloned();
-                if let Some(a) = a {
-                    if let Some(c) = neighbours(me, true)
+                if let Some(a) = a
+                    && let Some(c) = neighbours(me, true)
                         .into_iter()
                         .filter(|c| field.free(*c))
                         .min_by_key(|c| distance(*c, *target, true))
-                    {
-                        return self.cast(client, &a, c);
-                    }
+                {
+                    return self.cast(client, &a, c);
                 }
             }
             let a = self

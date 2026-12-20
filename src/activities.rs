@@ -85,11 +85,10 @@ impl Activities {
             && !arena_busy
             && !client.state["fight"].as_bool().unwrap_or(false)
             && Instant::now() >= self.next
+            && let Some(w) = self.wander.as_mut()
         {
-            if let Some(w) = self.wander.as_mut() {
-                w.tick(client)?;
-                self.next = Instant::now() + Duration::from_secs(1);
-            }
+            w.tick(client)?;
+            self.next = Instant::now() + Duration::from_secs(1);
         }
         if client.state["fight"].as_bool().unwrap_or(false) {
             result["doing"] = json!("в бою");

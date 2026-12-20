@@ -152,15 +152,15 @@ pub fn validate(config: &Value) -> Result<()> {
         if !wanted.is_null() && !wanted.is_object() && !wanted.is_array() {
             anyhow::bail!("занятия должны быть списком имён или объектом настроек");
         }
-        if let Some(items) = wanted.as_array() {
-            if items.iter().any(|x| !x.is_string()) {
-                anyhow::bail!("занятия должны быть списком имён или объектом настроек");
-            }
+        if let Some(items) = wanted.as_array()
+            && items.iter().any(|x| !x.is_string())
+        {
+            anyhow::bail!("занятия должны быть списком имён или объектом настроек");
         }
-        if let Some(obj) = wanted.as_object() {
-            if obj.values().any(|x| !x.is_null() && !x.is_object()) {
-                anyhow::bail!("занятию нужен объект настроек");
-            }
+        if let Some(obj) = wanted.as_object()
+            && obj.values().any(|x| !x.is_null() && !x.is_object())
+        {
+            anyhow::bail!("занятию нужен объект настроек");
         }
         let choices = activity_options(wanted);
         for k in choices.as_object().into_iter().flat_map(|x| x.keys()) {

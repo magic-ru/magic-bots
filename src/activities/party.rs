@@ -58,14 +58,13 @@ impl Party {
 
     pub fn gone(&self, login: &str) {
         let mut state = self.state.lock().unwrap_or_else(|e| e.into_inner());
-        if let Some(w) = state.waiting.remove(login) {
-            if state
+        if let Some(w) = state.waiting.remove(login)
+            && state
                 .callers
                 .get(&w.world)
                 .is_some_and(|(caller, _)| caller == login)
-            {
-                state.callers.remove(&w.world);
-            }
+        {
+            state.callers.remove(&w.world);
         }
     }
 
