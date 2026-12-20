@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Magic Bots</title>
+<link rel="icon" href="/icon.svg">
+<link rel="stylesheet" href="/ui.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="row wrapping">
+    <span class="brand" id="brand"></span>
+    <h1>Magic Bots</h1>
+    <span id="status"></span>
+    <span class="grow"></span>
+    <p class="tiny muted says" id="says" hidden></p>
+    <span class="row" id="actions"></span>
+  </div>
+</div>
+
+<div class="shell">
+  <nav class="side" id="side"></nav>
+
+  <main class="work">
+    <section class="page" id="page-overview">
+      <div class="tally" id="tally"></div>
+      <div class="cards" id="digest"></div>
+    </section>
+
+    <section class="page" id="page-bots" hidden>
+      <div class="head-row">
+        <h2>Боты</h2>
+        <span class="grow"></span>
+        <input id="search" class="input input-text" type="search" placeholder="имя, логин, состав">
+      </div>
+      <div class="tally slim" id="botFilters"></div>
+      <div id="bots"></div>
+    </section>
+
+    <section class="page" id="page-fights" hidden>
+      <div class="head-row"><h2>Бой</h2></div>
+      <div id="fights"></div>
+    </section>
+
+    <section class="page" id="page-squads" hidden>
+      <div class="head-row"><h2>Составы</h2></div>
+      <div id="squads"></div>
+      <p class="tiny muted mt" id="warn" hidden></p>
+      <div class="row mt" id="squadActions"></div>
+    </section>
+
+    <section class="page" id="page-settings" hidden>
+      <div class="head-row"><h2>Настройки</h2></div>
+      <form class="card" id="launchSettings">
+        <div class="card-head"><h3 class="card-title">Запуск ботов</h3></div>
+        <fieldset class="card-body launch-fields" id="launchFields" disabled>
+          <label class="field">
+            <input id="launchAutostart" type="checkbox">
+            <span class="label">Запускать ботов при старте панели</span>
+          </label>
+          <label class="field wrapping">
+            <span class="label">Время работы, мин. (0 — без ограничения)</span>
+            <input id="launchMinutes" class="input input-num" type="number"
+                   min="0" max="9007199254740991" step="1" required>
+          </label>
+          <label class="field wrapping">
+            <span class="label">Пауза между запусками, с</span>
+            <input id="launchPause" class="input input-num" type="number"
+                   min="0" step="any" required>
+          </label>
+          <p class="tiny muted">Сохранённые настройки действуют со следующего запуска.</p>
+          <div class="row wrapping">
+            <button class="btn btn-primary" id="launchSave" type="submit" disabled>Сохранить</button>
+            <span class="tiny muted" id="launchStatus" role="status"></span>
+          </div>
+        </fieldset>
+      </form>
+    </section>
+
+    <section class="page" id="page-manners" hidden>
+      <div class="head-row"><h2>Повадки</h2></div>
+      <div id="manners"></div>
+      <p class="tiny muted mt">Задержки в миллисекундах, «от» и «до»: перед каждым
+        действием берётся случайное число из этого промежутка. Выключишь повадки -
+        боты пойдут во всю прыть сервера. Правки подхватятся при следующем пуске.</p>
+    </section>
+
+    <section class="page" id="page-accounts" hidden>
+      <div class="head-row"><h2>Аккаунты</h2><span id="accounts"></span></div>
+      <div class="card">
+        <div class="card-body solo">
+          <textarea id="list" class="area" spellcheck="false"></textarea>
+          <p class="tiny muted">По строке на бота: логин или логин:пароль. После « #» -
+            заметка себе, строка целиком с решётки - выключенный аккаунт. Правки
+            подхватятся при следующем пуске.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="page-log" hidden>
+      <div class="head-row">
+        <h2>Лог</h2>
+        <span class="grow"></span>
+        <span class="tiny alarm" id="logStatus" role="status" hidden>Лог временно недоступен</span>
+        <span class="row tiny muted" id="logWho"></span>
+      </div>
+      <div class="log tall" id="log"></div>
+    </section>
+  </main>
+</div>
+
+<script src="/ui.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

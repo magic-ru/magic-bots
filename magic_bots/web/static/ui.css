@@ -1,0 +1,540 @@
+/* uikit панели: система токенов и компонентов shadcn/ui, переложенная на голый
+   CSS. Ставить ничего не нужно - ни Node, ни сборки: на сервере по-прежнему
+   хватает python main.py.
+
+   Тема одна, тёмная. Акцент голубой. Шрифт Inter лежит рядом, в fonts/ - панель
+   ничего не тянет со стороны и работает там, где интернета нет вовсе. Иконки
+   Lucide лежат в ui.js. */
+
+/* вариативный Inter, два подмножества: кириллица и латиница с типографикой */
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("/fonts/inter-cyrillic.woff2") format("woff2");
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("/fonts/inter-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+    U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
+    U+FEFF, U+FFFD;
+}
+
+:root {
+  --background: hsl(240 10% 4%);
+  --foreground: hsl(0 0% 98%);
+  --card: hsl(240 8% 7%);
+  --elevated: hsl(240 6% 10%);
+  --muted: hsl(240 4% 14%);
+  --muted-foreground: hsl(240 5% 65%);
+  --border: hsl(240 4% 16%);
+  --input: hsl(240 4% 19%);
+  --primary: hsl(212 95% 62%);
+  --primary-hover: hsl(212 95% 55%);
+  --primary-foreground: hsl(0 0% 100%);
+  --ring: hsl(212 95% 62%);
+  --destructive: hsl(0 72% 55%);
+  --warning: hsl(38 92% 58%);
+  --success: hsl(142 66% 47%);
+  --radius: 0.5rem;
+}
+
+* { box-sizing: border-box; }
+
+/* у кнопок и значков свой display, и он перебивает атрибут hidden - возвращаем */
+[hidden] { display: none !important; }
+
+html { color-scheme: dark; }
+
+body {
+  margin: 0;
+  padding: 0 0 3rem;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Inter, -apple-system, "Segoe UI", Roboto, Ubuntu, sans-serif;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  font-feature-settings: "cv11", "ss01";
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 { margin: 0; font-weight: 600; letter-spacing: -0.01em; }
+h1 { font-size: 0.9375rem; }
+h2 { font-size: 0.875rem; }
+
+/* ---- раскладка --------------------------------------------------------- */
+
+.wrap { max-width: 1140px; margin: 0 auto; padding: 0 1.25rem; }
+.row { display: flex; align-items: center; gap: 0.625rem; }
+.wrapping { flex-wrap: wrap; }
+.col { display: flex; flex-direction: column; gap: 0.625rem; }
+.grow { flex: 1; }
+.muted { color: var(--muted-foreground); }
+.tiny { font-size: 0.75rem; }
+.mono { font-family: ui-monospace, "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; }
+.section { margin-top: 1.75rem; }
+.head-row { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.75rem; }
+.mt { margin-top: 0.625rem; }
+.tight { margin-top: 0.5rem; }
+.says { margin: 0 0 0.25rem; }
+
+.topbar > .row { max-width: 82rem; margin: 0 auto; padding: 0 1.5rem; }
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: color-mix(in srgb, var(--background) 88%, transparent);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+  padding: 0.75rem 0;
+  margin-bottom: 1.25rem;
+}
+
+.brand {
+  display: grid;
+  place-items: center;
+  width: 1.875rem;
+  height: 1.875rem;
+  border-radius: var(--radius);
+  background: color-mix(in srgb, var(--primary) 16%, transparent);
+  color: var(--primary);
+  flex: none;
+}
+.brand svg { width: 1.0625rem; height: 1.0625rem; }
+
+/* ---- кнопки ------------------------------------------------------------ */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4375rem;
+  height: 2.25rem;
+  padding: 0 0.875rem;
+  border: 1px solid transparent;
+  border-radius: var(--radius);
+  background: transparent;
+  color: var(--foreground);
+  font: inherit;
+  font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s, color 0.15s, opacity 0.15s;
+}
+.btn svg { width: 1rem; height: 1rem; flex: none; }
+.btn:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
+.btn:disabled { opacity: 0.45; pointer-events: none; }
+
+.btn-primary { background: var(--primary); color: var(--primary-foreground); }
+.btn-primary:hover { background: var(--primary-hover); }
+.btn-outline { border-color: var(--border); background: var(--card); }
+.btn-outline:hover { background: var(--muted); }
+.btn-ghost { color: var(--muted-foreground); }
+.btn-ghost:hover { background: var(--muted); color: var(--foreground); }
+.btn-danger { color: var(--destructive); }
+.btn-danger:hover { background: color-mix(in srgb, var(--destructive) 15%, transparent); }
+.btn-dirty { border-color: color-mix(in srgb, var(--warning) 60%, transparent); color: var(--warning); }
+
+.btn-sm { height: 1.875rem; padding: 0 0.625rem; font-size: 0.8125rem; }
+.btn-sm svg { width: 0.875rem; height: 0.875rem; }
+
+/* ---- карточки ---------------------------------------------------------- */
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: calc(var(--radius) + 0.125rem);
+}
+.card-head { display: flex; align-items: center; gap: 0.625rem; padding: 0.8125rem 1rem; }
+.card-title { font-size: 0.875rem; font-weight: 600; }
+.card-body { padding: 0 1rem 1rem; }
+.card + .card { margin-top: 0.625rem; }
+
+.pane {
+  border-top: 1px solid var(--border);
+  margin-top: 0.875rem;
+  padding-top: 0.75rem;
+}
+.pane-title {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--muted-foreground);
+  margin-bottom: 0.5rem;
+}
+.pane-title svg { width: 0.875rem; height: 0.875rem; }
+.pane-title::-webkit-details-marker { display: none; }
+details.pane > summary { list-style: none; cursor: pointer; user-select: none; }
+details.pane > summary:hover { color: var(--foreground); }
+details.pane > summary .chev { margin-left: auto; transition: transform 0.15s; }
+details.pane[open] > summary .chev { transform: rotate(180deg); }
+
+/* ---- значки ------------------------------------------------------------ */
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  height: 1.5rem;
+  padding: 0 0.5rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.badge svg { width: 0.75rem; height: 0.75rem; }
+.badge-muted { background: var(--muted); color: var(--muted-foreground); }
+.badge-outline { border-color: var(--border); color: var(--muted-foreground); }
+.badge-primary {
+  background: color-mix(in srgb, var(--primary) 16%, transparent);
+  border-color: color-mix(in srgb, var(--primary) 32%, transparent);
+  color: var(--primary);
+}
+.badge-success {
+  background: color-mix(in srgb, var(--success) 16%, transparent);
+  border-color: color-mix(in srgb, var(--success) 32%, transparent);
+  color: var(--success);
+}
+.badge-warning {
+  background: color-mix(in srgb, var(--warning) 16%, transparent);
+  border-color: color-mix(in srgb, var(--warning) 34%, transparent);
+  color: var(--warning);
+}
+
+.dot { width: 0.4375rem; height: 0.4375rem; border-radius: 999px; background: var(--muted-foreground); flex: none; }
+.dot-on { background: var(--success); }
+.dot-fight { background: var(--warning); }
+
+/* ---- поля -------------------------------------------------------------- */
+
+.field { display: flex; align-items: center; gap: 0.5rem; margin: 0.375rem 0; }
+.field > .label { font-size: 0.8125rem; color: var(--muted-foreground); }
+
+.input {
+  height: 2rem;
+  border: 1px solid var(--input);
+  border-radius: var(--radius);
+  background: var(--background);
+  color: var(--foreground);
+  font: inherit;
+  font-size: 0.8125rem;
+  padding: 0 0.5rem;
+}
+.input:hover { border-color: color-mix(in srgb, var(--ring) 40%, var(--input)); }
+.input:focus {
+  outline: none;
+  border-color: var(--ring);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--ring) 22%, transparent);
+}
+.input-num { width: 4rem; }
+.input-text { width: 12rem; }
+.launch-fields { margin: 0; border: 0; min-width: 0; }
+.launch-fields .input-num { width: 6rem; }
+.launch-fields input[type="checkbox"] { accent-color: var(--primary); }
+/* имя состава: поле выглядит заголовком, пока в него не полезли */
+.input-name {
+  width: 11rem;
+  height: 1.75rem;
+  border-color: transparent;
+  background: transparent;
+  font-size: 0.875rem;
+  font-weight: 600;
+  padding-left: 0.25rem;
+}
+.input-name:hover { border-color: var(--input); }
+
+/* ползунок: слева от бегунка дорожка залита акцентом, справа приглушена, а
+   хвост за пределом погашен совсем - там аккаунты уже разобраны другими
+   отрядами. Обе доли держим в --fill и --cap, их выставляет ui.js */
+.slider {
+  --fill: 0%;
+  --cap: 100%;     /* докуда можно: дальше аккаунты разобраны другими отрядами */
+  -webkit-appearance: none;
+  appearance: none;
+  width: 11rem;
+  height: 1.125rem;
+  background: transparent;
+  cursor: pointer;
+}
+.slider::-webkit-slider-runnable-track {
+  height: 0.375rem;
+  border-radius: 999px;
+  background: linear-gradient(to right, var(--primary) 0 var(--fill),
+                              var(--muted) var(--fill) var(--cap),
+                              var(--border) var(--cap) 100%);
+}
+.slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 0.875rem;
+  height: 0.875rem;
+  margin-top: -0.25rem;
+  border-radius: 999px;
+  background: var(--foreground);
+  border: 2px solid var(--primary);
+}
+.slider::-moz-range-track {
+  height: 0.375rem;
+  border-radius: 999px;
+  background: linear-gradient(to right, var(--primary) 0 var(--fill),
+                              var(--muted) var(--fill) var(--cap),
+                              var(--border) var(--cap) 100%);
+}
+.slider::-moz-range-thumb {
+  width: 0.875rem;
+  height: 0.875rem;
+  border: 2px solid var(--primary);
+  border-radius: 999px;
+  background: var(--foreground);
+}
+.slider:focus-visible { outline: 2px solid var(--ring); outline-offset: 4px; }
+.readout { min-width: 1.5rem; text-align: right; font-variant-numeric: tabular-nums; font-weight: 500; }
+.alarm { color: var(--warning); }
+.mine { color: var(--primary); font-weight: 600; }
+.mt-thin { margin-top: 0.25rem; }
+
+/* ---- разделы слева ----------------------------------------------------- */
+
+/* узкая колонка с разделами и рабочая область: так на экране один смысл,
+   а не простыня из всего сразу */
+.shell {
+  display: grid;
+  grid-template-columns: 12.5rem 1fr;
+  gap: 1.5rem;
+  max-width: 82rem;
+  margin: 0 auto;
+  padding: 1.25rem 1.5rem;
+}
+.side { display: flex; flex-direction: column; gap: 0.25rem; position: sticky; top: 4.25rem; align-self: start; }
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  height: 2.25rem;
+  padding: 0 0.75rem;
+  border: 1px solid transparent;
+  border-radius: var(--radius);
+  background: transparent;
+  color: var(--muted-foreground);
+  font: inherit;
+  font-size: 0.875rem;
+  cursor: pointer;
+  text-align: left;
+}
+.nav:hover { background: var(--card); color: var(--foreground); }
+.nav svg { width: 1rem; height: 1rem; flex: none; }
+.nav-on {
+  background: color-mix(in srgb, var(--primary) 14%, var(--card));
+  border-color: color-mix(in srgb, var(--primary) 45%, transparent);
+  color: var(--foreground);
+  font-weight: 500;
+}
+.nav-count {
+  margin-left: auto;
+  font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--muted-foreground);
+}
+.work { min-width: 0; }
+.page > .head-row:first-child { margin-top: 0; }
+
+@media (max-width: 42rem) {
+  .shell { grid-template-columns: minmax(0, 1fr); gap: 1rem; padding: 0.5rem 1rem 1rem; }
+  .side { position: static; flex-flow: row wrap; }
+  .topbar > .row { padding-inline: 1rem; }
+}
+
+/* ---- обзор ------------------------------------------------------------- */
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); gap: 0.625rem; }
+.sum {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: calc(var(--radius) + 0.125rem);
+  padding: 0.875rem 1rem;
+}
+.sum-count { font-size: 1.75rem; font-weight: 600; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.sum-name { font-size: 0.8125rem; margin-top: 0.125rem; }
+.sum-note { margin: 0.125rem 0 0; }
+.cards .wide { grid-column: 1 / -1; }
+.log.short { max-height: 12rem; border: 0; padding: 0; background: transparent; }
+/* лог в своём разделе тянется до низа окна: высоту ставит stretch в app.js */
+.log.tall { height: auto; }
+
+/* ---- бой --------------------------------------------------------------- */
+
+/* бойцы столбиками: имя, полоска здоровья, очки. Полоска понятнее цифр */
+.fighters { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 0.5rem 0.875rem; }
+.fighter { padding: 0.375rem 0; }
+.bar { height: 0.3125rem; border-radius: 999px; background: var(--muted); overflow: hidden; margin-top: 0.25rem; }
+.bar-fill { height: 100%; background: var(--success); border-radius: 999px; transition: width 0.3s ease; }
+.bar-hurt { background: var(--warning); }
+.bar-foe { background: color-mix(in srgb, var(--warning) 70%, var(--foreground) 10%); }
+.tally.slim { margin: 0 0 0.75rem; }
+/* пометка о круге под «чем занят»: подробности схватки - в разделе «Бой» */
+.round {
+  display: inline-block;
+  margin-top: 0.125rem;
+  padding: 0 0.3125rem;
+  border-radius: 0.25rem;
+  background: color-mix(in srgb, var(--warning) 18%, transparent);
+  color: var(--warning);
+  white-space: nowrap;
+}
+
+/* ---- сводка ------------------------------------------------------------ */
+
+/* кучки по состояниям: сколько в бою, сколько лечится. Щелчок оставляет своих */
+.tally { display: flex; flex-wrap: wrap; gap: 0.375rem; margin: 0.25rem 0 1rem; }
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4375rem;
+  height: 1.875rem;
+  padding: 0 0.6875rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--muted-foreground);
+  font: inherit;
+  font-size: 0.8125rem;
+  cursor: pointer;
+}
+.chip:hover { border-color: color-mix(in srgb, var(--ring) 40%, var(--border)); color: var(--foreground); }
+.chip-on {
+  border-color: color-mix(in srgb, var(--primary) 55%, transparent);
+  background: color-mix(in srgb, var(--primary) 14%, var(--card));
+  color: var(--foreground);
+}
+.chip-count { font-weight: 600; font-variant-numeric: tabular-nums; color: var(--foreground); }
+
+/* ---- таблица ботов ----------------------------------------------------- */
+
+/* шапка не уезжает: при пятидесяти ботах без неё не понять, что за колонка */
+.table thead th { position: sticky; top: 0; z-index: 1; background: var(--card); }
+.table tbody tr { cursor: pointer; }
+.table tbody tr:hover { background: color-mix(in srgb, var(--foreground) 4%, transparent); }
+/* выбранный бот: его лог показан отдельно, и видно, чей */
+.table tbody tr.picked { background: color-mix(in srgb, var(--primary) 12%, transparent); }
+.table tbody tr.gone .who, .table tbody tr.gone td { color: var(--muted-foreground); }
+.deeds { display: flex; align-items: center; gap: 0.375rem; justify-content: flex-end; }
+/* таблица ботов упирается в нижний край окна, а не обрывается на полстраницы:
+   прокрутка внутри появляется, только когда ботов больше, чем туда влезает.
+   Высоту ставит fitBots в app.js - по месту, где таблица начинается */
+.scroller { overflow: auto; }
+
+/* раскрывашка целым разделом: список аккаунтов нужен редко */
+.fold > summary { cursor: pointer; list-style: none; }
+.fold > summary::-webkit-details-marker { display: none; }
+.fold > summary h2::after { content: " ›"; color: var(--muted-foreground); }
+.fold[open] > summary h2::after { content: " ⌄"; }
+/* сердце у здоровья: бот сидит и лечится */
+.resting { width: 0.75rem; height: 0.75rem; margin-right: 0.25rem; color: var(--success); vertical-align: -1px; }
+
+.switch { display: inline-flex; align-items: center; gap: 0.5rem; cursor: pointer; }
+.switch input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.switch .track {
+  display: flex;
+  align-items: center;
+  width: 2.125rem;
+  height: 1.1875rem;
+  padding: 0.125rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--muted);
+  transition: background 0.15s, border-color 0.15s;
+  flex: none;
+}
+.switch .knob {
+  width: 0.8125rem;
+  height: 0.8125rem;
+  border-radius: 999px;
+  background: var(--muted-foreground);
+  transition: transform 0.15s, background 0.15s;
+}
+.switch input:checked + .track { background: var(--primary); border-color: var(--primary); }
+.switch input:checked + .track .knob { transform: translateX(0.9375rem); background: #fff; }
+.switch input:focus-visible + .track { outline: 2px solid var(--ring); outline-offset: 2px; }
+.switch .text { font-size: 0.8125rem; }
+
+/* ---- таблица ----------------------------------------------------------- */
+
+.table { width: 100%; border-collapse: collapse; }
+.table th {
+  text-align: left;
+  padding: 0.4375rem 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--muted-foreground);
+}
+.table td { padding: 0.5625rem 0.75rem; border-top: 1px solid var(--border); }
+.table tbody tr:hover { background: color-mix(in srgb, var(--muted) 40%, transparent); }
+.table .who { font-weight: 500; }
+.scroller { overflow-x: auto; }
+
+/* ---- лог --------------------------------------------------------------- */
+
+.log {
+  height: 21rem;
+  overflow-y: auto;
+  padding: 0.625rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: calc(var(--radius) + 0.125rem);
+  background: var(--card);
+  font-family: ui-monospace, "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace;
+  font-size: 0.75rem;
+  line-height: 1.65;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.log .at { color: color-mix(in srgb, var(--muted-foreground) 70%, transparent); }
+.log .who { color: var(--primary); }
+
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb {
+  background: var(--muted);
+  border: 3px solid transparent;
+  background-clip: content-box;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover { background: var(--input); background-clip: content-box; }
+
+.area {
+  display: block;
+  width: 100%;
+  min-height: 11rem;
+  resize: vertical;
+  padding: 0.5rem 0.625rem;
+  border: 1px solid var(--input);
+  border-radius: var(--radius);
+  background: var(--background);
+  color: var(--foreground);
+  font-family: ui-monospace, "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace;
+  font-size: 0.75rem;
+  line-height: 1.6;
+}
+.area:focus {
+  outline: none;
+  border-color: var(--ring);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--ring) 22%, transparent);
+}
+.card-body.solo { padding-top: 1rem; }
+
+.empty {
+  padding: 1.5rem;
+  text-align: center;
+  color: var(--muted-foreground);
+  border: 1px dashed var(--border);
+  border-radius: calc(var(--radius) + 0.125rem);
+}

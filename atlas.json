@@ -1,0 +1,8828 @@
+{
+ "dungeons": {
+  "coliseum_solo": {
+   "boss": null,
+   "first": 110,
+   "from": 101,
+   "gate": "soloinstanceentrance-42737",
+   "name": "Темный Переулок",
+   "rooms": [
+    110,
+    111
+   ],
+   "who": "solo"
+  },
+  "fashar_camp": {
+   "boss": {
+    "id": "incubator-46147",
+    "room": 10509
+   },
+   "first": 10503,
+   "from": 10401,
+   "gate": "groupinstanceentrance-46149",
+   "name": "Вход в лагерь Кабудо",
+   "rooms": [
+    10501,
+    10502,
+    10503,
+    10504,
+    10505,
+    10506,
+    10507,
+    10508,
+    10509
+   ],
+   "who": "group"
+  },
+  "fashar_dungeon1": {
+   "boss": {
+    "id": "incubator-41896",
+    "room": 10729
+   },
+   "first": 10727,
+   "from": 10750,
+   "gate": "groupinstanceentrance-42290",
+   "name": "Лагерь Матата",
+   "rooms": [
+    10727,
+    10728,
+    10729
+   ],
+   "who": "group"
+  },
+  "fashar_dungeon2": {
+   "boss": {
+    "id": "incubator-42337",
+    "room": 10732
+   },
+   "first": 10730,
+   "from": 10726,
+   "gate": "groupinstanceentrance-42291",
+   "name": "Лагерь Мелькотепа",
+   "rooms": [
+    10730,
+    10731,
+    10732
+   ],
+   "who": "group"
+  },
+  "fashar_dungeon3": {
+   "boss": {
+    "id": "incubator-42516",
+    "room": 10736
+   },
+   "first": 10734,
+   "from": 10844,
+   "gate": "groupinstanceentrance-42467",
+   "name": "Пещера Свирепых Коро",
+   "rooms": [
+    10734,
+    10735,
+    10736
+   ],
+   "who": "group"
+  },
+  "fashar_dungeon4": {
+   "boss": {
+    "id": "incubator-42589",
+    "room": 10739
+   },
+   "first": 10737,
+   "from": 10733,
+   "gate": "groupinstanceentrance-42531",
+   "name": "Пещера Черепотунов",
+   "rooms": [
+    10737,
+    10738,
+    10739
+   ],
+   "who": "group"
+  },
+  "fashar_dungeon5": {
+   "boss": {
+    "id": "incubator-45607",
+    "room": 10896
+   },
+   "first": 10894,
+   "from": 10749,
+   "gate": "groupinstanceentrance-45558",
+   "name": "Пещера Кабудо",
+   "rooms": [
+    10793,
+    10794,
+    10894,
+    10896,
+    10897
+   ],
+   "who": "group"
+  },
+  "fashar_ruins": {
+   "boss": {
+    "id": "incubator-46135",
+    "room": 10411
+   },
+   "first": 10403,
+   "from": 10401,
+   "gate": "groupinstanceentrance-46148",
+   "name": "Вход в заброшенный город",
+   "rooms": [
+    10402,
+    10403,
+    10404,
+    10405,
+    10406,
+    10407,
+    10408,
+    10409,
+    10410,
+    10411,
+    10412
+   ],
+   "who": "group"
+  },
+  "ghost_world": {
+   "boss": null,
+   "first": 10755,
+   "from": 10754,
+   "gate": "groupinstanceentrance-31756",
+   "name": "Вход в Призрачный мир",
+   "rooms": [
+    10755,
+    10756,
+    10757,
+    10758,
+    10759,
+    10760,
+    10761,
+    10762,
+    10763,
+    10764,
+    10765,
+    10766,
+    10767,
+    10769,
+    10770,
+    10771,
+    10772
+   ],
+   "who": "group"
+  },
+  "ghost_world_hc": {
+   "boss": null,
+   "first": 10874,
+   "from": 10754,
+   "gate": "groupinstanceentrance-44606",
+   "name": "Вход в Призрачный мир",
+   "rooms": [
+    10874,
+    10875,
+    10876,
+    10877,
+    10878,
+    10879,
+    10880,
+    10881,
+    10882,
+    10883,
+    10884,
+    10885,
+    10886,
+    10887,
+    10888,
+    10889,
+    10890,
+    10891
+   ],
+   "who": "group"
+  },
+  "gojas_dungeon": {
+   "boss": {
+    "id": "incubator-21217",
+    "room": 100
+   },
+   "first": 78,
+   "from": 73,
+   "gate": "groupinstanceentrance-21614",
+   "name": "Первый этаж Логова",
+   "rooms": [
+    78,
+    79,
+    80,
+    98,
+    99,
+    100
+   ],
+   "who": "group"
+  },
+  "gojas_dungeon_solo": {
+   "boss": {
+    "id": "incubator-42616",
+    "room": 10855
+   },
+   "first": 10850,
+   "from": 73,
+   "gate": "soloinstanceentrance-42604",
+   "name": "Первый этаж Логова",
+   "rooms": [
+    10850,
+    10851,
+    10852,
+    10853,
+    10854,
+    10855
+   ],
+   "who": "solo"
+  },
+  "hidden_world_1": {
+   "boss": null,
+   "first": 10825,
+   "from": 10750,
+   "gate": "soloinstanceentrance-40471",
+   "name": "Вход в Темный лабиринт",
+   "rooms": [
+    10824,
+    10825
+   ],
+   "who": "solo"
+  },
+  "incubator_plot": {
+   "boss": {
+    "id": "incubator-24260",
+    "room": 10710
+   },
+   "first": 10708,
+   "from": 52,
+   "gate": "groupinstanceentrance-24261",
+   "name": "Вход в Нору",
+   "rooms": [
+    10708,
+    10710,
+    10712
+   ],
+   "who": "group"
+  },
+  "noob_dungeon": {
+   "boss": {
+    "id": "incubator-20910",
+    "room": 108
+   },
+   "first": 88,
+   "from": 25,
+   "gate": "instanceentrance-50",
+   "name": "Сталактитовая тропа",
+   "rooms": [
+    88,
+    89,
+    102,
+    107,
+    108
+   ],
+   "who": "any"
+  },
+  "secret_world": {
+   "boss": null,
+   "first": 10895,
+   "from": 51,
+   "gate": "soloinstanceentrance-45583",
+   "name": "Звездная платформа",
+   "rooms": [
+    10867,
+    10895,
+    10900
+   ],
+   "who": "solo"
+  },
+  "snowworld": {
+   "boss": {
+    "id": "incubator-32216",
+    "room": 10781
+   },
+   "first": 10778,
+   "from": 10777,
+   "gate": "soloinstanceentrance-32130",
+   "name": "Снежная окраина",
+   "rooms": [
+    10778,
+    10779,
+    10780,
+    10781,
+    10782
+   ],
+   "who": "solo"
+  },
+  "solo_survival_1": {
+   "boss": {
+    "id": "incubator-40942",
+    "room": 10835
+   },
+   "first": 10827,
+   "from": 10724,
+   "gate": "soloinstanceentrance-40933",
+   "name": "Школьный Коридор Возмужания",
+   "rooms": [
+    10827,
+    10828,
+    10829,
+    10830,
+    10831,
+    10832,
+    10833,
+    10834,
+    10835,
+    10836
+   ],
+   "who": "solo"
+  }
+ },
+ "rooms": {
+  "1": {
+   "exits": [
+    {
+     "at": [
+      18,
+      8
+     ],
+     "id": "exit-7332",
+     "to": 15
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Пристань Мамаши Ро",
+   "world": "plot",
+   "zone": "Плотариум"
+  },
+  "100": {
+   "exits": [
+    {
+     "at": [
+      11,
+      17
+     ],
+     "id": "exit-21222",
+     "to": 99
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      20,
+      17
+     ],
+     "id": "incubator-21217",
+     "kind": "boss",
+     "to": null
+    }
+   ],
+   "name": "Убежище Гожаса",
+   "world": "gojas_dungeon",
+   "zone": "Логово"
+  },
+  "101": {
+   "exits": [
+    {
+     "at": [
+      29,
+      19
+     ],
+     "id": "exit-21722",
+     "to": 57
+    }
+   ],
+   "gates": [
+    {
+     "at": [
+      10,
+      14
+     ],
+     "id": "soloinstanceentrance-42737",
+     "to": 110,
+     "who": "solo",
+     "world": "coliseum_solo"
+    }
+   ],
+   "guards": [],
+   "name": "Колизей",
+   "world": "coliseum",
+   "zone": "Колизей"
+  },
+  "10101": {
+   "exits": [
+    {
+     "at": [
+      24,
+      11
+     ],
+     "id": "exit-23916",
+     "to": 10102
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Таинственная машина Линду",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10102": {
+   "exits": [
+    {
+     "at": [
+      13,
+      25
+     ],
+     "id": "exit-23595",
+     "to": 10101
+    },
+    {
+     "at": [
+      24,
+      12
+     ],
+     "id": "exit-23923",
+     "to": 10103
+    },
+    {
+     "at": [
+      24,
+      24
+     ],
+     "id": "exit-23924",
+     "to": 10106
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Каньон узников",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10103": {
+   "exits": [
+    {
+     "at": [
+      12,
+      24
+     ],
+     "id": "exit-23602",
+     "to": 10102
+    },
+    {
+     "at": [
+      24,
+      12
+     ],
+     "id": "exit-28512",
+     "to": 10104
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Подгорье",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10104": {
+   "exits": [
+    {
+     "at": [
+      24,
+      12
+     ],
+     "id": "exit-23952",
+     "to": 10105
+    },
+    {
+     "at": [
+      24,
+      24
+     ],
+     "id": "exit-23953",
+     "to": 10107
+    },
+    {
+     "at": [
+      15,
+      28
+     ],
+     "id": "exit-23954",
+     "to": 10103
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Пристань Папаши Ро",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10105": {
+   "exits": [
+    {
+     "at": [
+      28,
+      15
+     ],
+     "id": "exit-23973",
+     "to": 10301
+    },
+    {
+     "at": [
+      12,
+      24
+     ],
+     "id": "exit-23974",
+     "to": 10104
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Жучиная поляна",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10106": {
+   "exits": [
+    {
+     "at": [
+      12,
+      12
+     ],
+     "id": "exit-23926",
+     "to": 10102
+    },
+    {
+     "at": [
+      24,
+      24
+     ],
+     "id": "exit-23927",
+     "to": 10109
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Песчаные руины",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10107": {
+   "exits": [
+    {
+     "at": [
+      16,
+      8
+     ],
+     "id": "exit-28493",
+     "to": 10104
+    },
+    {
+     "at": [
+      24,
+      24
+     ],
+     "id": "exit-47958",
+     "to": 10702
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Северные ворота",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10108": {
+   "exits": [
+    {
+     "at": [
+      24,
+      12
+     ],
+     "id": "exit-23917",
+     "to": 10109
+    },
+    {
+     "at": [
+      24,
+      24
+     ],
+     "id": "exit-23918",
+     "to": 10110
+    },
+    {
+     "at": [
+      17,
+      9
+     ],
+     "id": "exit-42593",
+     "to": 10844
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Ущелье зла",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10109": {
+   "exits": [
+    {
+     "at": [
+      12,
+      12
+     ],
+     "id": "exit-23928",
+     "to": 10106
+    },
+    {
+     "at": [
+      24,
+      24
+     ],
+     "id": "exit-23930",
+     "to": 10111
+    },
+    {
+     "at": [
+      14,
+      26
+     ],
+     "id": "exit-23931",
+     "to": 10108
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Западная пустыня",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10110": {
+   "exits": [
+    {
+     "at": [
+      12,
+      12
+     ],
+     "id": "exit-23919",
+     "to": 10108
+    },
+    {
+     "at": [
+      24,
+      12
+     ],
+     "id": "exit-23920",
+     "to": 10111
+    },
+    {
+     "at": [
+      24,
+      24
+     ],
+     "id": "exit-23921",
+     "to": 10112
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Затерянный оазис",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10111": {
+   "exits": [
+    {
+     "at": [
+      12,
+      12
+     ],
+     "id": "exit-23932",
+     "to": 10109
+    },
+    {
+     "at": [
+      24,
+      12
+     ],
+     "id": "exit-23933",
+     "to": 10704
+    },
+    {
+     "at": [
+      12,
+      24
+     ],
+     "id": "exit-23934",
+     "to": 10110
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Западные ворота",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10112": {
+   "exits": [
+    {
+     "at": [
+      12,
+      12
+     ],
+     "id": "exit-23922",
+     "to": 10110
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Лагерь Черного Джека",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "102": {
+   "exits": [
+    {
+     "at": [
+      13,
+      23
+     ],
+     "id": "exit-21117",
+     "to": 89
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      19,
+      14
+     ],
+     "id": "incubator-20897",
+     "kind": "guard",
+     "to": 107
+    }
+   ],
+   "name": "Сталагмитовая тропа",
+   "world": "noob_dungeon",
+   "zone": "Подземелье"
+  },
+  "10201": {
+   "exits": [
+    {
+     "at": [
+      13,
+      12
+     ],
+     "id": "exit-23964",
+     "to": 10705
+    },
+    {
+     "at": [
+      26,
+      23
+     ],
+     "id": "exit-23966",
+     "to": 10203
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Южные ворота",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10202": {
+   "exits": [
+    {
+     "at": [
+      24,
+      24
+     ],
+     "id": "exit-23935",
+     "to": 10204
+    },
+    {
+     "at": [
+      21,
+      12
+     ],
+     "id": "exit-33340",
+     "to": 10750
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Водонапорная башня",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10203": {
+   "exits": [
+    {
+     "at": [
+      12,
+      12
+     ],
+     "id": "exit-23967",
+     "to": 10201
+    },
+    {
+     "at": [
+      24,
+      12
+     ],
+     "id": "exit-23968",
+     "to": 10316
+    },
+    {
+     "at": [
+      24,
+      24
+     ],
+     "id": "exit-23969",
+     "to": 10206
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Водопровод",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10204": {
+   "exits": [
+    {
+     "at": [
+      12,
+      12
+     ],
+     "id": "exit-23936",
+     "to": 10202
+    },
+    {
+     "at": [
+      27,
+      14
+     ],
+     "id": "exit-23937",
+     "to": 10205
+    },
+    {
+     "at": [
+      24,
+      24
+     ],
+     "id": "exit-23938",
+     "to": 10208
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Кактусовая полянка",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10205": {
+   "exits": [
+    {
+     "at": [
+      24,
+      12
+     ],
+     "id": "exit-23950",
+     "to": 10206
+    },
+    {
+     "at": [
+      12,
+      24
+     ],
+     "id": "exit-23951",
+     "to": 10204
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Зеленая тропа",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10206": {
+   "exits": [
+    {
+     "at": [
+      12,
+      12
+     ],
+     "id": "exit-23970",
+     "to": 10203
+    },
+    {
+     "at": [
+      24,
+      12
+     ],
+     "id": "exit-23971",
+     "to": 10207
+    },
+    {
+     "at": [
+      12,
+      24
+     ],
+     "id": "exit-23972",
+     "to": 10205
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Зеленый перекресток",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10207": {
+   "exits": [
+    {
+     "at": [
+      11,
+      13
+     ],
+     "id": "exit-23986",
+     "to": 10316
+    },
+    {
+     "at": [
+      26,
+      14
+     ],
+     "id": "exit-23987",
+     "to": 10407
+    },
+    {
+     "at": [
+      12,
+      25
+     ],
+     "id": "exit-23988",
+     "to": 10206
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Старое капище",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10208": {
+   "exits": [
+    {
+     "at": [
+      12,
+      12
+     ],
+     "id": "exit-23939",
+     "to": 10204
+    },
+    {
+     "at": [
+      24,
+      24
+     ],
+     "id": "exit-23940",
+     "to": 10209
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Старая башня",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10209": {
+   "exits": [
+    {
+     "at": [
+      12,
+      12
+     ],
+     "id": "exit-23941",
+     "to": 10208
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Убежище Розовой пумтеры",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10301": {
+   "exits": [
+    {
+     "at": [
+      24,
+      12
+     ],
+     "id": "exit-23989",
+     "to": 10302
+    },
+    {
+     "at": [
+      17,
+      26
+     ],
+     "id": "exit-23990",
+     "to": 10105
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Зеленый холм",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10302": {
+   "exits": [
+    {
+     "at": [
+      24,
+      12
+     ],
+     "id": "exit-24000",
+     "to": 10303
+    },
+    {
+     "at": [
+      22,
+      26
+     ],
+     "id": "exit-24001",
+     "to": 10306
+    },
+    {
+     "at": [
+      12,
+      24
+     ],
+     "id": "exit-24002",
+     "to": 10301
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Пограничье кактусов",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10303": {
+   "exits": [
+    {
+     "at": [
+      13,
+      23
+     ],
+     "id": "exit-24015",
+     "to": 10302
+    },
+    {
+     "at": [
+      24,
+      12
+     ],
+     "id": "exit-32595",
+     "to": 10744
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Заросли кактусов",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10304": {
+   "exits": [
+    {
+     "at": [
+      24,
+      12
+     ],
+     "id": "exit-24044",
+     "to": 10305
+    },
+    {
+     "at": [
+      14,
+      24
+     ],
+     "id": "exit-32602",
+     "to": 10744
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Лестница судьбы",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10305": {
+   "exits": [
+    {
+     "at": [
+      12,
+      24
+     ],
+     "id": "exit-24055",
+     "to": 10304
+    },
+    {
+     "at": [
+      28,
+      14
+     ],
+     "id": "exit-32529",
+     "to": 10745
+    },
+    {
+     "at": [
+      12,
+      12
+     ],
+     "id": "exit-32530",
+     "to": 10742
+    },
+    {
+     "at": [
+      25,
+      25
+     ],
+     "id": "exit-32531",
+     "to": 10309
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Каштановый перекресток",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10306": {
+   "exits": [
+    {
+     "at": [
+      28,
+      16
+     ],
+     "id": "exit-24004",
+     "to": 10307
+    },
+    {
+     "at": [
+      25,
+      25
+     ],
+     "id": "exit-24005",
+     "to": 10310
+    },
+    {
+     "at": [
+      13,
+      16
+     ],
+     "id": "exit-32528",
+     "to": 10302
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Рыбный обрыв",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10307": {
+   "exits": [
+    {
+     "at": [
+      20,
+      9
+     ],
+     "id": "exit-24016",
+     "to": 10747
+    },
+    {
+     "at": [
+      15,
+      28
+     ],
+     "id": "exit-24017",
+     "to": 10306
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Окраина Кактус-лагеря",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10308": {
+   "exits": [
+    {
+     "at": [
+      24,
+      24
+     ],
+     "id": "exit-24047",
+     "to": 10401
+    },
+    {
+     "at": [
+      13,
+      26
+     ],
+     "id": "exit-24048",
+     "to": 10747
+    },
+    {
+     "at": [
+      28,
+      14
+     ],
+     "id": "exit-32596",
+     "to": 10309
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Лагерь Кактус-клана",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10309": {
+   "exits": [
+    {
+     "at": [
+      12,
+      12
+     ],
+     "id": "exit-32597",
+     "to": 10305
+    },
+    {
+     "at": [
+      12,
+      24
+     ],
+     "id": "exit-32598",
+     "to": 10308
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Руины храма Линду",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10310": {
+   "exits": [
+    {
+     "at": [
+      15,
+      14
+     ],
+     "id": "exit-24003",
+     "to": 10306
+    },
+    {
+     "at": [
+      28,
+      14
+     ],
+     "id": "exit-24006",
+     "to": 10311
+    },
+    {
+     "at": [
+      25,
+      25
+     ],
+     "id": "exit-24007",
+     "to": 10313
+    },
+    {
+     "at": [
+      13,
+      20
+     ],
+     "id": "exit-42597",
+     "to": 10733
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Норный холм",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10311": {
+   "exits": [
+    {
+     "at": [
+      9,
+      22
+     ],
+     "id": "exit-24019",
+     "to": 10310
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Танцплощадка",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10312": {
+   "exits": [
+    {
+     "at": [
+      24,
+      24
+     ],
+     "id": "exit-23991",
+     "to": 10315
+    },
+    {
+     "at": [
+      13,
+      19
+     ],
+     "id": "exit-23992",
+     "to": 10706
+    },
+    {
+     "at": [
+      22,
+      10
+     ],
+     "id": "exit-32600",
+     "to": 10313
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Восточные ворота",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10313": {
+   "exits": [
+    {
+     "at": [
+      13,
+      14
+     ],
+     "id": "exit-24008",
+     "to": 10310
+    },
+    {
+     "at": [
+      22,
+      10
+     ],
+     "id": "exit-24009",
+     "to": 10401
+    },
+    {
+     "at": [
+      15,
+      28
+     ],
+     "id": "exit-32716",
+     "to": 10312
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Нетронутый караван",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10314": {
+   "exits": [
+    {
+     "at": [
+      23,
+      11
+     ],
+     "id": "exit-23980",
+     "to": 10315
+    },
+    {
+     "at": [
+      24,
+      24
+     ],
+     "id": "exit-23981",
+     "to": 10316
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Верблюжий уголок",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10315": {
+   "exits": [
+    {
+     "at": [
+      12,
+      12
+     ],
+     "id": "exit-23993",
+     "to": 10312
+    },
+    {
+     "at": [
+      12,
+      22
+     ],
+     "id": "exit-23995",
+     "to": 10314
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Морская лаборатория",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10316": {
+   "exits": [
+    {
+     "at": [
+      12,
+      12
+     ],
+     "id": "exit-23983",
+     "to": 10314
+    },
+    {
+     "at": [
+      28,
+      21
+     ],
+     "id": "exit-23984",
+     "to": 10207
+    },
+    {
+     "at": [
+      8,
+      20
+     ],
+     "id": "exit-23985",
+     "to": 10203
+    },
+    {
+     "at": [
+      22,
+      9
+     ],
+     "id": "exit-42343",
+     "to": 10726
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Поляна гневного кактуса",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10401": {
+   "exits": [
+    {
+     "at": [
+      13,
+      13
+     ],
+     "id": "exit-24020",
+     "to": 10308
+    }
+   ],
+   "gates": [
+    {
+     "at": [
+      12,
+      19
+     ],
+     "id": "groupinstanceentrance-46148",
+     "to": 10403,
+     "who": "group",
+     "world": "fashar_ruins"
+    },
+    {
+     "at": [
+      12,
+      19
+     ],
+     "id": "groupinstanceentrance-46149",
+     "to": 10503,
+     "who": "group",
+     "world": "fashar_camp"
+    }
+   ],
+   "guards": [],
+   "name": "Заброшенные руины",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10402": {
+   "exits": [
+    {
+     "at": [
+      24,
+      12
+     ],
+     "id": "exit-24011",
+     "to": 10403
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Домик Кабо",
+   "world": "fashar_ruins",
+   "zone": "Ruins_of_ancient_city"
+  },
+  "10403": {
+   "exits": [
+    {
+     "at": [
+      13,
+      24
+     ],
+     "id": "exit-24025",
+     "to": 10402
+    },
+    {
+     "at": [
+      23,
+      12
+     ],
+     "id": "exit-24026",
+     "to": 10404
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      13,
+      24
+     ],
+     "id": "incubator-46125",
+     "kind": "guard",
+     "to": 10402
+    }
+   ],
+   "name": "Вход в заброшенный город",
+   "world": "fashar_ruins",
+   "zone": "Ruins_of_ancient_city"
+  },
+  "10404": {
+   "exits": [
+    {
+     "at": [
+      24,
+      22
+     ],
+     "id": "exit-24037",
+     "to": 10405
+    },
+    {
+     "at": [
+      12,
+      23
+     ],
+     "id": "exit-24038",
+     "to": 10403
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      23,
+      23
+     ],
+     "id": "incubator-46127",
+     "kind": "guard",
+     "to": 10405
+    }
+   ],
+   "name": "Не найденные руины",
+   "world": "fashar_ruins",
+   "zone": "Ruins_of_ancient_city"
+  },
+  "10405": {
+   "exits": [
+    {
+     "at": [
+      20,
+      11
+     ],
+     "id": "exit-24039",
+     "to": 10406
+    },
+    {
+     "at": [
+      13,
+      10
+     ],
+     "id": "exit-24040",
+     "to": 10404
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      23,
+      24
+     ],
+     "id": "incubator-46128",
+     "kind": "guard",
+     "to": 10410
+    }
+   ],
+   "name": "Тропа кабуги",
+   "world": "fashar_ruins",
+   "zone": "Ruins_of_ancient_city"
+  },
+  "10406": {
+   "exits": [
+    {
+     "at": [
+      17,
+      30
+     ],
+     "id": "exit-24054",
+     "to": 10405
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Палатка Бинэко",
+   "world": "fashar_ruins",
+   "zone": "Ruins_of_ancient_city"
+  },
+  "10407": {
+   "exits": [
+    {
+     "at": [
+      23,
+      13
+     ],
+     "id": "exit-23996",
+     "to": 10408
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      21,
+      27
+     ],
+     "id": "incubator-46133",
+     "kind": "guard",
+     "to": 10411
+    }
+   ],
+   "name": "Главная площадь",
+   "world": "fashar_ruins",
+   "zone": "Ruins_of_ancient_city"
+  },
+  "10408": {
+   "exits": [
+    {
+     "at": [
+      23,
+      12
+     ],
+     "id": "exit-24013",
+     "to": 10409
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      12,
+      24
+     ],
+     "id": "incubator-46134",
+     "kind": "guard",
+     "to": 10407
+    }
+   ],
+   "name": "Песчаный холм",
+   "world": "fashar_ruins",
+   "zone": "Ruins_of_ancient_city"
+  },
+  "10409": {
+   "exits": [
+    {
+     "at": [
+      23,
+      12
+     ],
+     "id": "exit-24027",
+     "to": 10410
+    },
+    {
+     "at": [
+      22,
+      26
+     ],
+     "id": "exit-24028",
+     "to": 10412
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      15,
+      27
+     ],
+     "id": "incubator-46131",
+     "kind": "guard",
+     "to": 10408
+    }
+   ],
+   "name": "Красные руины",
+   "world": "fashar_ruins",
+   "zone": "Ruins_of_ancient_city"
+  },
+  "10410": {
+   "exits": [
+    {
+     "at": [
+      14,
+      12
+     ],
+     "id": "exit-24042",
+     "to": 10405
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      17,
+      28
+     ],
+     "id": "incubator-46129",
+     "kind": "guard",
+     "to": 10409
+    }
+   ],
+   "name": "Игровая площадка",
+   "world": "fashar_ruins",
+   "zone": "Ruins_of_ancient_city"
+  },
+  "10411": {
+   "exits": [
+    {
+     "at": [
+      14,
+      14
+     ],
+     "id": "exit-23999",
+     "to": 10407
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      23,
+      22
+     ],
+     "id": "incubator-46135",
+     "kind": "boss",
+     "to": null
+    }
+   ],
+   "name": "Двор госпожи Алекры",
+   "world": "fashar_ruins",
+   "zone": "Ruins_of_ancient_city"
+  },
+  "10412": {
+   "exits": [
+    {
+     "at": [
+      15,
+      9
+     ],
+     "id": "exit-24030",
+     "to": 10409
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Уголок Дженэки",
+   "world": "fashar_ruins",
+   "zone": "Ruins_of_ancient_city"
+  },
+  "10501": {
+   "exits": [
+    {
+     "at": [
+      24,
+      24
+     ],
+     "id": "exit-24050",
+     "to": 10504
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Идущие вместе",
+   "world": "fashar_camp",
+   "zone": "Main_kabudo_camp"
+  },
+  "10502": {
+   "exits": [
+    {
+     "at": [
+      24,
+      24
+     ],
+     "id": "exit-24061",
+     "to": 10506
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Кузница Кабая",
+   "world": "fashar_camp",
+   "zone": "Main_kabudo_camp"
+  },
+  "10503": {
+   "exits": [],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      24,
+      13
+     ],
+     "id": "incubator-46140",
+     "kind": "guard",
+     "to": 10504
+    }
+   ],
+   "name": "Вход в лагерь Кабудо",
+   "world": "fashar_camp",
+   "zone": "Main_kabudo_camp"
+  },
+  "10504": {
+   "exits": [
+    {
+     "at": [
+      12,
+      14
+     ],
+     "id": "exit-24052",
+     "to": 10501
+    },
+    {
+     "at": [
+      16,
+      29
+     ],
+     "id": "exit-24053",
+     "to": 10503
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      29,
+      19
+     ],
+     "id": "incubator-46141",
+     "kind": "guard",
+     "to": 10505
+    }
+   ],
+   "name": "Оружейный двор",
+   "world": "fashar_camp",
+   "zone": "Main_kabudo_camp"
+  },
+  "10505": {
+   "exits": [
+    {
+     "at": [
+      13,
+      24
+     ],
+     "id": "exit-24058",
+     "to": 10504
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      27,
+      15
+     ],
+     "id": "incubator-46143",
+     "kind": "guard",
+     "to": 10506
+    }
+   ],
+   "name": "Молельная площадь",
+   "world": "fashar_camp",
+   "zone": "Main_kabudo_camp"
+  },
+  "10506": {
+   "exits": [
+    {
+     "at": [
+      10,
+      16
+     ],
+     "id": "exit-24062",
+     "to": 10502
+    },
+    {
+     "at": [
+      14,
+      27
+     ],
+     "id": "exit-24064",
+     "to": 10505
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      23,
+      26
+     ],
+     "id": "incubator-46144",
+     "kind": "guard",
+     "to": 10508
+    }
+   ],
+   "name": "Храм Кабудо",
+   "world": "fashar_camp",
+   "zone": "Main_kabudo_camp"
+  },
+  "10507": {
+   "exits": [
+    {
+     "at": [
+      9,
+      17
+     ],
+     "id": "exit-24059",
+     "to": 10509
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Вычеркнутая локация",
+   "world": "fashar_camp",
+   "zone": "Main_kabudo_camp"
+  },
+  "10508": {
+   "exits": [
+    {
+     "at": [
+      12,
+      15
+     ],
+     "id": "exit-24065",
+     "to": 10506
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      28,
+      16
+     ],
+     "id": "incubator-46146",
+     "kind": "guard",
+     "to": 10509
+    }
+   ],
+   "name": "Окраина лагеря Кабудо",
+   "world": "fashar_camp",
+   "zone": "Main_kabudo_camp"
+  },
+  "10509": {
+   "exits": [
+    {
+     "at": [
+      9,
+      14
+     ],
+     "id": "exit-24068",
+     "to": 10508
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      18,
+      18
+     ],
+     "id": "incubator-46147",
+     "kind": "boss",
+     "to": null
+    }
+   ],
+   "name": "Пропасть Линду",
+   "world": "fashar_camp",
+   "zone": "Main_kabudo_camp"
+  },
+  "107": {
+   "exits": [
+    {
+     "at": [
+      19,
+      28
+     ],
+     "id": "exit-21118",
+     "to": 102
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      19,
+      14
+     ],
+     "id": "incubator-20898",
+     "kind": "guard",
+     "to": 108
+    }
+   ],
+   "name": "Черепастая площадка",
+   "world": "noob_dungeon",
+   "zone": "Подземелье"
+  },
+  "10701": {
+   "exits": [
+    {
+     "at": [
+      27,
+      14
+     ],
+     "id": "exit-23944",
+     "to": 10702
+    },
+    {
+     "at": [
+      18,
+      30
+     ],
+     "id": "exit-23945",
+     "to": 10704
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Лаборатория Лвеонардо",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10702": {
+   "exits": [
+    {
+     "at": [
+      12,
+      11
+     ],
+     "id": "exit-23957",
+     "to": 10107
+    },
+    {
+     "at": [
+      21,
+      8
+     ],
+     "id": "exit-23958",
+     "to": 10703
+    },
+    {
+     "at": [
+      24,
+      25
+     ],
+     "id": "exit-23959",
+     "to": 10705
+    },
+    {
+     "at": [
+      11,
+      24
+     ],
+     "id": "exit-23960",
+     "to": 10701
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Торговая площадь",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10703": {
+   "exits": [
+    {
+     "at": [
+      24,
+      24
+     ],
+     "id": "exit-23975",
+     "to": 10706
+    },
+    {
+     "at": [
+      14,
+      24
+     ],
+     "id": "exit-23976",
+     "to": 10702
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Ювелирный ряд",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10704": {
+   "exits": [
+    {
+     "at": [
+      14,
+      10
+     ],
+     "id": "exit-23947",
+     "to": 10701
+    },
+    {
+     "at": [
+      24,
+      11
+     ],
+     "id": "exit-23948",
+     "to": 10705
+    },
+    {
+     "at": [
+      17,
+      29
+     ],
+     "id": "exit-23949",
+     "to": 10111
+    },
+    {
+     "at": [
+      22,
+      22
+     ],
+     "id": "exit-40323",
+     "to": 10723
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Портал в Метрополию",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10705": {
+   "exits": [
+    {
+     "at": [
+      11,
+      12
+     ],
+     "id": "exit-23961",
+     "to": 10702
+    },
+    {
+     "at": [
+      29,
+      16
+     ],
+     "id": "exit-23962",
+     "to": 10706
+    },
+    {
+     "at": [
+      9,
+      22
+     ],
+     "id": "exit-23963",
+     "to": 10704
+    },
+    {
+     "at": [
+      17,
+      24
+     ],
+     "id": "exit-28596",
+     "to": 10201
+    },
+    {
+     "at": [
+      21,
+      18
+     ],
+     "id": "exit-28597",
+     "to": 10707
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "База Фашара",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10706": {
+   "exits": [
+    {
+     "at": [
+      9,
+      16
+     ],
+     "id": "exit-23977",
+     "to": 10703
+    },
+    {
+     "at": [
+      25,
+      13
+     ],
+     "id": "exit-23978",
+     "to": 10312
+    },
+    {
+     "at": [
+      15,
+      27
+     ],
+     "id": "exit-28482",
+     "to": 10705
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Дипломатический квартал",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10707": {
+   "exits": [
+    {
+     "at": [
+      20,
+      28
+     ],
+     "id": "exit-28654",
+     "to": 10705
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Бункер Сашоа",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10708": {
+   "exits": [],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      17,
+      8
+     ],
+     "id": "incubator-24109",
+     "kind": "guard",
+     "to": 10712
+    }
+   ],
+   "name": "Вход в Нору",
+   "world": "incubator_plot",
+   "zone": "Инкубатор"
+  },
+  "10710": {
+   "exits": [
+    {
+     "at": [
+      8,
+      18
+     ],
+     "id": "exit-24914",
+     "to": 10712
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      18,
+      9
+     ],
+     "id": "incubator-24260",
+     "kind": "boss",
+     "to": null
+    }
+   ],
+   "name": "Логово Сталка",
+   "world": "incubator_plot",
+   "zone": "Инкубатор"
+  },
+  "10711": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "sahara SKIP",
+   "world": "hello_world",
+   "zone": "farshar_test"
+  },
+  "10712": {
+   "exits": [
+    {
+     "at": [
+      16,
+      27
+     ],
+     "id": "exit-24192",
+     "to": 10708
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      19,
+      12
+     ],
+     "id": "incubator-24191",
+     "kind": "guard",
+     "to": 10710
+    }
+   ],
+   "name": "Инкубатор",
+   "world": "incubator_plot",
+   "zone": "Инкубатор"
+  },
+  "10719": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "arena7 SKIP",
+   "world": "raft_",
+   "zone": "arena"
+  },
+  "10720": {
+   "exits": [
+    {
+     "at": [
+      21,
+      27
+     ],
+     "id": "exit-31092",
+     "to": 10722
+    },
+    {
+     "at": [
+      28,
+      15
+     ],
+     "id": "exit-31093",
+     "to": 10721
+    },
+    {
+     "at": [
+      15,
+      28
+     ],
+     "id": "exit-42468",
+     "to": 10848
+    },
+    {
+     "at": [
+      10,
+      16
+     ],
+     "id": "exit-46210",
+     "to": 10843
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Портал на К.",
+   "world": "metropolis",
+   "zone": "metropolis"
+  },
+  "10721": {
+   "exits": [
+    {
+     "at": [
+      14,
+      27
+     ],
+     "id": "exit-31094",
+     "to": 10720
+    },
+    {
+     "at": [
+      15,
+      15
+     ],
+     "id": "exit-44605",
+     "to": 10754
+    },
+    {
+     "at": [
+      18,
+      30
+     ],
+     "id": "exit-47696",
+     "to": 10722
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Лавка Аркуды",
+   "world": "metropolis",
+   "zone": "metropolis"
+  },
+  "10722": {
+   "exits": [
+    {
+     "at": [
+      18,
+      30
+     ],
+     "id": "exit-31088",
+     "to": 10724
+    },
+    {
+     "at": [
+      25,
+      23
+     ],
+     "id": "exit-31089",
+     "to": 10723
+    },
+    {
+     "at": [
+      15,
+      9
+     ],
+     "id": "exit-31091",
+     "to": 10720
+    },
+    {
+     "at": [
+      18,
+      30
+     ],
+     "id": "exit-32318",
+     "to": 10777
+    },
+    {
+     "at": [
+      8,
+      17
+     ],
+     "id": "exit-42465",
+     "to": 10848
+    },
+    {
+     "at": [
+      18,
+      30
+     ],
+     "id": "exit-42601",
+     "to": 10790
+    },
+    {
+     "at": [
+      18,
+      30
+     ],
+     "id": "exit-47087",
+     "to": 666
+    },
+    {
+     "at": [
+      24,
+      11
+     ],
+     "id": "exit-47697",
+     "to": 10721
+    },
+    {
+     "at": [
+      19,
+      30
+     ],
+     "id": "exit-47875",
+     "to": 10900
+    },
+    {
+     "at": [
+      19,
+      30
+     ],
+     "id": "exit-52227",
+     "to": 20115
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Центральная площадь",
+   "world": "metropolis",
+   "zone": "metropolis"
+  },
+  "10723": {
+   "exits": [
+    {
+     "at": [
+      9,
+      22
+     ],
+     "id": "exit-31090",
+     "to": 10722
+    },
+    {
+     "at": [
+      19,
+      15
+     ],
+     "id": "exit-31830",
+     "to": 10104
+    },
+    {
+     "at": [
+      19,
+      14
+     ],
+     "id": "exit-40324",
+     "to": 10704
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Портал на Фашар",
+   "world": "metropolis",
+   "zone": "metropolis"
+  },
+  "10724": {
+   "exits": [
+    {
+     "at": [
+      24,
+      10
+     ],
+     "id": "exit-31087",
+     "to": 10722
+    },
+    {
+     "at": [
+      19,
+      15
+     ],
+     "id": "exit-41947",
+     "to": 57
+    }
+   ],
+   "gates": [
+    {
+     "at": [
+      25,
+      18
+     ],
+     "id": "soloinstanceentrance-40933",
+     "to": 10827,
+     "who": "solo",
+     "world": "solo_survival_1"
+    }
+   ],
+   "guards": [],
+   "name": "Портал на Плотариум",
+   "world": "metropolis",
+   "zone": "metropolis"
+  },
+  "10726": {
+   "exits": [
+    {
+     "at": [
+      21,
+      9
+     ],
+     "id": "exit-42342",
+     "to": 10316
+    }
+   ],
+   "gates": [
+    {
+     "at": [
+      15,
+      14
+     ],
+     "id": "groupinstanceentrance-42291",
+     "to": 10730,
+     "who": "group",
+     "world": "fashar_dungeon2"
+    }
+   ],
+   "guards": [],
+   "name": "Распределитель Тути",
+   "world": "fashar",
+   "zone": "fashar_dungeon_entrance2"
+  },
+  "10727": {
+   "exits": [],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      15,
+      15
+     ],
+     "id": "incubator-41892",
+     "kind": "guard",
+     "to": 10728
+    }
+   ],
+   "name": "Лагерь Матата",
+   "world": "fashar_dungeon1",
+   "zone": "fashar_dungeon1"
+  },
+  "10728": {
+   "exits": [
+    {
+     "at": [
+      30,
+      19
+     ],
+     "id": "exit-41893",
+     "to": 10727
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      12,
+      22
+     ],
+     "id": "incubator-41894",
+     "kind": "guard",
+     "to": 10729
+    }
+   ],
+   "name": "Водопровод Матата",
+   "world": "fashar_dungeon1",
+   "zone": "fashar_dungeon1"
+  },
+  "10729": {
+   "exits": [
+    {
+     "at": [
+      26,
+      13
+     ],
+     "id": "exit-41895",
+     "to": 10728
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      14,
+      21
+     ],
+     "id": "incubator-41896",
+     "kind": "boss",
+     "to": null
+    }
+   ],
+   "name": "Тупик Матата",
+   "world": "fashar_dungeon1",
+   "zone": "fashar_dungeon1"
+  },
+  "10730": {
+   "exits": [],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      12,
+      14
+     ],
+     "id": "incubator-42323",
+     "kind": "guard",
+     "to": 10731
+    }
+   ],
+   "name": "Лагерь Мелькотепа",
+   "world": "fashar_dungeon2",
+   "zone": "fashar_dungeon2"
+  },
+  "10731": {
+   "exits": [
+    {
+     "at": [
+      24,
+      25
+     ],
+     "id": "exit-42338",
+     "to": 10730
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      21,
+      11
+     ],
+     "id": "incubator-42336",
+     "kind": "guard",
+     "to": 10732
+    }
+   ],
+   "name": "Резервуары Мелькотепа",
+   "world": "fashar_dungeon2",
+   "zone": "fashar_dungeon2"
+  },
+  "10732": {
+   "exits": [
+    {
+     "at": [
+      12,
+      23
+     ],
+     "id": "exit-42339",
+     "to": 10731
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      26,
+      15
+     ],
+     "id": "incubator-42337",
+     "kind": "boss",
+     "to": null
+    }
+   ],
+   "name": "Главный Насос",
+   "world": "fashar_dungeon2",
+   "zone": "fashar_dungeon2"
+  },
+  "10733": {
+   "exits": [
+    {
+     "at": [
+      18,
+      7
+     ],
+     "id": "exit-42596",
+     "to": 10310
+    }
+   ],
+   "gates": [
+    {
+     "at": [
+      12,
+      19
+     ],
+     "id": "groupinstanceentrance-42531",
+     "to": 10737,
+     "who": "group",
+     "world": "fashar_dungeon4"
+    }
+   ],
+   "guards": [],
+   "name": "Распределитель Турума",
+   "world": "fashar",
+   "zone": "fashar_dungeon_entrance4"
+  },
+  "10734": {
+   "exits": [],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      15,
+      14
+     ],
+     "id": "incubator-42514",
+     "kind": "guard",
+     "to": 10735
+    }
+   ],
+   "name": "Пещера Свирепых Коро",
+   "world": "fashar_dungeon3",
+   "zone": "fashar_dungeon3"
+  },
+  "10735": {
+   "exits": [
+    {
+     "at": [
+      24,
+      25
+     ],
+     "id": "exit-42517",
+     "to": 10734
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      22,
+      10
+     ],
+     "id": "incubator-42515",
+     "kind": "guard",
+     "to": 10736
+    }
+   ],
+   "name": "Пещера Короссы",
+   "world": "fashar_dungeon3",
+   "zone": "fashar_dungeon3"
+  },
+  "10736": {
+   "exits": [
+    {
+     "at": [
+      12,
+      23
+     ],
+     "id": "exit-42518",
+     "to": 10735
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      19,
+      15
+     ],
+     "id": "incubator-42516",
+     "kind": "boss",
+     "to": null
+    }
+   ],
+   "name": "Логово Короссы",
+   "world": "fashar_dungeon3",
+   "zone": "fashar_dungeon3"
+  },
+  "10737": {
+   "exits": [],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      15,
+      14
+     ],
+     "id": "incubator-42587",
+     "kind": "guard",
+     "to": 10738
+    }
+   ],
+   "name": "Пещера Черепотунов",
+   "world": "fashar_dungeon4",
+   "zone": "fashar_dungeon4"
+  },
+  "10738": {
+   "exits": [
+    {
+     "at": [
+      27,
+      22
+     ],
+     "id": "exit-42590",
+     "to": 10737
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      10,
+      18
+     ],
+     "id": "incubator-42588",
+     "kind": "guard",
+     "to": 10739
+    }
+   ],
+   "name": "Пещера Дзяри ",
+   "world": "fashar_dungeon4",
+   "zone": "fashar_dungeon4"
+  },
+  "10739": {
+   "exits": [
+    {
+     "at": [
+      22,
+      11
+     ],
+     "id": "exit-42591",
+     "to": 10738
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      17,
+      19
+     ],
+     "id": "incubator-42589",
+     "kind": "boss",
+     "to": null
+    }
+   ],
+   "name": "Логово Чере",
+   "world": "fashar_dungeon4",
+   "zone": "fashar_dungeon4"
+  },
+  "10741": {
+   "exits": [
+    {
+     "at": [
+      25,
+      25
+     ],
+     "id": "exit-32536",
+     "to": 10744
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Бассейн удачи",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10742": {
+   "exits": [
+    {
+     "at": [
+      28,
+      14
+     ],
+     "id": "exit-32587",
+     "to": 10743
+    },
+    {
+     "at": [
+      24,
+      24
+     ],
+     "id": "exit-34057",
+     "to": 10305
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Кактус-роща",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10743": {
+   "exits": [
+    {
+     "at": [
+      25,
+      25
+     ],
+     "id": "exit-32588",
+     "to": 10745
+    },
+    {
+     "at": [
+      11,
+      22
+     ],
+     "id": "exit-32589",
+     "to": 10742
+    },
+    {
+     "at": [
+      22,
+      11
+     ],
+     "id": "exit-45555",
+     "to": 10749
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Убежище Хорхе",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10744": {
+   "exits": [
+    {
+     "at": [
+      25,
+      25
+     ],
+     "id": "exit-32532",
+     "to": 10747
+    },
+    {
+     "at": [
+      13,
+      25
+     ],
+     "id": "exit-32535",
+     "to": 10303
+    },
+    {
+     "at": [
+      17,
+      14
+     ],
+     "id": "exit-33986",
+     "to": 10741
+    },
+    {
+     "at": [
+      29,
+      17
+     ],
+     "id": "exit-33987",
+     "to": 10304
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Лавка древностей",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10745": {
+   "exits": [
+    {
+     "at": [
+      28,
+      14
+     ],
+     "id": "exit-32590",
+     "to": 10746
+    },
+    {
+     "at": [
+      16,
+      29
+     ],
+     "id": "exit-32591",
+     "to": 10305
+    },
+    {
+     "at": [
+      13,
+      10
+     ],
+     "id": "exit-35912",
+     "to": 10743
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Заброшенная деревня",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10746": {
+   "exits": [
+    {
+     "at": [
+      11,
+      23
+     ],
+     "id": "exit-32592",
+     "to": 10745
+    },
+    {
+     "at": [
+      25,
+      24
+     ],
+     "id": "exit-32593",
+     "to": 10748
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Кактус-пастбище",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10747": {
+   "exits": [
+    {
+     "at": [
+      12,
+      24
+     ],
+     "id": "exit-32539",
+     "to": 10307
+    },
+    {
+     "at": [
+      12,
+      12
+     ],
+     "id": "exit-32718",
+     "to": 10744
+    },
+    {
+     "at": [
+      26,
+      14
+     ],
+     "id": "exit-35927",
+     "to": 10308
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Центр Кактус-лагеря",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10748": {
+   "exits": [
+    {
+     "at": [
+      12,
+      12
+     ],
+     "id": "exit-32594",
+     "to": 10746
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Привал рыбака",
+   "world": "fashar",
+   "zone": "fashar_all"
+  },
+  "10749": {
+   "exits": [
+    {
+     "at": [
+      10,
+      21
+     ],
+     "id": "exit-45556",
+     "to": 10743
+    }
+   ],
+   "gates": [
+    {
+     "at": [
+      12,
+      19
+     ],
+     "id": "groupinstanceentrance-45558",
+     "to": 10894,
+     "who": "group",
+     "world": "fashar_dungeon5"
+    }
+   ],
+   "guards": [],
+   "name": "Прорабская Луизы",
+   "world": "fashar",
+   "zone": "fashar_dungeon_entrance5"
+  },
+  "10750": {
+   "exits": [
+    {
+     "at": [
+      21,
+      12
+     ],
+     "id": "exit-33341",
+     "to": 10202
+    },
+    {
+     "at": [
+      21,
+      12
+     ],
+     "id": "exit-40512",
+     "to": 10202
+    }
+   ],
+   "gates": [
+    {
+     "at": [
+      15,
+      14
+     ],
+     "id": "groupinstanceentrance-33342",
+     "to": 10727,
+     "who": "group",
+     "world": "fashar_dungeon1"
+    },
+    {
+     "at": [
+      20,
+      20
+     ],
+     "id": "soloinstanceentrance-40471",
+     "to": 10825,
+     "who": "solo",
+     "world": "hidden_world_1"
+    },
+    {
+     "at": [
+      15,
+      14
+     ],
+     "id": "groupinstanceentrance-42290",
+     "to": 10727,
+     "who": "group",
+     "world": "fashar_dungeon1"
+    }
+   ],
+   "guards": [],
+   "name": "Диспетчерская О'Мари",
+   "world": "fashar",
+   "zone": "fashar_dungeon_entrance1"
+  },
+  "10753": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Арена Немедленой Расправы",
+   "world": "raft_battleground_never",
+   "zone": "arena"
+  },
+  "10754": {
+   "exits": [
+    {
+     "at": [
+      25,
+      11
+     ],
+     "id": "exit-30615",
+     "to": 10755
+    },
+    {
+     "at": [
+      10,
+      22
+     ],
+     "id": "exit-31201",
+     "to": 10721
+    },
+    {
+     "at": [
+      25,
+      11
+     ],
+     "id": "exit-44571",
+     "to": 10874
+    }
+   ],
+   "gates": [
+    {
+     "at": [
+      15,
+      15
+     ],
+     "id": "groupinstanceentrance-31756",
+     "to": 10755,
+     "who": "group",
+     "world": "ghost_world"
+    },
+    {
+     "at": [
+      15,
+      15
+     ],
+     "id": "groupinstanceentrance-44606",
+     "to": 10874,
+     "who": "group",
+     "world": "ghost_world_hc"
+    }
+   ],
+   "guards": [],
+   "name": "Чистилище",
+   "world": "metropolis_ghost",
+   "zone": "metropolis"
+  },
+  "10755": {
+   "exits": [
+    {
+     "at": [
+      10,
+      13
+     ],
+     "id": "exit-30617",
+     "to": 10756
+    },
+    {
+     "at": [
+      23,
+      10
+     ],
+     "id": "exit-30618",
+     "to": 10758
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Вход в Призрачный мир",
+   "world": "ghost_world",
+   "zone": "Призрачный мир"
+  },
+  "10756": {
+   "exits": [
+    {
+     "at": [
+      25,
+      24
+     ],
+     "id": "exit-30616",
+     "to": 10755
+    },
+    {
+     "at": [
+      13,
+      10
+     ],
+     "id": "exit-30622",
+     "to": 10757
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Призрачный остров",
+   "world": "ghost_world",
+   "zone": "Призрачный мир"
+  },
+  "10757": {
+   "exits": [
+    {
+     "at": [
+      26,
+      23
+     ],
+     "id": "exit-30623",
+     "to": 10756
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Логово Душееда",
+   "world": "ghost_world",
+   "zone": "Призрачный мир"
+  },
+  "10758": {
+   "exits": [
+    {
+     "at": [
+      10,
+      23
+     ],
+     "id": "exit-30619",
+     "to": 10755
+    },
+    {
+     "at": [
+      23,
+      10
+     ],
+     "id": "exit-30620",
+     "to": 10759
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Призрачная тропа",
+   "world": "ghost_world",
+   "zone": "Призрачный мир "
+  },
+  "10759": {
+   "exits": [
+    {
+     "at": [
+      12,
+      24
+     ],
+     "id": "exit-30621",
+     "to": 10758
+    },
+    {
+     "at": [
+      17,
+      7
+     ],
+     "id": "exit-30874",
+     "to": 10760
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Подход к цитадели",
+   "world": "ghost_world",
+   "zone": "Призрачный мир"
+  },
+  "10760": {
+   "exits": [
+    {
+     "at": [
+      9,
+      21
+     ],
+     "id": "exit-30871",
+     "to": 10759
+    },
+    {
+     "at": [
+      20,
+      9
+     ],
+     "id": "exit-30873",
+     "to": 10761
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Прихожая",
+   "world": "ghost_world",
+   "zone": "Призрачный мир"
+  },
+  "10761": {
+   "exits": [
+    {
+     "at": [
+      11,
+      24
+     ],
+     "id": "exit-30872",
+     "to": 10760
+    },
+    {
+     "at": [
+      24,
+      24
+     ],
+     "id": "exit-30875",
+     "to": 10762
+    },
+    {
+     "at": [
+      12,
+      11
+     ],
+     "id": "exit-31074",
+     "to": 10765
+    },
+    {
+     "at": [
+      28,
+      14
+     ],
+     "id": "exit-31085",
+     "to": 10769
+    },
+    {
+     "at": [
+      28,
+      14
+     ],
+     "id": "exit-45318",
+     "to": 10769
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Офицерская комната",
+   "world": "ghost_world",
+   "zone": "Призрачный мир"
+  },
+  "10762": {
+   "exits": [
+    {
+     "at": [
+      12,
+      11
+     ],
+     "id": "exit-30876",
+     "to": 10761
+    },
+    {
+     "at": [
+      22,
+      26
+     ],
+     "id": "exit-30877",
+     "to": 10763
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Мрачный коридор",
+   "world": "ghost_world",
+   "zone": "Призрачный мир"
+  },
+  "10763": {
+   "exits": [
+    {
+     "at": [
+      14,
+      10
+     ],
+     "id": "exit-30878",
+     "to": 10762
+    },
+    {
+     "at": [
+      24,
+      25
+     ],
+     "id": "exit-30879",
+     "to": 10764
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Шахта страха",
+   "world": "ghost_world",
+   "zone": "Призрачный мир"
+  },
+  "10764": {
+   "exits": [
+    {
+     "at": [
+      10,
+      15
+     ],
+     "id": "exit-30880",
+     "to": 10763
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      20,
+      20
+     ],
+     "id": "incubator-31112",
+     "kind": "guard",
+     "to": 10769
+    }
+   ],
+   "name": "Комната надзирателя",
+   "world": "ghost_world",
+   "zone": "Призрачный мир"
+  },
+  "10765": {
+   "exits": [
+    {
+     "at": [
+      25,
+      24
+     ],
+     "id": "exit-31073",
+     "to": 10761
+    },
+    {
+     "at": [
+      7,
+      18
+     ],
+     "id": "exit-31075",
+     "to": 10766
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Главный холл",
+   "world": "ghost_world",
+   "zone": "Призрачный мир"
+  },
+  "10766": {
+   "exits": [
+    {
+     "at": [
+      26,
+      23
+     ],
+     "id": "exit-31076",
+     "to": 10765
+    },
+    {
+     "at": [
+      8,
+      17
+     ],
+     "id": "exit-31077",
+     "to": 10767
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Гарнизонный коридор",
+   "world": "ghost_world",
+   "zone": "Призрачный мир"
+  },
+  "10767": {
+   "exits": [
+    {
+     "at": [
+      25,
+      24
+     ],
+     "id": "exit-31078",
+     "to": 10766
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      15,
+      16
+     ],
+     "id": "incubator-31116",
+     "kind": "guard",
+     "to": 10769
+    }
+   ],
+   "name": "Штаб-квартира Муга",
+   "world": "ghost_world",
+   "zone": "Призрачный мир"
+  },
+  "10769": {
+   "exits": [
+    {
+     "at": [
+      26,
+      13
+     ],
+     "id": "exit-31079",
+     "to": 10770
+    },
+    {
+     "at": [
+      12,
+      25
+     ],
+     "id": "exit-31086",
+     "to": 10761
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Комната охранников",
+   "world": "ghost_world",
+   "zone": "Призрачный мир"
+  },
+  "10770": {
+   "exits": [
+    {
+     "at": [
+      12,
+      26
+     ],
+     "id": "exit-31080",
+     "to": 10769
+    },
+    {
+     "at": [
+      25,
+      11
+     ],
+     "id": "exit-31081",
+     "to": 10771
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Зал торжеств",
+   "world": "ghost_world",
+   "zone": "Призрачный мир"
+  },
+  "10771": {
+   "exits": [
+    {
+     "at": [
+      10,
+      13
+     ],
+     "id": "exit-31083",
+     "to": 10772
+    },
+    {
+     "at": [
+      16,
+      29
+     ],
+     "id": "exit-31512",
+     "to": 10770
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Тронный зал",
+   "world": "ghost_world",
+   "zone": "Призрачный мир"
+  },
+  "10772": {
+   "exits": [
+    {
+     "at": [
+      25,
+      24
+     ],
+     "id": "exit-31084",
+     "to": 10771
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Выход из Цитадели",
+   "world": "ghost_world",
+   "zone": "Призрачный мир"
+  },
+  "10773": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Арена Детского мата",
+   "world": "raft_battleground_never",
+   "zone": "arena"
+  },
+  "10776": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Метрополия 6",
+   "world": "Metropolis2",
+   "zone": "metropolis"
+  },
+  "10777": {
+   "exits": [
+    {
+     "at": [
+      13,
+      27
+     ],
+     "id": "exit-33893",
+     "to": 10722
+    }
+   ],
+   "gates": [
+    {
+     "at": [
+      20,
+      20
+     ],
+     "id": "soloinstanceentrance-32130",
+     "to": 10778,
+     "who": "solo",
+     "world": "snowworld"
+    }
+   ],
+   "guards": [],
+   "name": "Атолл Новых Радостей",
+   "world": "event_world_ny",
+   "zone": "event"
+  },
+  "10778": {
+   "exits": [
+    {
+     "at": [
+      25,
+      12
+     ],
+     "id": "exit-32137",
+     "to": 10779
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Снежная окраина",
+   "world": "snowworld",
+   "zone": "Снежные равнины"
+  },
+  "10779": {
+   "exits": [
+    {
+     "at": [
+      9,
+      22
+     ],
+     "id": "exit-32147",
+     "to": 10778
+    },
+    {
+     "at": [
+      24,
+      25
+     ],
+     "id": "exit-32148",
+     "to": 10780
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Снежный провал",
+   "world": "snowworld",
+   "zone": "Снежные равнины"
+  },
+  "10780": {
+   "exits": [
+    {
+     "at": [
+      12,
+      11
+     ],
+     "id": "exit-32149",
+     "to": 10779
+    },
+    {
+     "at": [
+      26,
+      22
+     ],
+     "id": "exit-32182",
+     "to": 10781
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Снежная аллея",
+   "world": "snowworld",
+   "zone": "Снежные равнины"
+  },
+  "10781": {
+   "exits": [
+    {
+     "at": [
+      14,
+      9
+     ],
+     "id": "exit-32183",
+     "to": 10780
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      17,
+      20
+     ],
+     "id": "incubator-32216",
+     "kind": "boss",
+     "to": null
+    }
+   ],
+   "name": "Снежная площадь",
+   "world": "snowworld",
+   "zone": "Снежные равнины"
+  },
+  "10782": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Снежная равнина",
+   "world": "snowworld",
+   "zone": "Снежные равнины"
+  },
+  "10783": {
+   "exits": [
+    {
+     "at": [
+      6,
+      17
+     ],
+     "id": "exit-34702",
+     "to": 106
+    },
+    {
+     "at": [
+      12,
+      24
+     ],
+     "id": "exit-34789",
+     "to": 10508
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Основной Лагерь Кабудо 9",
+   "world": "fashar_test",
+   "zone": "Main_kabudo_camp"
+  },
+  "10784": {
+   "exits": [
+    {
+     "at": [
+      28,
+      21
+     ],
+     "id": "exit-34713",
+     "to": 10786
+    },
+    {
+     "at": [
+      9,
+      14
+     ],
+     "id": "exit-34714",
+     "to": 10509
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Основной Лагерь Кабудо 9",
+   "world": "fashar_test",
+   "zone": "Main_kabudo_camp"
+  },
+  "10785": {
+   "exits": [
+    {
+     "at": [
+      22,
+      9
+     ],
+     "id": "exit-34791",
+     "to": 10786
+    },
+    {
+     "at": [
+      24,
+      25
+     ],
+     "id": "exit-34792",
+     "to": 10788
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Основной Лагерь Кабудо 9",
+   "world": "fashar_test",
+   "zone": "Main_kabudo_camp"
+  },
+  "10786": {
+   "exits": [
+    {
+     "at": [
+      12,
+      25
+     ],
+     "id": "exit-34710",
+     "to": 10785
+    },
+    {
+     "at": [
+      13,
+      13
+     ],
+     "id": "exit-34757",
+     "to": 10784
+    },
+    {
+     "at": [
+      29,
+      17
+     ],
+     "id": "exit-34758",
+     "to": 10787
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Основной Лагерь Кабудо 9",
+   "world": "fashar_test",
+   "zone": "Main_kabudo_camp"
+  },
+  "10787": {
+   "exits": [
+    {
+     "at": [
+      12,
+      24
+     ],
+     "id": "exit-34788",
+     "to": 10786
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Основной Лагерь Кабудо 9",
+   "world": "fashar_test",
+   "zone": "Main_kabudo_camp"
+  },
+  "10788": {
+   "exits": [
+    {
+     "at": [
+      12,
+      13
+     ],
+     "id": "exit-34793",
+     "to": 10785
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Основной Лагерь Кабудо 9",
+   "world": "fashar_test",
+   "zone": "Main_kabudo_camp"
+  },
+  "10790": {
+   "exits": [
+    {
+     "at": [
+      21,
+      16
+     ],
+     "id": "exit-32321",
+     "to": 10722
+    },
+    {
+     "at": [
+      13,
+      27
+     ],
+     "id": "exit-42600",
+     "to": 10722
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Атолл Новых Радостей",
+   "world": "event_world_valentine",
+   "zone": "metropolis_ny"
+  },
+  "10791": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Атолл Новых Радостей",
+   "world": "event_world_wtf",
+   "zone": "metropolis_ny"
+  },
+  "10793": {
+   "exits": [
+    {
+     "at": [
+      17,
+      11
+     ],
+     "id": "exit-45565",
+     "to": 10794
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      18,
+      19
+     ],
+     "id": "incubator-45562",
+     "kind": "boss",
+     "to": null
+    }
+   ],
+   "name": "Древний Зал",
+   "world": "fashar_dungeon5",
+   "zone": "fashar_dungeon5"
+  },
+  "10794": {
+   "exits": [
+    {
+     "at": [
+      17,
+      28
+     ],
+     "id": "exit-45564",
+     "to": 10894
+    },
+    {
+     "at": [
+      17,
+      10
+     ],
+     "id": "exit-45588",
+     "to": 10896
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      12,
+      18
+     ],
+     "id": "incubator-45561",
+     "kind": "guard",
+     "to": 10793
+    }
+   ],
+   "name": "Пещера Кабудо",
+   "world": "fashar_dungeon5",
+   "zone": "fashar_dungeon5"
+  },
+  "10795": {
+   "exits": [
+    {
+     "at": [
+      11,
+      12
+     ],
+     "id": "exit-40347",
+     "to": 10796
+    },
+    {
+     "at": [
+      21,
+      22
+     ],
+     "id": "exit-46974",
+     "to": 10838
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Крудат юг ",
+   "world": "Krudat",
+   "zone": "Крудат"
+  },
+  "10796": {
+   "exits": [
+    {
+     "at": [
+      24,
+      25
+     ],
+     "id": "exit-47917",
+     "to": 10795
+    },
+    {
+     "at": [
+      12,
+      12
+     ],
+     "id": "exit-47918",
+     "to": 10797
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Крудат юг",
+   "world": "Krudat",
+   "zone": "Крудат"
+  },
+  "10797": {
+   "exits": [
+    {
+     "at": [
+      23,
+      25
+     ],
+     "id": "exit-40350",
+     "to": 10796
+    },
+    {
+     "at": [
+      21,
+      9
+     ],
+     "id": "exit-40351",
+     "to": 10798
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Крудат юг",
+   "world": "Krudat",
+   "zone": "Крудат"
+  },
+  "10798": {
+   "exits": [
+    {
+     "at": [
+      17,
+      29
+     ],
+     "id": "exit-40352",
+     "to": 10797
+    },
+    {
+     "at": [
+      20,
+      9
+     ],
+     "id": "exit-40353",
+     "to": 10799
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Крудат юг",
+   "world": "Krudat",
+   "zone": "Крудат"
+  },
+  "10799": {
+   "exits": [
+    {
+     "at": [
+      21,
+      27
+     ],
+     "id": "exit-40354",
+     "to": 10798
+    },
+    {
+     "at": [
+      22,
+      10
+     ],
+     "id": "exit-40355",
+     "to": 10800
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Крудат юг",
+   "world": "Krudat",
+   "zone": "Крудат"
+  },
+  "108": {
+   "exits": [
+    {
+     "at": [
+      19,
+      29
+     ],
+     "id": "exit-21119",
+     "to": 107
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      18,
+      12
+     ],
+     "id": "incubator-20910",
+     "kind": "boss",
+     "to": null
+    }
+   ],
+   "name": "Последний этаж",
+   "world": "noob_dungeon",
+   "zone": "Подземелье"
+  },
+  "10800": {
+   "exits": [
+    {
+     "at": [
+      14,
+      27
+     ],
+     "id": "exit-40356",
+     "to": 10799
+    },
+    {
+     "at": [
+      15,
+      9
+     ],
+     "id": "exit-40357",
+     "to": 10801
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Крудат юг",
+   "world": "Krudat",
+   "zone": "Крудат"
+  },
+  "10801": {
+   "exits": [
+    {
+     "at": [
+      22,
+      10
+     ],
+     "id": "exit-40358",
+     "to": 10802
+    },
+    {
+     "at": [
+      24,
+      25
+     ],
+     "id": "exit-40359",
+     "to": 10800
+    },
+    {
+     "at": [
+      13,
+      10
+     ],
+     "id": "exit-40463",
+     "to": 10804
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Крудат юг",
+   "world": "Krudat",
+   "zone": "Крудат"
+  },
+  "10802": {
+   "exits": [
+    {
+     "at": [
+      13,
+      26
+     ],
+     "id": "exit-40360",
+     "to": 10801
+    },
+    {
+     "at": [
+      14,
+      10
+     ],
+     "id": "exit-40462",
+     "to": 10805
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Крудат юг",
+   "world": "Krudat",
+   "zone": "Крудат"
+  },
+  "10803": {
+   "exits": [
+    {
+     "at": [
+      11,
+      12
+     ],
+     "id": "exit-40460",
+     "to": 10806
+    },
+    {
+     "at": [
+      23,
+      11
+     ],
+     "id": "exit-40461",
+     "to": 10804
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Лабиринт Крудата",
+   "world": "Krudat",
+   "zone": "Крудат"
+  },
+  "10804": {
+   "exits": [
+    {
+     "at": [
+      13,
+      12
+     ],
+     "id": "exit-40456",
+     "to": 10810
+    },
+    {
+     "at": [
+      22,
+      10
+     ],
+     "id": "exit-40457",
+     "to": 10805
+    },
+    {
+     "at": [
+      12,
+      25
+     ],
+     "id": "exit-40458",
+     "to": 10803
+    },
+    {
+     "at": [
+      27,
+      22
+     ],
+     "id": "exit-40459",
+     "to": 10801
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Лабиринт Крудата",
+   "world": "Krudat",
+   "zone": "Крудат"
+  },
+  "10805": {
+   "exits": [
+    {
+     "at": [
+      9,
+      22
+     ],
+     "id": "exit-40453",
+     "to": 10804
+    },
+    {
+     "at": [
+      14,
+      10
+     ],
+     "id": "exit-40454",
+     "to": 10809
+    },
+    {
+     "at": [
+      22,
+      27
+     ],
+     "id": "exit-40455",
+     "to": 10802
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Лабиринт Крудата",
+   "world": "Krudat",
+   "zone": "Крудат"
+  },
+  "10806": {
+   "exits": [
+    {
+     "at": [
+      8,
+      15
+     ],
+     "id": "exit-40450",
+     "to": 10807
+    },
+    {
+     "at": [
+      22,
+      9
+     ],
+     "id": "exit-40451",
+     "to": 10810
+    },
+    {
+     "at": [
+      27,
+      22
+     ],
+     "id": "exit-40452",
+     "to": 10803
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Лабиринт Крудата",
+   "world": "Krudat",
+   "zone": "Крудат"
+  },
+  "10807": {
+   "exits": [
+    {
+     "at": [
+      19,
+      8
+     ],
+     "id": "exit-40447",
+     "to": 10811
+    },
+    {
+     "at": [
+      27,
+      14
+     ],
+     "id": "exit-40448",
+     "to": 10808
+    },
+    {
+     "at": [
+      29,
+      20
+     ],
+     "id": "exit-40449",
+     "to": 10806
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Лабиринт Крудата",
+   "world": "Krudat",
+   "zone": "Крудат"
+  },
+  "10808": {
+   "exits": [
+    {
+     "at": [
+      26,
+      23
+     ],
+     "id": "exit-40443",
+     "to": 10810
+    },
+    {
+     "at": [
+      13,
+      10
+     ],
+     "id": "exit-40444",
+     "to": 10812
+    },
+    {
+     "at": [
+      14,
+      27
+     ],
+     "id": "exit-40445",
+     "to": 10807
+    },
+    {
+     "at": [
+      24,
+      12
+     ],
+     "id": "exit-40446",
+     "to": 10814
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Лабиринт Крудата",
+   "world": "Krudat",
+   "zone": "Крудат"
+  },
+  "10809": {
+   "exits": [
+    {
+     "at": [
+      8,
+      21
+     ],
+     "id": "exit-40440",
+     "to": 10814
+    },
+    {
+     "at": [
+      14,
+      27
+     ],
+     "id": "exit-40441",
+     "to": 10810
+    },
+    {
+     "at": [
+      27,
+      21
+     ],
+     "id": "exit-40442",
+     "to": 10805
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Лабиринт Крудата",
+   "world": "Krudat",
+   "zone": "Крудат"
+  },
+  "10810": {
+   "exits": [
+    {
+     "at": [
+      12,
+      11
+     ],
+     "id": "exit-40436",
+     "to": 10808
+    },
+    {
+     "at": [
+      11,
+      24
+     ],
+     "id": "exit-40437",
+     "to": 10806
+    },
+    {
+     "at": [
+      25,
+      13
+     ],
+     "id": "exit-40438",
+     "to": 10809
+    },
+    {
+     "at": [
+      25,
+      24
+     ],
+     "id": "exit-40439",
+     "to": 10804
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Лабиринт Крудата",
+   "world": "Krudat",
+   "zone": "Крудат"
+  },
+  "10811": {
+   "exits": [
+    {
+     "at": [
+      24,
+      11
+     ],
+     "id": "exit-40434",
+     "to": 10812
+    },
+    {
+     "at": [
+      25,
+      24
+     ],
+     "id": "exit-40435",
+     "to": 10807
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Лабиринт Крудата",
+   "world": "Krudat",
+   "zone": "Крудат"
+  },
+  "10812": {
+   "exits": [
+    {
+     "at": [
+      14,
+      27
+     ],
+     "id": "exit-40430",
+     "to": 10811
+    },
+    {
+     "at": [
+      9,
+      15
+     ],
+     "id": "exit-40431",
+     "to": 10815
+    },
+    {
+     "at": [
+      25,
+      12
+     ],
+     "id": "exit-40432",
+     "to": 10813
+    },
+    {
+     "at": [
+      23,
+      26
+     ],
+     "id": "exit-40433",
+     "to": 10808
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Лабиринт Крудата",
+   "world": "Krudat",
+   "zone": "Крудат"
+  },
+  "10813": {
+   "exits": [
+    {
+     "at": [
+      11,
+      12
+     ],
+     "id": "exit-40427",
+     "to": 10816
+    },
+    {
+     "at": [
+      13,
+      26
+     ],
+     "id": "exit-40428",
+     "to": 10812
+    },
+    {
+     "at": [
+      20,
+      29
+     ],
+     "id": "exit-40429",
+     "to": 10814
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Лабиринт Крудата",
+   "world": "Krudat",
+   "zone": "Крудат"
+  },
+  "10814": {
+   "exits": [
+    {
+     "at": [
+      10,
+      13
+     ],
+     "id": "exit-40424",
+     "to": 10813
+    },
+    {
+     "at": [
+      8,
+      20
+     ],
+     "id": "exit-40425",
+     "to": 10808
+    },
+    {
+     "at": [
+      16,
+      28
+     ],
+     "id": "exit-40426",
+     "to": 10809
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Лабиринт Крудата",
+   "world": "Krudat",
+   "zone": "Крудат"
+  },
+  "10815": {
+   "exits": [
+    {
+     "at": [
+      19,
+      30
+     ],
+     "id": "exit-40373",
+     "to": 10812
+    },
+    {
+     "at": [
+      20,
+      9
+     ],
+     "id": "exit-40423",
+     "to": 10816
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Крудат север",
+   "world": "Krudat",
+   "zone": "Крудат"
+  },
+  "10816": {
+   "exits": [
+    {
+     "at": [
+      12,
+      12
+     ],
+     "id": "exit-40365",
+     "to": 10817
+    },
+    {
+     "at": [
+      28,
+      21
+     ],
+     "id": "exit-40366",
+     "to": 10813
+    },
+    {
+     "at": [
+      8,
+      21
+     ],
+     "id": "exit-40422",
+     "to": 10815
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Крудат север",
+   "world": "Krudat",
+   "zone": "Крудат"
+  },
+  "10817": {
+   "exits": [
+    {
+     "at": [
+      12,
+      12
+     ],
+     "id": "exit-40363",
+     "to": 10819
+    },
+    {
+     "at": [
+      27,
+      22
+     ],
+     "id": "exit-40364",
+     "to": 10816
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Крудат север",
+   "world": "Krudat",
+   "zone": "Крудат"
+  },
+  "10818": {
+   "exits": [
+    {
+     "at": [
+      10,
+      14
+     ],
+     "id": "exit-40367",
+     "to": 10822
+    },
+    {
+     "at": [
+      22,
+      27
+     ],
+     "id": "exit-40421",
+     "to": 10821
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Крудат север",
+   "world": "Krudat",
+   "zone": "Крудат"
+  },
+  "10819": {
+   "exits": [
+    {
+     "at": [
+      18,
+      7
+     ],
+     "id": "exit-40371",
+     "to": 10820
+    },
+    {
+     "at": [
+      24,
+      25
+     ],
+     "id": "exit-40420",
+     "to": 10817
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Крудат север",
+   "world": "Krudat",
+   "zone": "Крудат"
+  },
+  "10820": {
+   "exits": [
+    {
+     "at": [
+      26,
+      14
+     ],
+     "id": "exit-40369",
+     "to": 10821
+    },
+    {
+     "at": [
+      8,
+      16
+     ],
+     "id": "exit-40370",
+     "to": 10819
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Крудат север",
+   "world": "Krudat",
+   "zone": "Крудат"
+  },
+  "10821": {
+   "exits": [
+    {
+     "at": [
+      10,
+      23
+     ],
+     "id": "exit-40377",
+     "to": 10820
+    },
+    {
+     "at": [
+      14,
+      9
+     ],
+     "id": "exit-40378",
+     "to": 10818
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Крудат север",
+   "world": "Krudat",
+   "zone": "Крудат"
+  },
+  "10822": {
+   "exits": [
+    {
+     "at": [
+      27,
+      22
+     ],
+     "id": "exit-40362",
+     "to": 10818
+    },
+    {
+     "at": [
+      27,
+      22
+     ],
+     "id": "exit-46973",
+     "to": 10838
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Крудат север",
+   "world": "Krudat",
+   "zone": "Крудат"
+  },
+  "10824": {
+   "exits": [
+    {
+     "at": [
+      18,
+      7
+     ],
+     "id": "exit-40468",
+     "to": 10750
+    },
+    {
+     "at": [
+      18,
+      30
+     ],
+     "id": "exit-40469",
+     "to": 10825
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Темный лабиринт",
+   "world": "hidden_world_1",
+   "zone": "Hidden_world_1"
+  },
+  "10825": {
+   "exits": [
+    {
+     "at": [
+      17,
+      7
+     ],
+     "id": "exit-47959",
+     "to": 10824
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Вход в Темный лабиринт",
+   "world": "hidden_world_1",
+   "zone": "Hidden_world_1"
+  },
+  "10826": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Арена Обожжённой Лапки",
+   "world": "raft_battleground_never",
+   "zone": "arena"
+  },
+  "10827": {
+   "exits": [
+    {
+     "at": [
+      28,
+      17
+     ],
+     "id": "exit-40558",
+     "to": 10828
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      29,
+      19
+     ],
+     "id": "incubator-40924",
+     "kind": "guard",
+     "to": 10828
+    }
+   ],
+   "name": "Школьный Коридор Возмужания",
+   "world": "solo_survival_1",
+   "zone": "solo_survival1"
+  },
+  "10828": {
+   "exits": [
+    {
+     "at": [
+      7,
+      19
+     ],
+     "id": "exit-40582",
+     "to": 10827
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      29,
+      19
+     ],
+     "id": "incubator-40943",
+     "kind": "guard",
+     "to": 10829
+    }
+   ],
+   "name": "Кабинет Усвоения",
+   "world": "solo_survival_1",
+   "zone": "solo_survival1"
+  },
+  "10829": {
+   "exits": [
+    {
+     "at": [
+      7,
+      17
+     ],
+     "id": "exit-40607",
+     "to": 10828
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      29,
+      19
+     ],
+     "id": "incubator-40936",
+     "kind": "guard",
+     "to": 10830
+    }
+   ],
+   "name": "Кабинет Закрепления",
+   "world": "solo_survival_1",
+   "zone": "solo_survival1"
+  },
+  "10830": {
+   "exits": [
+    {
+     "at": [
+      8,
+      18
+     ],
+     "id": "exit-40682",
+     "to": 10829
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      29,
+      19
+     ],
+     "id": "incubator-40937",
+     "kind": "guard",
+     "to": 10831
+    }
+   ],
+   "name": "Кабинет Доказательства",
+   "world": "solo_survival_1",
+   "zone": "solo_survival1"
+  },
+  "10831": {
+   "exits": [
+    {
+     "at": [
+      7,
+      18
+     ],
+     "id": "exit-40702",
+     "to": 10830
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      29,
+      19
+     ],
+     "id": "incubator-40938",
+     "kind": "guard",
+     "to": 10832
+    }
+   ],
+   "name": "Кабинет Ослабления",
+   "world": "solo_survival_1",
+   "zone": "solo_survival1"
+  },
+  "10832": {
+   "exits": [
+    {
+     "at": [
+      8,
+      17
+     ],
+     "id": "exit-40749",
+     "to": 10831
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      29,
+      19
+     ],
+     "id": "incubator-40939",
+     "kind": "guard",
+     "to": 10833
+    }
+   ],
+   "name": "Кабинет Сопротивления",
+   "world": "solo_survival_1",
+   "zone": "solo_survival1"
+  },
+  "10833": {
+   "exits": [
+    {
+     "at": [
+      7,
+      18
+     ],
+     "id": "exit-40769",
+     "to": 10832
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      29,
+      19
+     ],
+     "id": "incubator-40940",
+     "kind": "guard",
+     "to": 10834
+    }
+   ],
+   "name": "Кабинет Терпения",
+   "world": "solo_survival_1",
+   "zone": "solo_survival1"
+  },
+  "10834": {
+   "exits": [
+    {
+     "at": [
+      7,
+      19
+     ],
+     "id": "exit-40780",
+     "to": 10833
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      29,
+      19
+     ],
+     "id": "incubator-40941",
+     "kind": "guard",
+     "to": 10835
+    }
+   ],
+   "name": "Кабинет Объяснения",
+   "world": "solo_survival_1",
+   "zone": "solo_survival1"
+  },
+  "10835": {
+   "exits": [
+    {
+     "at": [
+      7,
+      18
+     ],
+     "id": "exit-40787",
+     "to": 10834
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      18,
+      18
+     ],
+     "id": "incubator-40942",
+     "kind": "boss",
+     "to": null
+    }
+   ],
+   "name": "Кабинет Директора",
+   "world": "solo_survival_1",
+   "zone": "solo_survival1"
+  },
+  "10836": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Вычеркнутый Кабинет",
+   "world": "solo_survival_1",
+   "zone": "solo_survival1"
+  },
+  "10837": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Верхняя Палуба",
+   "world": "metropolis3",
+   "zone": "metropolis3"
+  },
+  "10838": {
+   "exits": [
+    {
+     "at": [
+      18,
+      7
+     ],
+     "id": "exit-42285",
+     "to": 10842
+    },
+    {
+     "at": [
+      19,
+      29
+     ],
+     "id": "exit-42286",
+     "to": 10841
+    },
+    {
+     "at": [
+      30,
+      17
+     ],
+     "id": "exit-42287",
+     "to": 10843
+    },
+    {
+     "at": [
+      25,
+      23
+     ],
+     "id": "exit-46216",
+     "to": 10795
+    },
+    {
+     "at": [
+      24,
+      23
+     ],
+     "id": "exit-46217",
+     "to": 10822
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Отправная Тачка",
+   "world": "metropolis",
+   "zone": "metropolis"
+  },
+  "10840": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Testovaya SKIP",
+   "world": "metropolis3",
+   "zone": "metropolis3"
+  },
+  "10841": {
+   "exits": [
+    {
+     "at": [
+      29,
+      16
+     ],
+     "id": "exit-42283",
+     "to": 10843
+    },
+    {
+     "at": [
+      19,
+      13
+     ],
+     "id": "exit-42284",
+     "to": 10838
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Деревня Скитальцев",
+   "world": "metropolis",
+   "zone": "metropolis"
+  },
+  "10842": {
+   "exits": [
+    {
+     "at": [
+      16,
+      29
+     ],
+     "id": "exit-42278",
+     "to": 10838
+    },
+    {
+     "at": [
+      28,
+      21
+     ],
+     "id": "exit-42279",
+     "to": 10843
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Лагерь Конкисты",
+   "world": "metropolis",
+   "zone": "metropolis"
+  },
+  "10843": {
+   "exits": [
+    {
+     "at": [
+      13,
+      10
+     ],
+     "id": "exit-42280",
+     "to": 10842
+    },
+    {
+     "at": [
+      16,
+      29
+     ],
+     "id": "exit-42281",
+     "to": 10841
+    },
+    {
+     "at": [
+      8,
+      21
+     ],
+     "id": "exit-42282",
+     "to": 10838
+    },
+    {
+     "at": [
+      21,
+      21
+     ],
+     "id": "exit-46211",
+     "to": 10720
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Верхний Метрополис",
+   "world": "metropolis",
+   "zone": "metropolis"
+  },
+  "10844": {
+   "exits": [
+    {
+     "at": [
+      23,
+      17
+     ],
+     "id": "exit-42594",
+     "to": 10108
+    }
+   ],
+   "gates": [
+    {
+     "at": [
+      11,
+      15
+     ],
+     "id": "groupinstanceentrance-42467",
+     "to": 10734,
+     "who": "group",
+     "world": "fashar_dungeon3"
+    }
+   ],
+   "guards": [],
+   "name": "Распределитель Туту",
+   "world": "fashar",
+   "zone": "fashar_dungeon_entrance3"
+  },
+  "10845": {
+   "exits": [
+    {
+     "at": [
+      24,
+      12
+     ],
+     "id": "exit-41951",
+     "to": 106
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "l2 SKIP",
+   "world": "paradise",
+   "zone": "Gm"
+  },
+  "10847": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "jill SKIP",
+   "world": "paradise",
+   "zone": "Gm"
+  },
+  "10848": {
+   "exits": [
+    {
+     "at": [
+      28,
+      15
+     ],
+     "id": "exit-42466",
+     "to": 10722
+    },
+    {
+     "at": [
+      14,
+      9
+     ],
+     "id": "exit-42469",
+     "to": 10720
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Охотничья локация",
+   "world": "metropolis",
+   "zone": "metropolis"
+  },
+  "10849": {
+   "exits": [
+    {
+     "at": [
+      12,
+      24
+     ],
+     "id": "exit-42525",
+     "to": 106
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "l2 SKIP",
+   "world": "paradise",
+   "zone": "Gm"
+  },
+  "10850": {
+   "exits": [],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      20,
+      11
+     ],
+     "id": "incubator-42605",
+     "kind": "guard",
+     "to": 10851
+    }
+   ],
+   "name": "Первый этаж Логова",
+   "world": "gojas_dungeon_solo",
+   "zone": "Логово (повышенная сложность)"
+  },
+  "10851": {
+   "exits": [
+    {
+     "at": [
+      9,
+      16
+     ],
+     "id": "exit-42611",
+     "to": 10850
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      27,
+      17
+     ],
+     "id": "incubator-42606",
+     "kind": "guard",
+     "to": 10852
+    }
+   ],
+   "name": "Второй этаж Логова",
+   "world": "gojas_dungeon_solo",
+   "zone": "Логово (повышенная сложность)"
+  },
+  "10852": {
+   "exits": [
+    {
+     "at": [
+      12,
+      12
+     ],
+     "id": "exit-42612",
+     "to": 10851
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      24,
+      17
+     ],
+     "id": "incubator-42607",
+     "kind": "guard",
+     "to": 10853
+    }
+   ],
+   "name": "Третий этаж Логова",
+   "world": "gojas_dungeon_solo",
+   "zone": "Логово (повышенная сложность)"
+  },
+  "10853": {
+   "exits": [
+    {
+     "at": [
+      9,
+      17
+     ],
+     "id": "exit-42613",
+     "to": 10852
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      24,
+      17
+     ],
+     "id": "incubator-42608",
+     "kind": "guard",
+     "to": 10854
+    }
+   ],
+   "name": "Четвертый этаж Логова",
+   "world": "gojas_dungeon_solo",
+   "zone": "Логово (повышенная сложность)"
+  },
+  "10854": {
+   "exits": [
+    {
+     "at": [
+      17,
+      25
+     ],
+     "id": "exit-42614",
+     "to": 10853
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      26,
+      18
+     ],
+     "id": "incubator-42609",
+     "kind": "guard",
+     "to": 10855
+    }
+   ],
+   "name": "Пятый этаж Логова",
+   "world": "gojas_dungeon_solo",
+   "zone": "Логово (повышенная сложность)"
+  },
+  "10855": {
+   "exits": [
+    {
+     "at": [
+      11,
+      17
+     ],
+     "id": "exit-42615",
+     "to": 10854
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      21,
+      17
+     ],
+     "id": "incubator-42616",
+     "kind": "boss",
+     "to": null
+    }
+   ],
+   "name": "Убежище Гожаса",
+   "world": "gojas_dungeon_solo",
+   "zone": "Логово (повышенная сложность)"
+  },
+  "10860": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "test1",
+   "world": "test",
+   "zone": "test"
+  },
+  "10862": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "test",
+   "world": "test",
+   "zone": "test"
+  },
+  "10863": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "test",
+   "world": "test",
+   "zone": "test"
+  },
+  "10864": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "тест",
+   "world": "test",
+   "zone": "test"
+  },
+  "10867": {
+   "exits": [
+    {
+     "at": [
+      29,
+      18
+     ],
+     "id": "exit-44351",
+     "to": 57
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Ярмарка чудес",
+   "world": "secret_world",
+   "zone": "four_seasons"
+  },
+  "10868": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "test25",
+   "world": "test25",
+   "zone": "test25"
+  },
+  "10869": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "test111",
+   "world": "test111",
+   "zone": "test111"
+  },
+  "10870": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "test112",
+   "world": "test111",
+   "zone": "test111"
+  },
+  "10871": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "test113",
+   "world": "test111",
+   "zone": "test111"
+  },
+  "10872": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "test114",
+   "world": "test111",
+   "zone": "test111"
+  },
+  "10874": {
+   "exits": [
+    {
+     "at": [
+      10,
+      13
+     ],
+     "id": "exit-44617",
+     "to": 10875
+    },
+    {
+     "at": [
+      23,
+      10
+     ],
+     "id": "exit-44618",
+     "to": 10877
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Вход в Призрачный мир",
+   "world": "ghost_world_hc",
+   "zone": "Призрачный мир (повышенная сложность)"
+  },
+  "10875": {
+   "exits": [
+    {
+     "at": [
+      25,
+      24
+     ],
+     "id": "exit-44679",
+     "to": 10874
+    },
+    {
+     "at": [
+      13,
+      10
+     ],
+     "id": "exit-44680",
+     "to": 10876
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Призрачный остров",
+   "world": "ghost_world_hc",
+   "zone": "Призрачный мир (повышенная сложность)"
+  },
+  "10876": {
+   "exits": [
+    {
+     "at": [
+      26,
+      23
+     ],
+     "id": "exit-44729",
+     "to": 10875
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Логово Душееда",
+   "world": "ghost_world_hc",
+   "zone": "Призрачный мир (повышенная сложность)"
+  },
+  "10877": {
+   "exits": [
+    {
+     "at": [
+      10,
+      23
+     ],
+     "id": "exit-44783",
+     "to": 10874
+    },
+    {
+     "at": [
+      23,
+      10
+     ],
+     "id": "exit-44785",
+     "to": 10878
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Призрачная тропа",
+   "world": "ghost_world_hc",
+   "zone": "Призрачный мир (повышенная сложность)"
+  },
+  "10878": {
+   "exits": [
+    {
+     "at": [
+      12,
+      24
+     ],
+     "id": "exit-44870",
+     "to": 10877
+    },
+    {
+     "at": [
+      17,
+      7
+     ],
+     "id": "exit-44872",
+     "to": 10879
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Подход к цитадели",
+   "world": "ghost_world_hc",
+   "zone": "Призрачный мир (повышенная сложность)"
+  },
+  "10879": {
+   "exits": [
+    {
+     "at": [
+      9,
+      21
+     ],
+     "id": "exit-44977",
+     "to": 10878
+    },
+    {
+     "at": [
+      20,
+      9
+     ],
+     "id": "exit-44978",
+     "to": 10880
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Прихожая",
+   "world": "ghost_world_hc",
+   "zone": "Призрачный мир (повышенная сложность)"
+  },
+  "10880": {
+   "exits": [
+    {
+     "at": [
+      11,
+      24
+     ],
+     "id": "exit-44989",
+     "to": 10879
+    },
+    {
+     "at": [
+      12,
+      11
+     ],
+     "id": "exit-44990",
+     "to": 10884
+    },
+    {
+     "at": [
+      24,
+      24
+     ],
+     "id": "exit-44991",
+     "to": 10881
+    },
+    {
+     "at": [
+      28,
+      14
+     ],
+     "id": "exit-44994",
+     "to": 10888
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Офицерская комната",
+   "world": "ghost_world_hc",
+   "zone": "Призрачный мир (повышенная сложность)"
+  },
+  "10881": {
+   "exits": [
+    {
+     "at": [
+      12,
+      11
+     ],
+     "id": "exit-45014",
+     "to": 10880
+    },
+    {
+     "at": [
+      22,
+      26
+     ],
+     "id": "exit-45015",
+     "to": 10882
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Мрачный коридор",
+   "world": "ghost_world_hc",
+   "zone": "Призрачный мир (повышенная сложность)"
+  },
+  "10882": {
+   "exits": [
+    {
+     "at": [
+      14,
+      10
+     ],
+     "id": "exit-45038",
+     "to": 10881
+    },
+    {
+     "at": [
+      24,
+      25
+     ],
+     "id": "exit-45039",
+     "to": 10883
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Шахта страха",
+   "world": "ghost_world_hc",
+   "zone": "Призрачный мир (повышенная сложность)"
+  },
+  "10883": {
+   "exits": [
+    {
+     "at": [
+      10,
+      15
+     ],
+     "id": "exit-45094",
+     "to": 10882
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      20,
+      20
+     ],
+     "id": "incubator-45159",
+     "kind": "guard",
+     "to": 10888
+    }
+   ],
+   "name": "Комната надзирателя",
+   "world": "ghost_world_hc",
+   "zone": "Призрачный мир (повышенная сложность)"
+  },
+  "10884": {
+   "exits": [
+    {
+     "at": [
+      25,
+      24
+     ],
+     "id": "exit-45177",
+     "to": 10880
+    },
+    {
+     "at": [
+      7,
+      18
+     ],
+     "id": "exit-45178",
+     "to": 10885
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Главный холл",
+   "world": "ghost_world_hc",
+   "zone": "Призрачный мир (повышенная сложность)"
+  },
+  "10885": {
+   "exits": [
+    {
+     "at": [
+      8,
+      17
+     ],
+     "id": "exit-45206",
+     "to": 10886
+    },
+    {
+     "at": [
+      26,
+      23
+     ],
+     "id": "exit-45209",
+     "to": 10884
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Гарнизонный коридор",
+   "world": "ghost_world_hc",
+   "zone": "Призрачный мир (повышенная сложность)"
+  },
+  "10886": {
+   "exits": [
+    {
+     "at": [
+      25,
+      24
+     ],
+     "id": "exit-45237",
+     "to": 10885
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      15,
+      16
+     ],
+     "id": "incubator-45246",
+     "kind": "guard",
+     "to": 10888
+    }
+   ],
+   "name": "Штаб-квартира Муга",
+   "world": "ghost_world_hc",
+   "zone": "Призрачный мир (повышенная сложность)"
+  },
+  "10887": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Комната охранников",
+   "world": "ghost_world_hc",
+   "zone": "Призрачный мир (повышенная сложность)"
+  },
+  "10888": {
+   "exits": [
+    {
+     "at": [
+      26,
+      13
+     ],
+     "id": "exit-45259",
+     "to": 10889
+    },
+    {
+     "at": [
+      12,
+      25
+     ],
+     "id": "exit-45260",
+     "to": 10880
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Комната охранников",
+   "world": "ghost_world_hc",
+   "zone": "Призрачный мир (повышенная сложность)"
+  },
+  "10889": {
+   "exits": [
+    {
+     "at": [
+      12,
+      26
+     ],
+     "id": "exit-45271",
+     "to": 10888
+    },
+    {
+     "at": [
+      25,
+      11
+     ],
+     "id": "exit-45272",
+     "to": 10890
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Зал торжеств",
+   "world": "ghost_world_hc",
+   "zone": "Призрачный мир (повышенная сложность)"
+  },
+  "10890": {
+   "exits": [
+    {
+     "at": [
+      10,
+      13
+     ],
+     "id": "exit-45280",
+     "to": 10891
+    },
+    {
+     "at": [
+      16,
+      29
+     ],
+     "id": "exit-45299",
+     "to": 10889
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Тронный зал",
+   "world": "ghost_world_hc",
+   "zone": "Призрачный мир (повышенная сложность)"
+  },
+  "10891": {
+   "exits": [
+    {
+     "at": [
+      25,
+      24
+     ],
+     "id": "exit-45308",
+     "to": 10890
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Выход из Цитадели",
+   "world": "ghost_world_hc",
+   "zone": "Призрачный мир (повышенная сложность)"
+  },
+  "10894": {
+   "exits": [],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      21,
+      12
+     ],
+     "id": "incubator-45560",
+     "kind": "guard",
+     "to": 10794
+    }
+   ],
+   "name": "Пещера Кабудо",
+   "world": "fashar_dungeon5",
+   "zone": "fashar_dungeon5"
+  },
+  "10895": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Звездная платформа",
+   "world": "secret_world",
+   "zone": "space"
+  },
+  "10896": {
+   "exits": [
+    {
+     "at": [
+      18,
+      27
+     ],
+     "id": "exit-45608",
+     "to": 10794
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      18,
+      12
+     ],
+     "id": "incubator-45607",
+     "kind": "boss",
+     "to": null
+    }
+   ],
+   "name": "Тайная комната Пещеры Кабудо",
+   "world": "fashar_dungeon5",
+   "zone": "fashar_dungeon5"
+  },
+  "10897": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Тайная комната Пещеры Кабудо",
+   "world": "fashar_dungeon5",
+   "zone": "fashar_dungeon5"
+  },
+  "10900": {
+   "exits": [
+    {
+     "at": [
+      21,
+      16
+     ],
+     "id": "exit-47876",
+     "to": 10722
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Лагерь Голубых Щербетов",
+   "world": "secret_world",
+   "zone": "four_seasons"
+  },
+  "110": {
+   "exits": [],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      31,
+      7
+     ],
+     "id": "incubator-42744",
+     "kind": "guard",
+     "to": 101
+    },
+    {
+     "at": [
+      31,
+      6
+     ],
+     "id": "incubator-43059",
+     "kind": "guard",
+     "to": 101
+    },
+    {
+     "at": [
+      31,
+      6
+     ],
+     "id": "incubator-43060",
+     "kind": "guard",
+     "to": 101
+    },
+    {
+     "at": [
+      31,
+      6
+     ],
+     "id": "incubator-43061",
+     "kind": "guard",
+     "to": 101
+    },
+    {
+     "at": [
+      31,
+      6
+     ],
+     "id": "incubator-43062",
+     "kind": "guard",
+     "to": 101
+    },
+    {
+     "at": [
+      31,
+      6
+     ],
+     "id": "incubator-43063",
+     "kind": "guard",
+     "to": 101
+    },
+    {
+     "at": [
+      17,
+      18
+     ],
+     "id": "incubator-48930",
+     "kind": "guard",
+     "to": 101
+    }
+   ],
+   "name": "Темный Переулок",
+   "world": "coliseum_solo",
+   "zone": "Колизей"
+  },
+  "111": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Темный Переулок",
+   "world": "coliseum_solo",
+   "zone": "Колизей"
+  },
+  "15": {
+   "exits": [
+    {
+     "at": [
+      17,
+      8
+     ],
+     "id": "exit-17011",
+     "to": 16
+    },
+    {
+     "at": [
+      29,
+      20
+     ],
+     "id": "exit-17533",
+     "to": 1
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Тренировочная площадка",
+   "world": "plot",
+   "zone": "Плотариум"
+  },
+  "16": {
+   "exits": [
+    {
+     "at": [
+      27,
+      22
+     ],
+     "id": "exit-11284",
+     "to": 15
+    },
+    {
+     "at": [
+      25,
+      12
+     ],
+     "id": "exit-11287",
+     "to": 17
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Мостик",
+   "world": "plot",
+   "zone": "Плотариум"
+  },
+  "17": {
+   "exits": [
+    {
+     "at": [
+      10,
+      23
+     ],
+     "id": "exit-11286",
+     "to": 16
+    },
+    {
+     "at": [
+      22,
+      26
+     ],
+     "id": "exit-11289",
+     "to": 18
+    },
+    {
+     "at": [
+      14,
+      9
+     ],
+     "id": "exit-11291",
+     "to": 20
+    },
+    {
+     "at": [
+      22,
+      9
+     ],
+     "id": "exit-11329",
+     "to": 21
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Лагерь Грониса",
+   "world": "plot",
+   "zone": "Полигон"
+  },
+  "18": {
+   "exits": [
+    {
+     "at": [
+      9,
+      14
+     ],
+     "id": "exit-11288",
+     "to": 17
+    },
+    {
+     "at": [
+      23,
+      10
+     ],
+     "id": "exit-11331",
+     "to": 19
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Пляж",
+   "world": "plot",
+   "zone": "Полигон"
+  },
+  "19": {
+   "exits": [
+    {
+     "at": [
+      15,
+      28
+     ],
+     "id": "exit-11330",
+     "to": 18
+    },
+    {
+     "at": [
+      18,
+      9
+     ],
+     "id": "exit-11452",
+     "to": 21
+    },
+    {
+     "at": [
+      24,
+      10
+     ],
+     "id": "exit-11488",
+     "to": 36
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Покинутая стоянка",
+   "world": "plot",
+   "zone": "Полигон"
+  },
+  "20": {
+   "exits": [
+    {
+     "at": [
+      26,
+      24
+     ],
+     "id": "exit-11290",
+     "to": 17
+    },
+    {
+     "at": [
+      29,
+      15
+     ],
+     "id": "exit-11350",
+     "to": 22
+    },
+    {
+     "at": [
+      20,
+      13
+     ],
+     "id": "exit-33960",
+     "to": 25
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Загадочная пещера",
+   "world": "plot",
+   "zone": "Полигон"
+  },
+  "20003": {
+   "exits": [
+    {
+     "at": [
+      11,
+      23
+     ],
+     "id": "exit-47470",
+     "to": 20002
+    },
+    {
+     "at": [
+      18,
+      11
+     ],
+     "id": "exit-47471",
+     "to": 20007
+    },
+    {
+     "at": [
+      24,
+      21
+     ],
+     "id": "exit-47472",
+     "to": 20009
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Свалка4",
+   "world": "kastrum_trash",
+   "zone": "kastrum"
+  },
+  "20024": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Летающая Платформа14",
+   "world": "kastrum",
+   "zone": "kastrum"
+  },
+  "20100": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Данж_лока1",
+   "world": "kastrum",
+   "zone": "kastrum"
+  },
+  "20115": {
+   "exits": [
+    {
+     "at": [
+      16,
+      27
+     ],
+     "id": "exit-52228",
+     "to": 10722
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Парад-из",
+   "world": "event_world_may",
+   "zone": "Парадиз"
+  },
+  "20116": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "тренировка",
+   "world": "event_world_may",
+   "zone": "Парадиз"
+  },
+  "20117": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Арена Удачных Прыжков",
+   "world": "raft_battleground",
+   "zone": "arena"
+  },
+  "20118": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Арена Ударных Бегунов",
+   "world": "raft_battleground",
+   "zone": "arena"
+  },
+  "20119": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Арена Текущих Состояний",
+   "world": "raft_battleground",
+   "zone": "arena"
+  },
+  "20120": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Топь Булькающих Надежд",
+   "world": "raft_battleground",
+   "zone": "arena"
+  },
+  "21": {
+   "exits": [
+    {
+     "at": [
+      13,
+      26
+     ],
+     "id": "exit-11328",
+     "to": 17
+    },
+    {
+     "at": [
+      10,
+      17
+     ],
+     "id": "exit-11399",
+     "to": 22
+    },
+    {
+     "at": [
+      28,
+      22
+     ],
+     "id": "exit-11473",
+     "to": 19
+    },
+    {
+     "at": [
+      25,
+      12
+     ],
+     "id": "exit-11706",
+     "to": 24
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Рамшитовые заросли",
+   "world": "plot",
+   "zone": "Полигон"
+  },
+  "22": {
+   "exits": [
+    {
+     "at": [
+      7,
+      20
+     ],
+     "id": "exit-11359",
+     "to": 20
+    },
+    {
+     "at": [
+      21,
+      28
+     ],
+     "id": "exit-11428",
+     "to": 21
+    },
+    {
+     "at": [
+      31,
+      18
+     ],
+     "id": "exit-11478",
+     "to": 23
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Устье Чернявки",
+   "world": "plot",
+   "zone": "Полигон"
+  },
+  "23": {
+   "exits": [
+    {
+     "at": [
+      24,
+      26
+     ],
+     "id": "exit-11731",
+     "to": 24
+    },
+    {
+     "at": [
+      14,
+      28
+     ],
+     "id": "exit-21805",
+     "to": 22
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Маяк",
+   "world": "plot",
+   "zone": "Полигон"
+  },
+  "24": {
+   "exits": [
+    {
+     "at": [
+      12,
+      26
+     ],
+     "id": "exit-11707",
+     "to": 21
+    },
+    {
+     "at": [
+      11,
+      14
+     ],
+     "id": "exit-11732",
+     "to": 23
+    },
+    {
+     "at": [
+      23,
+      27
+     ],
+     "id": "exit-11734",
+     "to": 36
+    },
+    {
+     "at": [
+      30,
+      16
+     ],
+     "id": "exit-11735",
+     "to": 53
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Дубовая развилка",
+   "world": "plot",
+   "zone": "Полигон"
+  },
+  "25": {
+   "exits": [
+    {
+     "at": [
+      24,
+      25
+     ],
+     "id": "exit-33950",
+     "to": 20
+    }
+   ],
+   "gates": [
+    {
+     "at": [
+      19,
+      12
+     ],
+     "id": "instanceentrance-50",
+     "to": 88,
+     "who": "any",
+     "world": "noob_dungeon"
+    }
+   ],
+   "guards": [],
+   "name": "Вход в Пещеру",
+   "world": "plot",
+   "zone": "Подземелье"
+  },
+  "29": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "29",
+   "world": "hello_world",
+   "zone": "sonya_izvrat"
+  },
+  "30": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "30",
+   "world": "hello_world",
+   "zone": "sonya_izvr2"
+  },
+  "31": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "testoroom SKIP",
+   "world": "hello_world",
+   "zone": "test"
+  },
+  "33": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "33",
+   "world": "hello_world",
+   "zone": "road"
+  },
+  "36": {
+   "exits": [
+    {
+     "at": [
+      10,
+      23
+     ],
+     "id": "exit-11475",
+     "to": 19
+    },
+    {
+     "at": [
+      10,
+      19
+     ],
+     "id": "exit-11733",
+     "to": 24
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Рыбий мост",
+   "world": "plot",
+   "zone": "Полигон"
+  },
+  "37": {
+   "exits": [
+    {
+     "at": [
+      21,
+      28
+     ],
+     "id": "exit-11972",
+     "to": 38
+    },
+    {
+     "at": [
+      24,
+      10
+     ],
+     "id": "exit-12142",
+     "to": 43
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Восточные скалы",
+   "world": "plot",
+   "zone": "Плотариум"
+  },
+  "38": {
+   "exits": [
+    {
+     "at": [
+      7,
+      16
+     ],
+     "id": "exit-11973",
+     "to": 37
+    },
+    {
+     "at": [
+      20,
+      29
+     ],
+     "id": "exit-11975",
+     "to": 40
+    },
+    {
+     "at": [
+      25,
+      11
+     ],
+     "id": "exit-12145",
+     "to": 44
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Лесопилка",
+   "world": "plot",
+   "zone": "Плотариум"
+  },
+  "39": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "39",
+   "world": "hello_world",
+   "zone": "test_lexa"
+  },
+  "40": {
+   "exits": [
+    {
+     "at": [
+      10,
+      14
+     ],
+     "id": "exit-11974",
+     "to": 38
+    },
+    {
+     "at": [
+      20,
+      30
+     ],
+     "id": "exit-12048",
+     "to": 41
+    },
+    {
+     "at": [
+      22,
+      8
+     ],
+     "id": "exit-12149",
+     "to": 47
+    },
+    {
+     "at": [
+      11,
+      25
+     ],
+     "id": "exit-13091",
+     "to": 61
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Урочище Гром-Бабы",
+   "world": "plot",
+   "zone": "Плотариум"
+  },
+  "41": {
+   "exits": [
+    {
+     "at": [
+      9,
+      15
+     ],
+     "id": "exit-12047",
+     "to": 40
+    },
+    {
+     "at": [
+      22,
+      27
+     ],
+     "id": "exit-12134",
+     "to": 42
+    },
+    {
+     "at": [
+      22,
+      11
+     ],
+     "id": "exit-12153",
+     "to": 48
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Бандитская тропа",
+   "world": "plot",
+   "zone": "Плотариум"
+  },
+  "42": {
+   "exits": [
+    {
+     "at": [
+      25,
+      11
+     ],
+     "id": "exit-12157",
+     "to": 49
+    },
+    {
+     "at": [
+      9,
+      18
+     ],
+     "id": "exit-23058",
+     "to": 41
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Чертов мост",
+   "world": "plot",
+   "zone": "Плотариум"
+  },
+  "43": {
+   "exits": [
+    {
+     "at": [
+      10,
+      23
+     ],
+     "id": "exit-12141",
+     "to": 37
+    },
+    {
+     "at": [
+      24,
+      25
+     ],
+     "id": "exit-12143",
+     "to": 44
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Дальний берег",
+   "world": "plot",
+   "zone": "Плотариум"
+  },
+  "44": {
+   "exits": [
+    {
+     "at": [
+      12,
+      10
+     ],
+     "id": "exit-12144",
+     "to": 43
+    },
+    {
+     "at": [
+      12,
+      26
+     ],
+     "id": "exit-12146",
+     "to": 38
+    },
+    {
+     "at": [
+      27,
+      23
+     ],
+     "id": "exit-12148",
+     "to": 47
+    },
+    {
+     "at": [
+      23,
+      9
+     ],
+     "id": "exit-12163",
+     "to": 50
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Покинутое урочище",
+   "world": "plot",
+   "zone": "Плотариум"
+  },
+  "46": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Чертовы холмы_s",
+   "world": "hello_world",
+   "zone": "Плотариум"
+  },
+  "47": {
+   "exits": [
+    {
+     "at": [
+      10,
+      13
+     ],
+     "id": "exit-12147",
+     "to": 44
+    },
+    {
+     "at": [
+      9,
+      23
+     ],
+     "id": "exit-12150",
+     "to": 40
+    },
+    {
+     "at": [
+      26,
+      23
+     ],
+     "id": "exit-12151",
+     "to": 48
+    },
+    {
+     "at": [
+      24,
+      10
+     ],
+     "id": "exit-12167",
+     "to": 51
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Прибежище Хемита",
+   "world": "plot",
+   "zone": "Плотариум"
+  },
+  "48": {
+   "exits": [
+    {
+     "at": [
+      12,
+      10
+     ],
+     "id": "exit-12152",
+     "to": 47
+    },
+    {
+     "at": [
+      15,
+      27
+     ],
+     "id": "exit-12154",
+     "to": 41
+    },
+    {
+     "at": [
+      23,
+      27
+     ],
+     "id": "exit-12156",
+     "to": 49
+    },
+    {
+     "at": [
+      29,
+      18
+     ],
+     "id": "exit-12297",
+     "to": 52
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Черепневый хутор",
+   "world": "plot",
+   "zone": "Плотариум"
+  },
+  "49": {
+   "exits": [
+    {
+     "at": [
+      13,
+      14
+     ],
+     "id": "exit-12155",
+     "to": 48
+    },
+    {
+     "at": [
+      10,
+      24
+     ],
+     "id": "exit-12162",
+     "to": 42
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Медусова топь",
+   "world": "plot",
+   "zone": "Плотариум"
+  },
+  "50": {
+   "exits": [
+    {
+     "at": [
+      10,
+      24
+     ],
+     "id": "exit-12164",
+     "to": 44
+    },
+    {
+     "at": [
+      26,
+      24
+     ],
+     "id": "exit-12166",
+     "to": 51
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Опасная пристань",
+   "world": "plot",
+   "zone": "Плотариум"
+  },
+  "501": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Арена Мхов и Грибов",
+   "world": "bg_group",
+   "zone": "bg_group"
+  },
+  "502": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Арена Выстраивания Отношений",
+   "world": "bg_group",
+   "zone": "bg_group"
+  },
+  "503": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Арена Повелителей Фашара",
+   "world": "bg_group",
+   "zone": "bg_group"
+  },
+  "504": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Арена Неизвестной Игры",
+   "world": "bg_group",
+   "zone": "arena"
+  },
+  "51": {
+   "exits": [
+    {
+     "at": [
+      10,
+      12
+     ],
+     "id": "exit-12165",
+     "to": 50
+    },
+    {
+     "at": [
+      10,
+      24
+     ],
+     "id": "exit-12168",
+     "to": 47
+    },
+    {
+     "at": [
+      26,
+      24
+     ],
+     "id": "exit-12170",
+     "to": 52
+    }
+   ],
+   "gates": [
+    {
+     "at": [
+      22,
+      18
+     ],
+     "id": "soloinstanceentrance-45583",
+     "to": 10895,
+     "who": "solo",
+     "world": "secret_world"
+    }
+   ],
+   "guards": [],
+   "name": "Зона",
+   "world": "plot",
+   "zone": "Плотариум"
+  },
+  "52": {
+   "exits": [
+    {
+     "at": [
+      12,
+      12
+     ],
+     "id": "exit-12169",
+     "to": 51
+    },
+    {
+     "at": [
+      14,
+      28
+     ],
+     "id": "exit-12314",
+     "to": 48
+    }
+   ],
+   "gates": [
+    {
+     "at": [
+      17,
+      11
+     ],
+     "id": "groupinstanceentrance-24261",
+     "to": 10708,
+     "who": "group",
+     "world": "incubator_plot"
+    }
+   ],
+   "guards": [],
+   "name": "Восточный пляж",
+   "world": "plot",
+   "zone": "Плотариум"
+  },
+  "53": {
+   "exits": [
+    {
+     "at": [
+      11,
+      20
+     ],
+     "id": "exit-11736",
+     "to": 24
+    },
+    {
+     "at": [
+      25,
+      11
+     ],
+     "id": "exit-12988",
+     "to": 54
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Западные ворота",
+   "world": "plot",
+   "zone": "Лагерь"
+  },
+  "54": {
+   "exits": [
+    {
+     "at": [
+      13,
+      27
+     ],
+     "id": "exit-12987",
+     "to": 53
+    },
+    {
+     "at": [
+      25,
+      11
+     ],
+     "id": "exit-12990",
+     "to": 55
+    },
+    {
+     "at": [
+      27,
+      22
+     ],
+     "id": "exit-13084",
+     "to": 56
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Майский двор",
+   "world": "plot",
+   "zone": "Лагерь"
+  },
+  "55": {
+   "exits": [
+    {
+     "at": [
+      12,
+      26
+     ],
+     "id": "exit-12989",
+     "to": 54
+    },
+    {
+     "at": [
+      26,
+      23
+     ],
+     "id": "exit-13086",
+     "to": 57
+    },
+    {
+     "at": [
+      28,
+      14
+     ],
+     "id": "exit-13088",
+     "to": 60
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Площадь мастеровых",
+   "world": "plot",
+   "zone": "Лагерь"
+  },
+  "551": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Битва за урожай",
+   "world": "bg_group",
+   "zone": "arena"
+  },
+  "552": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Пляж Промаха, операция \"Кактуслорд\"",
+   "world": "bg_group",
+   "zone": "arena"
+  },
+  "56": {
+   "exits": [
+    {
+     "at": [
+      25,
+      11
+     ],
+     "id": "exit-13094",
+     "to": 57
+    },
+    {
+     "at": [
+      20,
+      28
+     ],
+     "id": "exit-13338",
+     "to": 58
+    },
+    {
+     "at": [
+      12,
+      11
+     ],
+     "id": "exit-21120",
+     "to": 54
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Офис начальника лагеря",
+   "world": "plot",
+   "zone": "Лагерь"
+  },
+  "57": {
+   "exits": [
+    {
+     "at": [
+      8,
+      15
+     ],
+     "id": "exit-13085",
+     "to": 55
+    },
+    {
+     "at": [
+      10,
+      22
+     ],
+     "id": "exit-13093",
+     "to": 56
+    },
+    {
+     "at": [
+      27,
+      23
+     ],
+     "id": "exit-13337",
+     "to": 59
+    },
+    {
+     "at": [
+      29,
+      15
+     ],
+     "id": "exit-13739",
+     "to": 62
+    },
+    {
+     "at": [
+      23,
+      27
+     ],
+     "id": "exit-21727",
+     "to": 101
+    },
+    {
+     "at": [
+      24,
+      11
+     ],
+     "id": "exit-31101",
+     "to": 10724
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Портал в Метрополию",
+   "world": "plot",
+   "zone": "Лагерь"
+  },
+  "58": {
+   "exits": [
+    {
+     "at": [
+      8,
+      14
+     ],
+     "id": "exit-13339",
+     "to": 56
+    },
+    {
+     "at": [
+      28,
+      14
+     ],
+     "id": "exit-13342",
+     "to": 59
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Тюрьма",
+   "world": "plot",
+   "zone": "Лагерь"
+  },
+  "59": {
+   "exits": [
+    {
+     "at": [
+      8,
+      14
+     ],
+     "id": "exit-13336",
+     "to": 57
+    },
+    {
+     "at": [
+      14,
+      28
+     ],
+     "id": "exit-13341",
+     "to": 58
+    },
+    {
+     "at": [
+      23,
+      10
+     ],
+     "id": "exit-13743",
+     "to": 63
+    },
+    {
+     "at": [
+      23,
+      24
+     ],
+     "id": "exit-13745",
+     "to": 64
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Внешний двор",
+   "world": "plot",
+   "zone": "Лагерь"
+  },
+  "60": {
+   "exits": [
+    {
+     "at": [
+      16,
+      30
+     ],
+     "id": "exit-13087",
+     "to": 55
+    },
+    {
+     "at": [
+      21,
+      7
+     ],
+     "id": "exit-13343",
+     "to": 61
+    },
+    {
+     "at": [
+      25,
+      24
+     ],
+     "id": "exit-13737",
+     "to": 62
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Алхимическая лаборатория",
+   "world": "plot",
+   "zone": "Лагерь"
+  },
+  "601": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Арена Бесполезной Доблести",
+   "world": "raft_battleground",
+   "zone": "arena"
+  },
+  "602": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Арена Магической Радости",
+   "world": "raft_battleground",
+   "zone": "arena"
+  },
+  "603": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Арена Тактической Безысходности",
+   "world": "raft_battleground",
+   "zone": "arena"
+  },
+  "604": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Арена Трущобных Трущоб",
+   "world": "raft_battleground",
+   "zone": "arena"
+  },
+  "605": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Арена Унылых Мосточков",
+   "world": "raft_battleground",
+   "zone": "arena"
+  },
+  "606": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Арена Шлепанья по Лужам",
+   "world": "raft_battleground",
+   "zone": "arena"
+  },
+  "607": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Арена Суровых Морд Напротив",
+   "world": "raft_battleground",
+   "zone": "arena"
+  },
+  "608": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Арена Раздавленной Снежинки",
+   "world": "raft_battleground",
+   "zone": "arena"
+  },
+  "609": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Арена Прыгающих Котомагов",
+   "world": "raft_battleground",
+   "zone": "arena"
+  },
+  "61": {
+   "exits": [
+    {
+     "at": [
+      11,
+      19
+     ],
+     "id": "exit-13089",
+     "to": 60
+    },
+    {
+     "at": [
+      24,
+      10
+     ],
+     "id": "exit-13092",
+     "to": 40
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Восточные ворота",
+   "world": "plot",
+   "zone": "Лагерь"
+  },
+  "610": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Арена Товарно-Коварная",
+   "world": "raft_battleground",
+   "zone": "arena"
+  },
+  "611": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Mansion",
+   "world": "raft_battleground",
+   "zone": "arena"
+  },
+  "612": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Помост Безграничной Вежливости",
+   "world": "raft_battleground",
+   "zone": "arena"
+  },
+  "613": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Руины Ваших Надежд",
+   "world": "raft_battleground",
+   "zone": "arena"
+  },
+  "614": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Арена Низких Помыслов",
+   "world": "raft_battleground",
+   "zone": "arena"
+  },
+  "615": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Темница Неожиданных Встреч",
+   "world": "raft_battleground",
+   "zone": "arena"
+  },
+  "616": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Арена Босоногих Дел",
+   "world": "raft_battleground",
+   "zone": "arena"
+  },
+  "617": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Арена Отходчивых Производств",
+   "world": "raft_battleground",
+   "zone": "arena"
+  },
+  "618": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Арена Пролитых Слез",
+   "world": "raft_battleground",
+   "zone": "arena"
+  },
+  "619": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Арена Последних Героев",
+   "world": "raft_battleground",
+   "zone": "arena"
+  },
+  "62": {
+   "exits": [
+    {
+     "at": [
+      15,
+      7
+     ],
+     "id": "exit-13736",
+     "to": 60
+    },
+    {
+     "at": [
+      9,
+      23
+     ],
+     "id": "exit-13738",
+     "to": 57
+    },
+    {
+     "at": [
+      29,
+      20
+     ],
+     "id": "exit-13741",
+     "to": 63
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Охотничий привал",
+   "world": "plot",
+   "zone": "Лагерь"
+  },
+  "620": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Арена Раскрошенных Яблок",
+   "world": "raft_battleground",
+   "zone": "arena"
+  },
+  "621": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Арена Удачных Прыжков",
+   "world": "raft_battleground",
+   "zone": "arena"
+  },
+  "622": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Арена Ударных Бегунов",
+   "world": "raft_battleground",
+   "zone": "arena"
+  },
+  "63": {
+   "exits": [
+    {
+     "at": [
+      12,
+      11
+     ],
+     "id": "exit-13740",
+     "to": 62
+    },
+    {
+     "at": [
+      12,
+      26
+     ],
+     "id": "exit-13742",
+     "to": 59
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Дом с привидениями",
+   "world": "plot",
+   "zone": "Лагерь"
+  },
+  "64": {
+   "exits": [
+    {
+     "at": [
+      16,
+      10
+     ],
+     "id": "exit-13744",
+     "to": 59
+    },
+    {
+     "at": [
+      20,
+      30
+     ],
+     "id": "exit-14618",
+     "to": 66
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Южные ворота",
+   "world": "plot",
+   "zone": "Плотариум"
+  },
+  "65": {
+   "exits": [
+    {
+     "at": [
+      25,
+      11
+     ],
+     "id": "exit-14621",
+     "to": 66
+    },
+    {
+     "at": [
+      24,
+      26
+     ],
+     "id": "exit-19898",
+     "to": 67
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Капище костоломов",
+   "world": "plot",
+   "zone": "Плотариум"
+  },
+  "66": {
+   "exits": [
+    {
+     "at": [
+      9,
+      17
+     ],
+     "id": "exit-14617",
+     "to": 64
+    },
+    {
+     "at": [
+      28,
+      22
+     ],
+     "id": "exit-14620",
+     "to": 68
+    },
+    {
+     "at": [
+      10,
+      24
+     ],
+     "id": "exit-14622",
+     "to": 65
+    },
+    {
+     "at": [
+      19,
+      9
+     ],
+     "id": "exit-15547",
+     "to": 69
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Охотничьи угодья",
+   "world": "plot",
+   "zone": "Плотариум"
+  },
+  "666": {
+   "exits": [
+    {
+     "at": [
+      20,
+      10
+     ],
+     "id": "exit-46970",
+     "to": 10722
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Атолл Новых Радостей",
+   "world": "event_world_halloween",
+   "zone": "Атолл"
+  },
+  "67": {
+   "exits": [
+    {
+     "at": [
+      13,
+      10
+     ],
+     "id": "exit-14623",
+     "to": 65
+    },
+    {
+     "at": [
+      22,
+      8
+     ],
+     "id": "exit-14626",
+     "to": 68
+    },
+    {
+     "at": [
+      23,
+      26
+     ],
+     "id": "exit-15568",
+     "to": 72
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Заброшенная мельница",
+   "world": "plot",
+   "zone": "Плотариум"
+  },
+  "68": {
+   "exits": [
+    {
+     "at": [
+      10,
+      12
+     ],
+     "id": "exit-14619",
+     "to": 66
+    },
+    {
+     "at": [
+      8,
+      22
+     ],
+     "id": "exit-14625",
+     "to": 67
+    },
+    {
+     "at": [
+      21,
+      8
+     ],
+     "id": "exit-15564",
+     "to": 70
+    },
+    {
+     "at": [
+      24,
+      25
+     ],
+     "id": "exit-16750",
+     "to": 74
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Гнездовье раккудусов",
+   "world": "plot",
+   "zone": "Плотариум"
+  },
+  "69": {
+   "exits": [
+    {
+     "at": [
+      8,
+      20
+     ],
+     "id": "exit-15546",
+     "to": 66
+    },
+    {
+     "at": [
+      26,
+      24
+     ],
+     "id": "exit-15549",
+     "to": 70
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Залив свиней",
+   "world": "plot",
+   "zone": "Плотариум"
+  },
+  "70": {
+   "exits": [
+    {
+     "at": [
+      9,
+      13
+     ],
+     "id": "exit-15548",
+     "to": 69
+    },
+    {
+     "at": [
+      8,
+      17
+     ],
+     "id": "exit-15551",
+     "to": 68
+    },
+    {
+     "at": [
+      24,
+      10
+     ],
+     "id": "exit-15566",
+     "to": 71
+    },
+    {
+     "at": [
+      26,
+      24
+     ],
+     "id": "exit-16746",
+     "to": 75
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Заросли",
+   "world": "plot",
+   "zone": "Плотариум"
+  },
+  "700": {
+   "exits": [
+    {
+     "at": [
+      23,
+      24
+     ],
+     "id": "exit-48937",
+     "to": 701
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Старт!",
+   "world": "start_world",
+   "zone": "start"
+  },
+  "701": {
+   "exits": [
+    {
+     "at": [
+      23,
+      24
+     ],
+     "id": "exit-48940",
+     "to": 702
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      18,
+      18
+     ],
+     "id": "incubator-49391",
+     "kind": "guard",
+     "to": 702
+    }
+   ],
+   "name": "Испытание Воина",
+   "world": "start_world",
+   "zone": "start"
+  },
+  "702": {
+   "exits": [
+    {
+     "at": [
+      23,
+      24
+     ],
+     "id": "exit-48942",
+     "to": 703
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Испытание Мага",
+   "world": "start_world",
+   "zone": "start"
+  },
+  "703": {
+   "exits": [
+    {
+     "at": [
+      23,
+      24
+     ],
+     "id": "exit-48944",
+     "to": 704
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Испытание Шамана",
+   "world": "start_world",
+   "zone": "start"
+  },
+  "704": {
+   "exits": [
+    {
+     "at": [
+      13,
+      24
+     ],
+     "id": "exit-48945",
+     "to": 705
+    },
+    {
+     "at": [
+      13,
+      24
+     ],
+     "id": "exit-51852",
+     "to": 701
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Испытание Диверсанта",
+   "world": "start_world",
+   "zone": "start"
+  },
+  "705": {
+   "exits": [
+    {
+     "at": [
+      24,
+      25
+     ],
+     "id": "exit-50720",
+     "to": 706
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Испытание Человека",
+   "world": "start_world",
+   "zone": "start"
+  },
+  "706": {
+   "exits": [
+    {
+     "at": [
+      8,
+      15
+     ],
+     "id": "exit-50722",
+     "to": 707
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Испытание Рымру",
+   "world": "start_world",
+   "zone": "start"
+  },
+  "707": {
+   "exits": [
+    {
+     "at": [
+      22,
+      27
+     ],
+     "id": "exit-50725",
+     "to": 708
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Испытание Деволара",
+   "world": "start_world",
+   "zone": "start"
+  },
+  "708": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Испытание Некромонгера",
+   "world": "start_world",
+   "zone": "start"
+  },
+  "709": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Классовая комната",
+   "world": "start_world",
+   "zone": "start"
+  },
+  "71": {
+   "exits": [
+    {
+     "at": [
+      12,
+      26
+     ],
+     "id": "exit-15565",
+     "to": 70
+    },
+    {
+     "at": [
+      24,
+      24
+     ],
+     "id": "exit-16626",
+     "to": 76
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Скалистый берег",
+   "world": "plot",
+   "zone": "Плотариум"
+  },
+  "710": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Берег последних приготовлений",
+   "world": "start_world",
+   "zone": "start"
+  },
+  "72": {
+   "exits": [
+    {
+     "at": [
+      12,
+      10
+     ],
+     "id": "exit-15567",
+     "to": 67
+    },
+    {
+     "at": [
+      23,
+      9
+     ],
+     "id": "exit-16751",
+     "to": 74
+    },
+    {
+     "at": [
+      28,
+      22
+     ],
+     "id": "exit-16754",
+     "to": 73
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Заброшенная лесопилка",
+   "world": "plot",
+   "zone": "Плотариум"
+  },
+  "73": {
+   "exits": [
+    {
+     "at": [
+      11,
+      11
+     ],
+     "id": "exit-21483",
+     "to": 72
+    }
+   ],
+   "gates": [
+    {
+     "at": [
+      19,
+      12
+     ],
+     "id": "groupinstanceentrance-21614",
+     "to": 78,
+     "who": "group",
+     "world": "gojas_dungeon"
+    },
+    {
+     "at": [
+      19,
+      12
+     ],
+     "id": "soloinstanceentrance-42604",
+     "to": 10850,
+     "who": "solo",
+     "world": "gojas_dungeon_solo"
+    }
+   ],
+   "guards": [],
+   "name": "Проходная Кусека",
+   "world": "plot",
+   "zone": "Плотариум"
+  },
+  "74": {
+   "exits": [
+    {
+     "at": [
+      21,
+      7
+     ],
+     "id": "exit-16747",
+     "to": 75
+    },
+    {
+     "at": [
+      10,
+      13
+     ],
+     "id": "exit-16749",
+     "to": 68
+    },
+    {
+     "at": [
+      9,
+      23
+     ],
+     "id": "exit-16752",
+     "to": 72
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Пляж черепанов",
+   "world": "plot",
+   "zone": "Плотариум"
+  },
+  "75": {
+   "exits": [
+    {
+     "at": [
+      28,
+      14
+     ],
+     "id": "exit-16743",
+     "to": 76
+    },
+    {
+     "at": [
+      7,
+      15
+     ],
+     "id": "exit-16745",
+     "to": 70
+    },
+    {
+     "at": [
+      7,
+      20
+     ],
+     "id": "exit-16748",
+     "to": 74
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Южный дозор",
+   "world": "plot",
+   "zone": "Плотариум"
+  },
+  "76": {
+   "exits": [
+    {
+     "at": [
+      10,
+      13
+     ],
+     "id": "exit-16625",
+     "to": 71
+    },
+    {
+     "at": [
+      10,
+      23
+     ],
+     "id": "exit-16744",
+     "to": 75
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "Ешовый берег",
+   "world": "plot",
+   "zone": "Плотариум"
+  },
+  "77": {
+   "exits": [
+    {
+     "at": [
+      10,
+      24
+     ],
+     "id": "exit-16482",
+     "to": 22
+    },
+    {
+     "at": [
+      26,
+      24
+     ],
+     "id": "exit-16506",
+     "to": 24
+    }
+   ],
+   "gates": [],
+   "guards": [],
+   "name": "маяк",
+   "world": "hello_world",
+   "zone": "плот"
+  },
+  "78": {
+   "exits": [],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      20,
+      11
+     ],
+     "id": "incubator-20097",
+     "kind": "guard",
+     "to": 79
+    }
+   ],
+   "name": "Первый этаж Логова",
+   "world": "gojas_dungeon",
+   "zone": "Логово"
+  },
+  "79": {
+   "exits": [
+    {
+     "at": [
+      7,
+      15
+     ],
+     "id": "exit-87",
+     "to": 78
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      27,
+      17
+     ],
+     "id": "incubator-21615",
+     "kind": "guard",
+     "to": 80
+    }
+   ],
+   "name": "Второй этаж Логова",
+   "world": "gojas_dungeon",
+   "zone": "Логово"
+  },
+  "80": {
+   "exits": [
+    {
+     "at": [
+      12,
+      12
+     ],
+     "id": "exit-21219",
+     "to": 79
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      24,
+      17
+     ],
+     "id": "incubator-21214",
+     "kind": "guard",
+     "to": 98
+    }
+   ],
+   "name": "Третий этаж Логова",
+   "world": "gojas_dungeon",
+   "zone": "Логово"
+  },
+  "81": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "одинокая палка SKIP",
+   "world": "hello_world",
+   "zone": "sonya_izvrat"
+  },
+  "82": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "1 SKIP",
+   "world": "hello_world",
+   "zone": "2"
+  },
+  "83": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "11 SKIP",
+   "world": "hello_world",
+   "zone": "2"
+  },
+  "85": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "123 SKIP",
+   "world": "hello_world",
+   "zone": "2"
+  },
+  "86": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Полигон",
+   "world": "hello_world",
+   "zone": "Полигон"
+  },
+  "87": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "kaput SKIP",
+   "world": "hello_world",
+   "zone": "2"
+  },
+  "88": {
+   "exits": [],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      16,
+      14
+     ],
+     "id": "incubator-19992",
+     "kind": "guard",
+     "to": 89
+    }
+   ],
+   "name": "Сталактитовая тропа",
+   "world": "noob_dungeon",
+   "zone": "Подземелье"
+  },
+  "89": {
+   "exits": [
+    {
+     "at": [
+      18,
+      24
+     ],
+     "id": "exit-55",
+     "to": 88
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      13,
+      22
+     ],
+     "id": "incubator-19993",
+     "kind": "guard",
+     "to": 102
+    }
+   ],
+   "name": "Подземный ручей",
+   "world": "noob_dungeon",
+   "zone": "Подземелье"
+  },
+  "93": {
+   "exits": [],
+   "gates": [],
+   "guards": [],
+   "name": "Роща Тактических Маневров",
+   "world": "bg_group",
+   "zone": "bg_group"
+  },
+  "98": {
+   "exits": [
+    {
+     "at": [
+      9,
+      17
+     ],
+     "id": "exit-21220",
+     "to": 80
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      24,
+      17
+     ],
+     "id": "incubator-21215",
+     "kind": "guard",
+     "to": 99
+    }
+   ],
+   "name": "Четвертый этаж Логова",
+   "world": "gojas_dungeon",
+   "zone": "Логово"
+  },
+  "99": {
+   "exits": [
+    {
+     "at": [
+      17,
+      25
+     ],
+     "id": "exit-21221",
+     "to": 98
+    }
+   ],
+   "gates": [],
+   "guards": [
+    {
+     "at": [
+      26,
+      18
+     ],
+     "id": "incubator-21216",
+     "kind": "guard",
+     "to": 100
+    }
+   ],
+   "name": "Пятый этаж Логова",
+   "world": "gojas_dungeon",
+   "zone": "Логово"
+  }
+ }
+}

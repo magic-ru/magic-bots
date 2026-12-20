@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Magic Bots</title>
+<link rel="icon" href="/icon.svg">
+<link rel="stylesheet" href="/ui.css">
+<style>
+  /* страница одна и маленькая, поэтому её раскладка живёт здесь, а не в ui.css */
+  body { display: grid; place-items: center; min-height: 100vh; padding: 1.25rem; }
+
+  .gate {
+    width: 100%;
+    max-width: 22rem;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.75rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.875rem;
+  }
+
+  .gate { align-items: center; text-align: center; }
+  .gate svg { width: 1.75rem; height: 1.75rem; color: var(--primary); }
+  .gate h1 { font-size: 1.0625rem; }
+  .gate p { margin: 0; }
+
+  .gate input {
+    width: 100%;
+    padding: 0.5rem 0.75rem;
+    background: var(--elevated);
+    color: var(--foreground);
+    border: 1px solid var(--input);
+    border-radius: var(--radius);
+    font: inherit;
+    letter-spacing: 0.08em;
+    text-align: center;
+  }
+
+  .gate input:focus { outline: 2px solid var(--ring); outline-offset: -1px; }
+
+  .gate button {
+    padding: 0.5rem 0.875rem;
+    background: var(--primary);
+    color: var(--primary-foreground);
+    border: 0;
+    border-radius: var(--radius);
+    font: inherit;
+    font-weight: 500;
+    cursor: pointer;
+  }
+
+  .gate button:hover { background: var(--primary-hover); }
+  .gate button:disabled { opacity: 0.6; cursor: default; }
+  .why { color: var(--warning); }
+</style>
+</head>
+<body>
+
+<form class="gate" id="gate">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+       stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <rect width="18" height="11" x="3" y="11" rx="2"/>
+    <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+  </svg>
+  <h1>Magic Bots</h1>
+  <input id="key" type="password" name="token" placeholder="ключ" autocomplete="current-password"
+         autofocus required>
+  <button id="go" type="submit">Войти</button>
+  <p class="tiny why" id="why" hidden></p>
+</form>
+
+<script>
+"use strict";
+
+const gate = document.getElementById("gate");
+const key = document.getElementById("key");
+const go = document.getElementById("go");
+const why = document.getElementById("why");
+
+function complain(text) {
+  why.textContent = text;
+  why.hidden = !text;
+}
+
+gate.onsubmit = async (event) => {
+  event.preventDefault();
+  complain("");
+  go.disabled = true;
+  try {
+    const answer = await fetch("/api/login", {
+      method: "POST",
+      headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({token: key.value}),
+    });
+    const said = await answer.json();
+    if (said.ok) {
+      location.href = "/";
+      return;
+    }
+    complain(said.why || "ключ не подошёл");
+  } catch (exc) {
+    complain(String(exc.message || exc));
+  }
+  go.disabled = false;
+  key.select();
+};
+</script>
+
+</body>
+</html>
