@@ -1,0 +1,1261 @@
+{
+  "counts": {
+    "diagnostic": 1,
+    "distinct_registered_names": 226,
+    "internal": 84,
+    "payment": 4,
+    "placeholder": 3,
+    "player": 134,
+    "stock_client": 128,
+    "stock_with_registered_attribute": 127
+  },
+  "notes": [
+    "Подсчёт по модулям, перечисленным в конструкторах серверных процессов.",
+    "Маршруты сняты статически. Состояние боевого экземпляра проверяется отдельно.",
+    "Служебные и диагностические имена учитываются только числом.",
+    "Игровые действия со сменой состояния требуют явного вызова."
+  ],
+  "roles": {
+    "Auth": {
+      "internal": 5,
+      "modules": 4,
+      "names": 12,
+      "player": 7
+    },
+    "BM": {
+      "internal": 12,
+      "modules": 23,
+      "names": 53,
+      "payment": 1,
+      "placeholder": 2,
+      "player": 38
+    },
+    "CB": {
+      "diagnostic": 1,
+      "internal": 52,
+      "modules": 17,
+      "names": 93,
+      "placeholder": 1,
+      "player": 39
+    },
+    "Chat": {
+      "internal": 22,
+      "modules": 10,
+      "names": 36,
+      "player": 14
+    },
+    "Gr": {
+      "internal": 10,
+      "modules": 1,
+      "names": 15,
+      "player": 5
+    },
+    "Hz": {
+      "diagnostic": 1,
+      "internal": 1,
+      "modules": 1,
+      "names": 2
+    },
+    "IM": {
+      "internal": 21,
+      "modules": 32,
+      "names": 98,
+      "payment": 4,
+      "player": 73
+    },
+    "PM": {
+      "internal": 2,
+      "modules": 1,
+      "names": 2
+    },
+    "Reg": {
+      "internal": 16,
+      "modules": 2,
+      "names": 32,
+      "player": 16
+    },
+    "SM": {
+      "internal": 1,
+      "modules": 1,
+      "names": 3,
+      "player": 2
+    },
+    "Stat": {
+      "internal": 2,
+      "modules": 1,
+      "names": 2
+    },
+    "TM": {
+      "internal": 4,
+      "modules": 3,
+      "names": 9,
+      "placeholder": 1,
+      "player": 4
+    },
+    "ZM": {
+      "internal": 30,
+      "modules": 39,
+      "names": 115,
+      "payment": 4,
+      "player": 81
+    }
+  },
+  "routes": {
+    "ACHIVEMENTS": {
+      "locations": [
+        "ZM ZM/Achivements.pm:102",
+        "BM ZM/Achivements.pm:102",
+        "IM ZM/Achivements.pm:102"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "ACHIVEMENTSET": {
+      "locations": [
+        "ZM ZM/Achivements.pm:36",
+        "BM ZM/Achivements.pm:36",
+        "IM ZM/Achivements.pm:36"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "ADDBUYITEM": {
+      "locations": [
+        "ZM ZM/Trade.pm:69",
+        "IM ZM/Trade.pm:69"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "ADDFOE": {
+      "locations": [
+        "CB CB/Chat.pm:9",
+        "Chat Chat/Friendlist.pm:305"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "ADDFRIEND": {
+      "locations": [
+        "CB CB/Chat.pm:9",
+        "Chat Chat/Friendlist.pm:232"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "ADDSELLITEM": {
+      "locations": [
+        "ZM ZM/Trade.pm:208",
+        "IM ZM/Trade.pm:208"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "AUCTION_ADD": {
+      "locations": [
+        "ZM ZM/Auction.pm:27",
+        "BM BM/Common.pm:6",
+        "TM TM/Auction.pm:126",
+        "IM ZM/Auction.pm:27"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "AUCTION_BID": {
+      "locations": [
+        "ZM ZM/Auction.pm:94",
+        "BM BM/Common.pm:6",
+        "TM TM/Auction.pm:132",
+        "IM ZM/Auction.pm:94"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "AUCTION_BUYOUT": {
+      "locations": [
+        "BM BM/Common.pm:6"
+      ],
+      "note": "Заглушка боевого процесса. Выкуп проходит через AUCTION_BID.",
+      "status": "placeholder",
+      "stock_client": false
+    },
+    "AUCTION_CANCEL": {
+      "locations": [
+        "BM BM/Common.pm:6",
+        "TM TM/Auction.pm:138"
+      ],
+      "note": "Зарегистрированы пересылка ответа и боевая заглушка.",
+      "status": "placeholder",
+      "stock_client": false
+    },
+    "AUCTION_LIST": {
+      "locations": [
+        "CB CB/TM.pm:22",
+        "TM TM/Auction.pm:18"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "BATTLESTATUS": {
+      "locations": [
+        "BM BM/Battlestatus.pm:9"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "BUGREPORT": {
+      "locations": [
+        "CB CB/Auth.pm:78",
+        "Auth Auth/BugReport.pm:20"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "CHARABILITY": {
+      "locations": [
+        "ZM ZM/Common.pm:5",
+        "BM BM/Charability.pm:16",
+        "IM ZM/Common.pm:5"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "CHARCREATE": {
+      "locations": [
+        "CB CB/Auth.pm:78",
+        "Auth Auth/Chars.pm:88"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "CHARDELETE": {
+      "locations": [
+        "CB CB/Auth.pm:78",
+        "Auth Auth/Chars.pm:191"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "CHARLIST": {
+      "locations": [
+        "CB CB/Auth.pm:78",
+        "Auth Auth/Chars.pm:49"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "CHARMOVE": {
+      "locations": [
+        "ZM ZM/Charmove.pm:47",
+        "BM BM/Charmove.pm:34",
+        "IM ZM/Charmove.pm:47"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "CHARNOOB": {
+      "locations": [
+        "ZM ZM/Getcharinfo.pm:51",
+        "BM ZM/Getcharinfo.pm:51",
+        "IM ZM/Getcharinfo.pm:51"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "CHARPLACE": {
+      "locations": [
+        "BM BM/Charplace.pm:13"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "CHARPOSITION": {
+      "locations": [
+        "ZM ZM/Charmove.pm:205",
+        "BM BM/Charmove.pm:155",
+        "IM ZM/Charmove.pm:205"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "CHARREADY": {
+      "locations": [
+        "ZM ZM/Common.pm:5",
+        "BM BM/Charready.pm:11",
+        "IM ZM/Common.pm:5"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "CHARREST": {
+      "locations": [
+        "ZM ZM/Charrest.pm:37",
+        "BM BM/Charmove.pm:168",
+        "IM ZM/Charrest.pm:37"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "CHARRETREAT": {
+      "locations": [
+        "ZM ZM/Common.pm:5",
+        "BM BM/Charsave.pm:41",
+        "IM ZM/Common.pm:5"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "CHARSAVE": {
+      "locations": [
+        "CB CB/Auth.pm:89"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "CHARSELECT": {
+      "locations": [
+        "CB CB/Auth.pm:78",
+        "Auth Auth/Chars.pm:272"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "CHARSTAND": {
+      "locations": [
+        "ZM ZM/Charrest.pm:68",
+        "BM BM/Common.pm:5",
+        "IM ZM/Charrest.pm:68"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "CHARSTOP": {
+      "locations": [
+        "ZM ZM/Charmove.pm:152",
+        "BM BM/Charmove.pm:107",
+        "IM ZM/Charmove.pm:152"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "CHATLIST": {
+      "locations": [
+        "Chat Chat/OnlineList.pm:28"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "CHATMESSAGE": {
+      "locations": [
+        "Chat Chat/Regular.pm:31"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "CHATMESSAGECLAN": {
+      "locations": [
+        "Chat Chat/Regular.pm:31"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "CHATMESSAGEGROUP": {
+      "locations": [
+        "Chat Chat/Regular.pm:31"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "CHATMESSAGEPRIVATE": {
+      "locations": [
+        "Chat Chat/Regular.pm:31"
+      ],
+      "status": "player",
+      "stock_client": false
+    },
+    "CHATMESSAGEREGULAR": {
+      "locations": [
+        "Chat Chat/Regular.pm:31"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "CHATMESSAGETRADE": {
+      "locations": [
+        "Chat Chat/Regular.pm:31"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "CLANCONFIRMANSWER": {
+      "locations": [
+        "CB CB/Clans.pm:7",
+        "Reg Reg/Clans.pm:203"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "CLANINVITE": {
+      "locations": [
+        "CB CB/Clans.pm:7",
+        "Reg Reg/Clans.pm:131"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "CLANLEAVE": {
+      "locations": [
+        "CB CB/Clans.pm:7",
+        "Reg Reg/Clans.pm:381"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "CLANOUT": {
+      "locations": [
+        "CB CB/Clans.pm:7",
+        "Reg Reg/Clans.pm:310"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "CREATETEAM": {
+      "locations": [
+        "CB CB/Teams.pm:9",
+        "Reg Reg/Tourneys.pm:650"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "CREDIT": {
+      "locations": [
+        "ZM ZM/Trade.pm:701",
+        "IM ZM/Trade.pm:701"
+      ],
+      "status": "payment",
+      "stock_client": true
+    },
+    "CUSTOMIZE": {
+      "locations": [
+        "ZM ZM/Customize.pm:21",
+        "IM ZM/Customize.pm:21"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "DELEFFECT": {
+      "locations": [
+        "ZM ZM/Abilities.pm:233",
+        "IM ZM/Abilities.pm:233"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "DIALOGANSWER": {
+      "locations": [
+        "ZM ZM/Dialog.pm:10",
+        "BM BM/Common.pm:5",
+        "IM ZM/Dialog.pm:10"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "DISBANDTEAM": {
+      "locations": [
+        "CB CB/Teams.pm:9",
+        "Reg Reg/Tourneys.pm:765"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "EXCHANGEADDITEM": {
+      "locations": [
+        "ZM ZM/Exchange.pm:45",
+        "IM ZM/Exchange.pm:45"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "EXCHANGECANCEL": {
+      "locations": [
+        "ZM ZM/Exchange.pm:328",
+        "IM ZM/Exchange.pm:328"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "EXCHANGECONFIRMANSWER": {
+      "locations": [
+        "ZM ZM/Exchange.pm:17",
+        "IM ZM/Exchange.pm:17"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "EXCHANGEMONEY": {
+      "locations": [
+        "ZM ZM/Exchange.pm:158",
+        "IM ZM/Exchange.pm:158"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "EXCHANGEREMOVEITEM": {
+      "locations": [
+        "ZM ZM/Exchange.pm:110",
+        "IM ZM/Exchange.pm:110"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "EXCHANGESUBMIT": {
+      "locations": [
+        "ZM ZM/Exchange.pm:208",
+        "IM ZM/Exchange.pm:208"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "FIGHTCONFIRMANSWER": {
+      "locations": [
+        "ZM ZM/Battleduel.pm:17"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "FRIENDLIST": {
+      "locations": [
+        "CB CB/Chat.pm:9",
+        "Chat Chat/Friendlist.pm:182"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "GETBATTLEINFO": {
+      "locations": [
+        "BM BM/Getbattleinfo.pm:7"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "GETCHARINFO": {
+      "locations": [
+        "ZM ZM/Getcharinfo.pm:19",
+        "BM ZM/Getcharinfo.pm:19",
+        "IM ZM/Getcharinfo.pm:19"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "GETCHARSETTINGS": {
+      "locations": [
+        "ZM ZM/Getcharinfo.pm:166",
+        "BM ZM/Getcharinfo.pm:166",
+        "IM ZM/Getcharinfo.pm:166"
+      ],
+      "status": "player",
+      "stock_client": false
+    },
+    "GETCLANINFO": {
+      "locations": [
+        "CB CB/Clans.pm:7",
+        "Reg Reg/Clans.pm:82"
+      ],
+      "status": "player",
+      "stock_client": false
+    },
+    "GETEFFECTS": {
+      "locations": [
+        "BM BM/Effects.pm:7"
+      ],
+      "status": "player",
+      "stock_client": false
+    },
+    "GETFIGHTLIST": {
+      "locations": [
+        "ZM ZM/Getfightlist.pm:15",
+        "IM ZM/Getfightlist.pm:15"
+      ],
+      "status": "player",
+      "stock_client": false
+    },
+    "GETGROUPINFO": {
+      "locations": [
+        "CB CB/Groups.pm:7",
+        "Gr Reg/Groups.pm:132"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "GETITEMINFO": {
+      "locations": [
+        "ZM ZM/Iteminfo.pm:11",
+        "BM ZM/Iteminfo.pm:11",
+        "IM ZM/Iteminfo.pm:11"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "GETOBJINFO": {
+      "locations": [
+        "ZM ZM/GetObjInfo.pm:19",
+        "BM ZM/GetObjInfo.pm:19",
+        "IM ZM/GetObjInfo.pm:19"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "GETRANK": {
+      "locations": [
+        "ZM ZM/Ranks.pm:20"
+      ],
+      "status": "player",
+      "stock_client": false
+    },
+    "GETROOM": {
+      "locations": [
+        "ZM ZM/Getroom.pm:18",
+        "BM ZM/Getroom.pm:18",
+        "IM ZM/Getroom.pm:18"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "GETROOMOBJECTS": {
+      "locations": [
+        "ZM ZM/Getroom.pm:18",
+        "BM ZM/Getroom.pm:18",
+        "IM ZM/Getroom.pm:18"
+      ],
+      "status": "player",
+      "stock_client": false
+    },
+    "GETSPELLBOOK": {
+      "locations": [
+        "ZM ZM/Abilities.pm:17",
+        "IM ZM/Abilities.pm:17"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "GETSPELLMODIFIERS": {
+      "locations": [
+        "ZM ZM/Abilities.pm:60",
+        "IM ZM/Abilities.pm:60"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "GETTOURNEYINFO": {
+      "locations": [
+        "CB CB/Tourneys.pm:66",
+        "Reg Reg/Tourneys.pm:205"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "GETTOURNEYLIST": {
+      "locations": [
+        "CB CB/Tourneys.pm:41",
+        "Reg Reg/Tourneys.pm:141"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "GETTOURNEYRATE": {
+      "locations": [
+        "CB CB/Tourneys.pm:41",
+        "Reg Reg/Tourneys.pm:252"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "GETTOURNEYSTATUS": {
+      "locations": [
+        "CB CB/Tourneys.pm:66",
+        "Reg Reg/Tourneys.pm:238"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "GETTRADE": {
+      "locations": [
+        "ZM ZM/Trade.pm:27",
+        "IM ZM/Trade.pm:27"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "GETWAREHOUSEINFO": {
+      "locations": [
+        "ZM ZM/Warehouse.pm:141"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "GETWORLDMAP": {
+      "locations": [
+        "ZM ZM/GetWorldMap.pm:12",
+        "BM ZM/GetWorldMap.pm:12",
+        "IM ZM/GetWorldMap.pm:12"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "GIFTLIST": {
+      "locations": [
+        "ZM ZM/Items.pm:531",
+        "IM ZM/Items.pm:531"
+      ],
+      "status": "player",
+      "stock_client": false
+    },
+    "GROUPFIGHTCONFIRMANSWER": {
+      "locations": [
+        "ZM ZM/Groups.pm:73",
+        "IM ZM/Groups.pm:73"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "HELLO": {
+      "locations": [
+        "CB CB/Auth.pm:40",
+        "Auth Auth/Login.pm:21"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "INTERACT": {
+      "locations": [
+        "ZM ZM/Interact.pm:15",
+        "BM BM/Common.pm:5",
+        "IM ZM/Interact.pm:15"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "INVENTORY": {
+      "locations": [
+        "ZM ZM/Items.pm:24",
+        "BM BM/Common.pm:5",
+        "IM ZM/Items.pm:24"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "INVENTORY_USABLE": {
+      "locations": [
+        "ZM ZM/Items.pm:50",
+        "IM ZM/Items.pm:50"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "INVITEGROUP": {
+      "locations": [
+        "CB CB/Groups.pm:7",
+        "Gr Reg/Groups.pm:151"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "ITEMBIND": {
+      "locations": [
+        "ZM ZM/Items.pm:238",
+        "IM ZM/Items.pm:238"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "ITEMCAST": {
+      "locations": [
+        "ZM ZM/Items.pm:686",
+        "IM ZM/Items.pm:686"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "ITEMCHATMESSAGE": {
+      "locations": [
+        "ZM ZM/Items.pm:557",
+        "IM ZM/Items.pm:557"
+      ],
+      "status": "player",
+      "stock_client": false
+    },
+    "ITEMDESTROY": {
+      "locations": [
+        "ZM ZM/Items.pm:415",
+        "IM ZM/Items.pm:415"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "ITEMDRESS": {
+      "locations": [
+        "ZM ZM/Items.pm:72",
+        "BM BM/Common.pm:5",
+        "IM ZM/Items.pm:72"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "ITEMENCHANTUPGRADEPREVIEW": {
+      "locations": [
+        "ZM ZM/ItemUpgrade.pm:33",
+        "IM ZM/ItemUpgrade.pm:33"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "ITEMGIFT": {
+      "locations": [
+        "ZM ZM/Items.pm:583",
+        "IM ZM/Items.pm:583"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "ITEMTOCAST": {
+      "locations": [
+        "ZM ZM/Items.pm:505",
+        "IM ZM/Items.pm:505"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "ITEMTOGIFT": {
+      "locations": [
+        "ZM ZM/Items.pm:480",
+        "BM BM/Common.pm:5",
+        "IM ZM/Items.pm:480"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "ITEMUNBIND": {
+      "locations": [
+        "ZM ZM/Items.pm:304",
+        "IM ZM/Items.pm:304"
+      ],
+      "status": "player",
+      "stock_client": false
+    },
+    "ITEMUNDRESS": {
+      "locations": [
+        "ZM ZM/Items.pm:176",
+        "IM ZM/Items.pm:176"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "ITEMUPGRADE": {
+      "locations": [
+        "ZM ZM/ItemUpgrade.pm:51",
+        "IM ZM/ItemUpgrade.pm:51"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "ITEMUPGRADEMONEY": {
+      "locations": [
+        "ZM ZM/ItemUpgrade.pm:128",
+        "IM ZM/ItemUpgrade.pm:128"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "ITEMUPGRADEPREVIEW": {
+      "locations": [
+        "ZM ZM/ItemUpgrade.pm:14",
+        "IM ZM/ItemUpgrade.pm:14"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "ITEMUSE": {
+      "locations": [
+        "ZM ZM/Items.pm:346",
+        "IM ZM/Items.pm:346"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "JOINCONFIRMANSWER": {
+      "locations": [
+        "CB CB/Groups.pm:7",
+        "Gr Reg/Groups.pm:219"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "JOINTOURNEY": {
+      "locations": [
+        "CB CB/Tourneys.pm:23",
+        "Reg Reg/Tourneys.pm:284"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "LEADERGROUP": {
+      "locations": [
+        "CB CB/Groups.pm:7",
+        "Gr Reg/Groups.pm:364"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "LEAVEGROUP": {
+      "locations": [
+        "CB CB/Groups.pm:7",
+        "Gr Reg/Groups.pm:317"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "LEAVETEAM": {
+      "locations": [
+        "CB CB/Teams.pm:9",
+        "Reg Reg/Tourneys.pm:788"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "LEAVETOURNEY": {
+      "locations": [
+        "CB CB/Tourneys.pm:23",
+        "Reg Reg/Tourneys.pm:438"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "LOGIN": {
+      "locations": [
+        "CB CB/Auth.pm:49",
+        "Auth Auth/Login.pm:152"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "OBJKICK": {
+      "locations": [
+        "BM BM/Charplace.pm:78"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "OPENMAP": {
+      "locations": [
+        "ZM ZM/Map.pm:8"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "PERKBUY": {
+      "locations": [
+        "ZM ZM/Perks.pm:222",
+        "IM ZM/Perks.pm:222"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "PERKLIST": {
+      "locations": [
+        "ZM ZM/Perks.pm:165",
+        "IM ZM/Perks.pm:165"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "PERKRATIO": {
+      "locations": [
+        "ZM ZM/Perks.pm:26",
+        "IM ZM/Perks.pm:26"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "PLACEFINISH": {
+      "locations": [
+        "BM BM/Charplace.pm:55"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "POSTBOX_LIST": {
+      "locations": [
+        "CB CB/TM.pm:22",
+        "TM TM/Postbox.pm:11"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "POSTBOX_PROCESS": {
+      "locations": [
+        "ZM ZM/Postbox.pm:62",
+        "BM BM/Common.pm:6",
+        "IM ZM/Postbox.pm:62"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "QUESTDECLINE": {
+      "locations": [
+        "ZM ZM/Quests.pm:51",
+        "IM ZM/Quests.pm:51"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "QUESTGET": {
+      "locations": [
+        "ZM ZM/Quests.pm:35",
+        "IM ZM/Quests.pm:35"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "QUESTLIST": {
+      "locations": [
+        "ZM ZM/Quests.pm:18",
+        "BM BM/Common.pm:5",
+        "IM ZM/Quests.pm:18"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "QUESTREWARDSUBMIT": {
+      "locations": [
+        "ZM ZM/Quests.pm:74",
+        "IM ZM/Quests.pm:74"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "READYTOURNEY": {
+      "locations": [
+        "CB CB/Tourneys.pm:23",
+        "Reg Reg/Tourneys.pm:493"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "REALSHOP": {
+      "locations": [
+        "ZM ZM/Trade.pm:567",
+        "IM ZM/Trade.pm:567"
+      ],
+      "status": "payment",
+      "stock_client": true
+    },
+    "REMOVEFOE": {
+      "locations": [
+        "CB CB/Chat.pm:9",
+        "Chat Chat/Friendlist.pm:354"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "REMOVEFRIEND": {
+      "locations": [
+        "CB CB/Chat.pm:9",
+        "Chat Chat/Friendlist.pm:281"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "SEARCHPERSON": {
+      "locations": [
+        "CB CB/Chat.pm:9",
+        "Chat Chat/Friendlist.pm:89"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "SETCHARSETTINGS": {
+      "locations": [
+        "ZM ZM/Getcharinfo.pm:175",
+        "BM ZM/Getcharinfo.pm:175",
+        "IM ZM/Getcharinfo.pm:175"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "SHOWCELL": {
+      "locations": [
+        "BM BM/Showcell.pm:12"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "SHOWHELMET": {
+      "locations": [
+        "ZM ZM/Getcharinfo.pm:154",
+        "BM ZM/Getcharinfo.pm:154",
+        "IM ZM/Getcharinfo.pm:154"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "SILENCE_PAY_REMOVE": {
+      "locations": [
+        "ZM ZM/Unsilence.pm:8",
+        "BM ZM/Unsilence.pm:8",
+        "IM ZM/Unsilence.pm:8"
+      ],
+      "status": "payment",
+      "stock_client": true
+    },
+    "SOUNDGET": {
+      "locations": [
+        "CB CB/SM.pm:6",
+        "SM SM/Base.pm:30"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "SOUNDLIST": {
+      "locations": [
+        "CB CB/SM.pm:6"
+      ],
+      "note": "Маршрут есть, обработчик списка в звуковом процессе отсутствует.",
+      "status": "placeholder",
+      "stock_client": false
+    },
+    "SOUNDSET": {
+      "locations": [
+        "CB CB/SM.pm:6",
+        "Chat Chat/Friendlist.pm:58",
+        "SM SM/Base.pm:15"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "SPELLBIND": {
+      "locations": [
+        "ZM ZM/Abilities.pm:85",
+        "IM ZM/Abilities.pm:85"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "SPELLUNBIND": {
+      "locations": [
+        "ZM ZM/Abilities.pm:140",
+        "IM ZM/Abilities.pm:140"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "SPELLUPGRADE": {
+      "locations": [
+        "ZM ZM/Abilities.pm:187",
+        "IM ZM/Abilities.pm:187"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "STATSCHANGE": {
+      "locations": [
+        "ZM ZM/CharStats.pm:40",
+        "IM ZM/CharStats.pm:40"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "STATSGET": {
+      "locations": [
+        "ZM ZM/CharStats.pm:23",
+        "IM ZM/CharStats.pm:23"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "TRADECLOSE": {
+      "locations": [
+        "ZM ZM/Trade.pm:553",
+        "BM BM/Common.pm:5",
+        "IM ZM/Trade.pm:553"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "TRADESUBMIT": {
+      "locations": [
+        "ZM ZM/Trade.pm:272",
+        "IM ZM/Trade.pm:272"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "TURNFINISH": {
+      "locations": [
+        "ZM ZM/Common.pm:5",
+        "BM BM/Turnfinish.pm:10",
+        "IM ZM/Common.pm:5"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "UPDATETEAM": {
+      "locations": [
+        "CB CB/Teams.pm:9",
+        "Reg Reg/Tourneys.pm:725"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "WAREHOUSE_CELLS": {
+      "locations": [
+        "ZM ZM/Warehouse.pm:221"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "WAREHOUSE_LIST": {
+      "locations": [
+        "ZM ZM/Warehouse.pm:124"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "WAREHOUSE_PROCESS": {
+      "locations": [
+        "ZM ZM/Warehouse.pm:34"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "WAREHOUSE_RENT": {
+      "locations": [
+        "ZM ZM/Warehouse.pm:181"
+      ],
+      "status": "player",
+      "stock_client": true
+    },
+    "XSOLLAMOBILE": {
+      "locations": [
+        "ZM ZM/Trade.pm:185",
+        "IM ZM/Trade.pm:185"
+      ],
+      "status": "payment",
+      "stock_client": false
+    }
+  },
+  "server_only_player_routes": [
+    "CHATMESSAGEPRIVATE",
+    "GETCHARSETTINGS",
+    "GETCLANINFO",
+    "GETEFFECTS",
+    "GETFIGHTLIST",
+    "GETRANK",
+    "GETROOMOBJECTS",
+    "GIFTLIST",
+    "ITEMCHATMESSAGE",
+    "ITEMUNBIND"
+  ],
+  "stock_client_without_registered_attribute": [
+    "PONG"
+  ]
+}

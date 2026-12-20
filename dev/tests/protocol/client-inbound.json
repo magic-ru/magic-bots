@@ -1,0 +1,1418 @@
+{
+  "source": "magic_world/as-libs/magicengine/controllers/MainRootAbstract.as",
+  "dispatcher_line": 666,
+  "transport_sources": [
+    "magic_world/as-libs/magicengine/net/CustomSocket.as:151–155",
+    "magic_world/as-libs/magicengine/net/BufferParser.as:73–120"
+  ],
+  "direction": "server-to-player",
+  "method": "Активные уникальные метки case в штатном диспетчере входящих пакетов. Покрытие Python зафиксировано по веткам Client.absorb, литеральным вызовам wait и on и обработке ERROR. Обобщённые обработчики и совпадения исходящих названий здесь не считаются.",
+  "counts": {
+    "active_branches": 175,
+    "unique_types": 174,
+    "with_python_handler_at_inventory": 36
+  },
+  "events": {
+    "ACHIVEMENTS": {
+      "lines": [
+        3146
+      ],
+      "family": "character_progression",
+      "python_handlers": []
+    },
+    "ACHIVEMENTSET": {
+      "lines": [
+        3150
+      ],
+      "family": "character_progression",
+      "python_handlers": []
+    },
+    "ADDBUYITEM": {
+      "lines": [
+        2526
+      ],
+      "family": "merchant",
+      "python_handlers": []
+    },
+    "ADDFOE": {
+      "lines": [
+        2714
+      ],
+      "family": "social",
+      "python_handlers": []
+    },
+    "ADDFRIEND": {
+      "lines": [
+        2691
+      ],
+      "family": "social",
+      "python_handlers": []
+    },
+    "ADDSELLITEM": {
+      "lines": [
+        2555
+      ],
+      "family": "merchant",
+      "python_handlers": []
+    },
+    "AUCTION_ERROR": {
+      "lines": [
+        2066
+      ],
+      "family": "auction",
+      "python_handlers": []
+    },
+    "AUCTION_LIST": {
+      "lines": [
+        3221
+      ],
+      "family": "auction",
+      "python_handlers": []
+    },
+    "BATTLESTATUS": {
+      "lines": [
+        1798
+      ],
+      "family": "combat",
+      "python_handlers": []
+    },
+    "BONUSEFFECT": {
+      "lines": [
+        1572
+      ],
+      "family": "room_navigation",
+      "python_handlers": []
+    },
+    "BUGREPORT": {
+      "lines": [
+        827
+      ],
+      "family": "session",
+      "python_handlers": []
+    },
+    "CHALLENGE": {
+      "lines": [
+        1456
+      ],
+      "family": "combat",
+      "python_handlers": []
+    },
+    "CHALLENGE_DROP": {
+      "lines": [
+        1462
+      ],
+      "family": "combat",
+      "python_handlers": []
+    },
+    "CHALLENGE_WAIT": {
+      "lines": [
+        1459
+      ],
+      "family": "combat",
+      "python_handlers": []
+    },
+    "CHANGEROOM": {
+      "lines": [
+        1563
+      ],
+      "family": "room_navigation",
+      "python_handlers": [
+        "magic_bots/client.py:Client.absorb"
+      ]
+    },
+    "CHARABILITY": {
+      "lines": [
+        1700
+      ],
+      "family": "combat",
+      "python_handlers": []
+    },
+    "CHARCREATE": {
+      "lines": [
+        834
+      ],
+      "family": "session",
+      "python_handlers": []
+    },
+    "CHARDELETE": {
+      "lines": [
+        861
+      ],
+      "family": "session",
+      "python_handlers": []
+    },
+    "CHARLIST": {
+      "lines": [
+        830
+      ],
+      "family": "session",
+      "python_handlers": [
+        "magic_bots/client.py:wait"
+      ]
+    },
+    "CHARMOVE": {
+      "lines": [
+        1466
+      ],
+      "family": "room_navigation",
+      "python_handlers": [
+        "magic_bots/client.py:Client.absorb"
+      ]
+    },
+    "CHARNOOB": {
+      "lines": [
+        868
+      ],
+      "family": "tutorial",
+      "python_handlers": []
+    },
+    "CHARPLACE": {
+      "lines": [
+        1633
+      ],
+      "family": "combat",
+      "python_handlers": []
+    },
+    "CHARPOSITION": {
+      "lines": [
+        1321
+      ],
+      "family": "character_world",
+      "python_handlers": [
+        "magic_bots/client.py:Client.absorb"
+      ]
+    },
+    "CHARREST": {
+      "lines": [
+        1333
+      ],
+      "family": "character_world",
+      "python_handlers": [
+        "magic_bots/client.py:Client.absorb"
+      ]
+    },
+    "CHARRETREAT": {
+      "lines": [
+        1694
+      ],
+      "family": "combat",
+      "python_handlers": []
+    },
+    "CHARROUND": {
+      "lines": [
+        1675
+      ],
+      "family": "combat",
+      "python_handlers": [
+        "magic_bots/client.py:Client.absorb"
+      ]
+    },
+    "CHARSAVE": {
+      "lines": [
+        865
+      ],
+      "family": "session",
+      "python_handlers": []
+    },
+    "CHARSELECT": {
+      "lines": [
+        846
+      ],
+      "family": "session",
+      "python_handlers": [
+        "magic_bots/client.py:wait"
+      ]
+    },
+    "CHARSTAND": {
+      "lines": [
+        1340
+      ],
+      "family": "character_world",
+      "python_handlers": [
+        "magic_bots/client.py:Client.absorb"
+      ]
+    },
+    "CHARSTOP": {
+      "lines": [
+        1497
+      ],
+      "family": "room_navigation",
+      "python_handlers": []
+    },
+    "CHARTELEPORT": {
+      "lines": [
+        1346
+      ],
+      "family": "character_world",
+      "python_handlers": []
+    },
+    "CHATLIST": {
+      "lines": [
+        1848
+      ],
+      "family": "chat",
+      "python_handlers": []
+    },
+    "CHATMESSAGE": {
+      "lines": [
+        1820
+      ],
+      "family": "chat",
+      "python_handlers": []
+    },
+    "CHATSILENCE": {
+      "lines": [
+        1853
+      ],
+      "family": "chat",
+      "python_handlers": []
+    },
+    "CLANCONFIRMANSWER": {
+      "lines": [
+        3036
+      ],
+      "family": "clan",
+      "python_handlers": []
+    },
+    "CLANCONFIRMSHOW": {
+      "lines": [
+        3031
+      ],
+      "family": "clan",
+      "python_handlers": []
+    },
+    "CLANINVITE": {
+      "lines": [
+        3013
+      ],
+      "family": "clan",
+      "python_handlers": []
+    },
+    "CLANLEAVE": {
+      "lines": [
+        3024
+      ],
+      "family": "clan",
+      "python_handlers": []
+    },
+    "CLANOUT": {
+      "lines": [
+        3018
+      ],
+      "family": "clan",
+      "python_handlers": []
+    },
+    "COMPASS": {
+      "lines": [
+        1552
+      ],
+      "family": "room_navigation",
+      "python_handlers": []
+    },
+    "CREATETEAM": {
+      "lines": [
+        3225
+      ],
+      "family": "team",
+      "python_handlers": []
+    },
+    "CREDIT": {
+      "lines": [
+        2391
+      ],
+      "family": "merchant",
+      "python_handlers": []
+    },
+    "CUSTOMIZE": {
+      "lines": [
+        3176
+      ],
+      "family": "character_world",
+      "python_handlers": []
+    },
+    "DIALOGANSWER": {
+      "lines": [
+        2626
+      ],
+      "family": "dialog",
+      "python_handlers": []
+    },
+    "DIALOGEND": {
+      "lines": [
+        2622
+      ],
+      "family": "dialog",
+      "python_handlers": []
+    },
+    "DIALOGSTART": {
+      "lines": [
+        2615
+      ],
+      "family": "dialog",
+      "python_handlers": []
+    },
+    "DISBANDTEAM": {
+      "lines": [
+        3228
+      ],
+      "family": "team",
+      "python_handlers": []
+    },
+    "ENDFIGHT": {
+      "lines": [
+        1611
+      ],
+      "family": "combat",
+      "python_handlers": [
+        "magic_bots/activities/arena.py:on",
+        "magic_bots/activities/fighting.py:on",
+        "magic_bots/client.py:Client.absorb"
+      ]
+    },
+    "ERROR": {
+      "lines": [
+        670
+      ],
+      "family": "session",
+      "python_handlers": [
+        "magic_bots/client.py:Client.wait"
+      ]
+    },
+    "EXCHANGEADDITEM": {
+      "lines": [
+        2228
+      ],
+      "family": "exchange",
+      "python_handlers": []
+    },
+    "EXCHANGECANCEL": {
+      "lines": [
+        2220
+      ],
+      "family": "exchange",
+      "python_handlers": []
+    },
+    "EXCHANGECOMPLETE": {
+      "lines": [
+        2218
+      ],
+      "family": "exchange",
+      "python_handlers": []
+    },
+    "EXCHANGECONFIRMANSWER": {
+      "lines": [
+        2205
+      ],
+      "family": "exchange",
+      "python_handlers": []
+    },
+    "EXCHANGECONFIRMSHOW": {
+      "lines": [
+        2197
+      ],
+      "family": "exchange",
+      "python_handlers": []
+    },
+    "EXCHANGEMONEY": {
+      "lines": [
+        2303
+      ],
+      "family": "exchange",
+      "python_handlers": []
+    },
+    "EXCHANGEREMOVEITEM": {
+      "lines": [
+        2270
+      ],
+      "family": "exchange",
+      "python_handlers": []
+    },
+    "EXCHANGESUBMIT": {
+      "lines": [
+        2321
+      ],
+      "family": "exchange",
+      "python_handlers": []
+    },
+    "FIGHTCONFIRMANSWER": {
+      "lines": [
+        1448
+      ],
+      "family": "combat",
+      "python_handlers": []
+    },
+    "FIGHTCONFIRMSHOW": {
+      "lines": [
+        1441
+      ],
+      "family": "combat",
+      "python_handlers": []
+    },
+    "FIGHTLIST": {
+      "lines": [
+        2086
+      ],
+      "family": "combat",
+      "python_handlers": []
+    },
+    "FIGHTQUEUENUM": {
+      "lines": [
+        2095
+      ],
+      "family": "combat",
+      "python_handlers": []
+    },
+    "FRIENDLIST": {
+      "lines": [
+        2635
+      ],
+      "family": "social",
+      "python_handlers": []
+    },
+    "GETBATTLEINFO": {
+      "lines": [
+        1654
+      ],
+      "family": "combat",
+      "python_handlers": [
+        "magic_bots/activities/fighting.py:on",
+        "magic_bots/client.py:Client.absorb"
+      ]
+    },
+    "GETCHARINFO": {
+      "lines": [
+        1268
+      ],
+      "family": "character_world",
+      "python_handlers": [
+        "magic_bots/client.py:Client.absorb"
+      ]
+    },
+    "GETCHARSETTINGS": {
+      "lines": [
+        825
+      ],
+      "family": "session",
+      "python_handlers": []
+    },
+    "GETITEMINFO": {
+      "lines": [
+        3173
+      ],
+      "family": "inventory",
+      "python_handlers": []
+    },
+    "GETOBJINFO": {
+      "lines": [
+        2077
+      ],
+      "family": "inventory",
+      "python_handlers": []
+    },
+    "GETRANK": {
+      "lines": [
+        3142
+      ],
+      "family": "character_progression",
+      "python_handlers": []
+    },
+    "GETROOM": {
+      "lines": [
+        1559
+      ],
+      "family": "room_navigation",
+      "python_handlers": [
+        "magic_bots/bot.py:on",
+        "magic_bots/client.py:Client.absorb"
+      ]
+    },
+    "GETROOMOBJECTS": {
+      "lines": [
+        1560
+      ],
+      "family": "room_navigation",
+      "python_handlers": [
+        "magic_bots/client.py:Client.absorb"
+      ]
+    },
+    "GETSPELLBOOK": {
+      "lines": [
+        2148
+      ],
+      "family": "spellbook",
+      "python_handlers": [
+        "magic_bots/client.py:Client.absorb"
+      ]
+    },
+    "GETSPELLMODIFIERS": {
+      "lines": [
+        2159
+      ],
+      "family": "spellbook",
+      "python_handlers": []
+    },
+    "GETTOURNEYINFO": {
+      "lines": [
+        2962
+      ],
+      "family": "tournament",
+      "python_handlers": []
+    },
+    "GETTOURNEYLIST": {
+      "lines": [
+        3005
+      ],
+      "family": "tournament",
+      "python_handlers": [
+        "magic_bots/activities/arena.py:on"
+      ]
+    },
+    "GETTOURNEYRATE": {
+      "lines": [
+        2966
+      ],
+      "family": "tournament",
+      "python_handlers": []
+    },
+    "GETTRADE": {
+      "lines": [
+        2511
+      ],
+      "family": "merchant",
+      "python_handlers": []
+    },
+    "GETWAREHOUSEINFO": {
+      "lines": [
+        705
+      ],
+      "family": "session",
+      "python_handlers": []
+    },
+    "GETWORLDMAP": {
+      "lines": [
+        1556
+      ],
+      "family": "room_navigation",
+      "python_handlers": []
+    },
+    "GIFTLIST": {
+      "lines": [
+        3161
+      ],
+      "family": "inventory",
+      "python_handlers": []
+    },
+    "GROUPFIGHTCONFIRMANSWER": {
+      "lines": [
+        2788
+      ],
+      "family": "group",
+      "python_handlers": []
+    },
+    "GROUPFIGHTCONFIRMSHOW": {
+      "lines": [
+        2782
+      ],
+      "family": "group",
+      "python_handlers": [
+        "magic_bots/client.py:Client.absorb"
+      ]
+    },
+    "GROUPINFO": {
+      "lines": [
+        1326
+      ],
+      "family": "group",
+      "python_handlers": [
+        "magic_bots/client.py:Client.absorb"
+      ]
+    },
+    "HELLO": {
+      "lines": [
+        689
+      ],
+      "family": "session",
+      "python_handlers": [
+        "magic_bots/client.py:wait"
+      ]
+    },
+    "INTERACT": {
+      "lines": [
+        1350
+      ],
+      "family": "character_world",
+      "python_handlers": [
+        "magic_bots/client.py:Client.absorb"
+      ]
+    },
+    "INVENTORY": {
+      "lines": [
+        1858
+      ],
+      "family": "inventory",
+      "python_handlers": [
+        "magic_bots/client.py:Client.absorb"
+      ]
+    },
+    "INVENTORY_ITEM_ADD": {
+      "lines": [
+        1891
+      ],
+      "family": "inventory",
+      "python_handlers": []
+    },
+    "INVENTORY_USABLE": {
+      "lines": [
+        1886
+      ],
+      "family": "inventory",
+      "python_handlers": [
+        "magic_bots/client.py:Client.absorb"
+      ]
+    },
+    "INVITEGROUP": {
+      "lines": [
+        2737
+      ],
+      "family": "group",
+      "python_handlers": []
+    },
+    "ITEMBIND": {
+      "lines": [
+        2053
+      ],
+      "family": "inventory",
+      "python_handlers": []
+    },
+    "ITEMCAST": {
+      "lines": [
+        3170
+      ],
+      "family": "inventory",
+      "python_handlers": []
+    },
+    "ITEMDESTROY": {
+      "lines": [
+        1898
+      ],
+      "family": "inventory",
+      "python_handlers": []
+    },
+    "ITEMDRESS": {
+      "lines": [
+        1949
+      ],
+      "family": "inventory",
+      "python_handlers": []
+    },
+    "ITEMGIFT": {
+      "lines": [
+        3163
+      ],
+      "family": "inventory",
+      "python_handlers": []
+    },
+    "ITEMTOCAST": {
+      "lines": [
+        3167
+      ],
+      "family": "inventory",
+      "python_handlers": []
+    },
+    "ITEMTOGIFT": {
+      "lines": [
+        3158
+      ],
+      "family": "inventory",
+      "python_handlers": []
+    },
+    "ITEMUNDRESS": {
+      "lines": [
+        1990
+      ],
+      "family": "inventory",
+      "python_handlers": []
+    },
+    "ITEMUPGRADE": {
+      "lines": [
+        2610
+      ],
+      "family": "merchant",
+      "python_handlers": []
+    },
+    "ITEMUPGRADEMONEY": {
+      "lines": [
+        2609
+      ],
+      "family": "merchant",
+      "python_handlers": []
+    },
+    "ITEMUPGRADEPREVIEW": {
+      "lines": [
+        2602
+      ],
+      "family": "merchant",
+      "python_handlers": []
+    },
+    "ITEMUSE": {
+      "lines": [
+        2069
+      ],
+      "family": "inventory",
+      "python_handlers": [
+        "magic_bots/client.py:Client.absorb"
+      ]
+    },
+    "JOINCONFIRMANSWER": {
+      "lines": [
+        2757
+      ],
+      "family": "group",
+      "python_handlers": []
+    },
+    "JOINCONFIRMSHOW": {
+      "lines": [
+        2750
+      ],
+      "family": "group",
+      "python_handlers": [
+        "magic_bots/client.py:Client.absorb"
+      ]
+    },
+    "JOINFIGHT": {
+      "lines": [
+        2091
+      ],
+      "family": "combat",
+      "python_handlers": []
+    },
+    "JOINTOURNEYERROR": {
+      "lines": [
+        3229
+      ],
+      "family": "team",
+      "python_handlers": []
+    },
+    "LEADERGROUP": {
+      "lines": [
+        2760
+      ],
+      "family": "group",
+      "python_handlers": []
+    },
+    "LEAVEGROUP": {
+      "lines": [
+        2766
+      ],
+      "family": "group",
+      "python_handlers": [
+        "magic_bots/client.py:Client.absorb"
+      ]
+    },
+    "LEAVETEAM": {
+      "lines": [
+        3227
+      ],
+      "family": "team",
+      "python_handlers": []
+    },
+    "LEVELUP": {
+      "lines": [
+        2128
+      ],
+      "family": "character_progression",
+      "python_handlers": []
+    },
+    "LOGIN": {
+      "lines": [
+        722
+      ],
+      "family": "session",
+      "python_handlers": [
+        "magic_bots/client.py:wait"
+      ]
+    },
+    "MAILCANCEL": {
+      "lines": [
+        2224
+      ],
+      "family": "postbox",
+      "python_handlers": []
+    },
+    "MOBROUND": {
+      "lines": [
+        1691
+      ],
+      "family": "combat",
+      "python_handlers": [
+        "magic_bots/client.py:Client.absorb"
+      ]
+    },
+    "MODERATORLAWS": {
+      "lines": [
+        684
+      ],
+      "family": "notice",
+      "python_handlers": []
+    },
+    "OBJABILITY": {
+      "lines": [
+        1760
+      ],
+      "family": "combat",
+      "python_handlers": [
+        "magic_bots/client.py:Client.absorb"
+      ]
+    },
+    "OBJAGROSTATUS": {
+      "lines": [
+        1804
+      ],
+      "family": "combat",
+      "python_handlers": []
+    },
+    "OBJANIMATE": {
+      "lines": [
+        1531
+      ],
+      "family": "room_navigation",
+      "python_handlers": []
+    },
+    "OBJARRIVE": {
+      "lines": [
+        1511
+      ],
+      "family": "room_navigation",
+      "python_handlers": []
+    },
+    "OBJDRESS": {
+      "lines": [
+        2024
+      ],
+      "family": "inventory",
+      "python_handlers": []
+    },
+    "OBJINFO": {
+      "lines": [
+        1548
+      ],
+      "family": "room_navigation",
+      "python_handlers": []
+    },
+    "OBJKICK": {
+      "lines": [
+        1639
+      ],
+      "family": "combat",
+      "python_handlers": []
+    },
+    "OBJLEAVE": {
+      "lines": [
+        1522
+      ],
+      "family": "room_navigation",
+      "python_handlers": [
+        "magic_bots/client.py:Client.absorb"
+      ]
+    },
+    "OBJMOVE": {
+      "lines": [
+        1488
+      ],
+      "family": "room_navigation",
+      "python_handlers": [
+        "magic_bots/client.py:Client.absorb"
+      ]
+    },
+    "OBJQUESTSTATUS": {
+      "lines": [
+        2954
+      ],
+      "family": "quest",
+      "python_handlers": []
+    },
+    "OBJSTATS": {
+      "lines": [
+        1801
+      ],
+      "family": "combat",
+      "python_handlers": [
+        "magic_bots/client.py:Client.absorb"
+      ]
+    },
+    "OBJUNDRESS": {
+      "lines": [
+        2039
+      ],
+      "family": "inventory",
+      "python_handlers": []
+    },
+    "ONLINE": {
+      "lines": [
+        1816
+      ],
+      "family": "chat",
+      "python_handlers": []
+    },
+    "PERKBUY": {
+      "lines": [
+        3134
+      ],
+      "family": "perk",
+      "python_handlers": []
+    },
+    "PERKLIST": {
+      "lines": [
+        3127
+      ],
+      "family": "perk",
+      "python_handlers": []
+    },
+    "PERKRATIO": {
+      "lines": [
+        3125
+      ],
+      "family": "perk",
+      "python_handlers": []
+    },
+    "PING": {
+      "lines": [
+        1812
+      ],
+      "family": "transport",
+      "python_handlers": [
+        "magic_bots/client.py:Client.absorb"
+      ]
+    },
+    "PLACEFINISH": {
+      "lines": [
+        1642
+      ],
+      "family": "combat",
+      "python_handlers": []
+    },
+    "POSTBOX_LIST": {
+      "lines": [
+        3210
+      ],
+      "family": "postbox",
+      "python_handlers": []
+    },
+    "POSTBOX_PROCESS": {
+      "lines": [
+        3218
+      ],
+      "family": "postbox",
+      "python_handlers": []
+    },
+    "QUESTACCEPTED": {
+      "lines": [
+        2805
+      ],
+      "family": "quest",
+      "python_handlers": []
+    },
+    "QUESTDECLINE": {
+      "lines": [
+        2874
+      ],
+      "family": "quest",
+      "python_handlers": []
+    },
+    "QUESTGET": {
+      "lines": [
+        2867
+      ],
+      "family": "quest",
+      "python_handlers": []
+    },
+    "QUESTGETPROGRESS": {
+      "lines": [
+        2887
+      ],
+      "family": "quest",
+      "python_handlers": []
+    },
+    "QUESTLIST": {
+      "lines": [
+        2793
+      ],
+      "family": "quest",
+      "python_handlers": []
+    },
+    "QUESTREWARD": {
+      "lines": [
+        2948
+      ],
+      "family": "quest",
+      "python_handlers": []
+    },
+    "REALSHOP": {
+      "lines": [
+        2451
+      ],
+      "family": "merchant",
+      "python_handlers": []
+    },
+    "REMOVEBUYITEM": {
+      "lines": [
+        2553
+      ],
+      "family": "merchant",
+      "python_handlers": []
+    },
+    "REMOVEFOE": {
+      "lines": [
+        2725
+      ],
+      "family": "social",
+      "python_handlers": []
+    },
+    "REMOVEFRIEND": {
+      "lines": [
+        2704
+      ],
+      "family": "social",
+      "python_handlers": []
+    },
+    "REMOVESELLITEM": {
+      "lines": [
+        2577
+      ],
+      "family": "merchant",
+      "python_handlers": []
+    },
+    "RSIDFAIL": {
+      "lines": [
+        700
+      ],
+      "family": "session",
+      "python_handlers": []
+    },
+    "SEARCHPERSON": {
+      "lines": [
+        2665
+      ],
+      "family": "social",
+      "python_handlers": []
+    },
+    "SETCHARSETTINGS": {
+      "lines": [
+        726
+      ],
+      "family": "session",
+      "python_handlers": []
+    },
+    "SETEFFECTS": {
+      "lines": [
+        1770
+      ],
+      "family": "combat",
+      "python_handlers": []
+    },
+    "SHOWCELL": {
+      "lines": [
+        1697
+      ],
+      "family": "combat",
+      "python_handlers": []
+    },
+    "SHOWTELEPORTMAP": {
+      "lines": [
+        1567
+      ],
+      "family": "room_navigation",
+      "python_handlers": []
+    },
+    "SHOWWARN": {
+      "lines": [
+        3237
+      ],
+      "family": "notice",
+      "python_handlers": []
+    },
+    "SILENCE_PAY_REMOVE": {
+      "lines": [
+        2598
+      ],
+      "family": "merchant",
+      "python_handlers": []
+    },
+    "SOUNDGET": {
+      "lines": [
+        3243
+      ],
+      "family": "sound",
+      "python_handlers": []
+    },
+    "SOUNDSET": {
+      "lines": [
+        3247
+      ],
+      "family": "sound",
+      "python_handlers": []
+    },
+    "SPELLBIND": {
+      "lines": [
+        2180
+      ],
+      "family": "spellbook",
+      "python_handlers": []
+    },
+    "SPELLUNBIND": {
+      "lines": [
+        2188
+      ],
+      "family": "spellbook",
+      "python_handlers": []
+    },
+    "SPELLUPGRADE": {
+      "lines": [
+        2164
+      ],
+      "family": "spellbook",
+      "python_handlers": []
+    },
+    "STARTFIGHT": {
+      "lines": [
+        1580
+      ],
+      "family": "combat",
+      "python_handlers": [
+        "magic_bots/activities/fighting.py:on",
+        "magic_bots/client.py:Client.absorb"
+      ]
+    },
+    "STARTPLACEMENT": {
+      "lines": [
+        1627
+      ],
+      "family": "combat",
+      "python_handlers": [
+        "magic_bots/activities/fighting.py:on",
+        "magic_bots/client.py:Client.absorb"
+      ]
+    },
+    "STARTSPECTATE": {
+      "lines": [
+        2088
+      ],
+      "family": "combat",
+      "python_handlers": []
+    },
+    "STATSCHANGE": {
+      "lines": [
+        2100
+      ],
+      "family": "character_progression",
+      "python_handlers": []
+    },
+    "STATSSET": {
+      "lines": [
+        2111
+      ],
+      "family": "character_progression",
+      "python_handlers": [
+        "magic_bots/client.py:Client.absorb"
+      ]
+    },
+    "TEAMINFO": {
+      "lines": [
+        3234
+      ],
+      "family": "team",
+      "python_handlers": []
+    },
+    "TOURNEYINFOSHOW": {
+      "lines": [
+        2997
+      ],
+      "family": "tournament",
+      "python_handlers": []
+    },
+    "TOURNEYSTATUS": {
+      "lines": [
+        3001
+      ],
+      "family": "tournament",
+      "python_handlers": [
+        "magic_bots/activities/arena.py:on"
+      ]
+    },
+    "TRADE": {
+      "lines": [
+        2379
+      ],
+      "family": "merchant",
+      "python_handlers": []
+    },
+    "TRADECLOSE": {
+      "lines": [
+        2595
+      ],
+      "family": "merchant",
+      "python_handlers": []
+    },
+    "TRADESUBMIT": {
+      "lines": [
+        2579
+      ],
+      "family": "merchant",
+      "python_handlers": []
+    },
+    "TURNFINISH": {
+      "lines": [
+        1786
+      ],
+      "family": "combat",
+      "python_handlers": []
+    },
+    "TUTORIAL": {
+      "lines": [
+        3055
+      ],
+      "family": "tutorial",
+      "python_handlers": []
+    },
+    "UPDATETEAM": {
+      "lines": [
+        3226
+      ],
+      "family": "team",
+      "python_handlers": []
+    },
+    "WAREHOUSE_CELLS": {
+      "lines": [
+        2351,
+        2360
+      ],
+      "family": "warehouse",
+      "python_handlers": []
+    },
+    "WAREHOUSE_LIST": {
+      "lines": [
+        2370
+      ],
+      "family": "warehouse",
+      "python_handlers": []
+    },
+    "WAREHOUSE_PROCESS": {
+      "lines": [
+        2338
+      ],
+      "family": "warehouse",
+      "python_handlers": []
+    },
+    "WAREHOUSE_RENT": {
+      "lines": [
+        2356
+      ],
+      "family": "warehouse",
+      "python_handlers": []
+    }
+  },
+  "python_variants_outside_dispatcher": {
+    "GETTOURNEYSTATUS": [
+      "magic_bots/activities/arena.py:on"
+    ],
+    "OBJAPPEAR": [
+      "magic_bots/client.py:Client.absorb"
+    ]
+  },
+  "implementation_findings": {
+    "CHARABILITY": {
+      "description": "Успешный ответ содержит result, cooldown_groups и effects. Данные effects обрабатываются так же, как OBJABILITY.",
+      "sources": [
+        "as-libs/magicengine/controllers/MainRootAbstract.as:1700–1770"
+      ]
+    },
+    "CHARSTOP": {
+      "description": "Ответ 150 подтверждает остановку. Ответ 151 требует опросить фактическую позицию персонажа.",
+      "sources": [
+        "as-libs/magicengine/controllers/MainRootAbstract.as:1497–1510",
+        "server/lib/ZM/Charmove.pm:152–178"
+      ]
+    },
+    "CHARTELEPORT": {
+      "description": "Сервер присылает coords при перемещении внутри комнаты. Снимок мира не приходит повторно.",
+      "sources": [
+        "as-libs/magicengine/controllers/MainRootAbstract.as:1346–1349",
+        "server/lib/FG/Room/Exit.pm:12–30"
+      ]
+    },
+    "GETROOMOBJECTS": {
+      "description": "Сокращённый снимок содержит room_id, mode и динамические objects без карты. Для той же комнаты сохраняются карта и статические объекты. Счётчик полных снимков GETROOM изменяется только при получении GETROOM.",
+      "sources": [
+        "server/lib/ZM/Getroom.pm:18–36",
+        "server/lib/ZM/Getroom.pm:70–75"
+      ]
+    },
+    "INVENTORY_ITEM_ADD": {
+      "description": "Список items содержит добавленные или обновлённые предметы. Остальные предметы уже известного инвентаря сохраняются.",
+      "sources": [
+        "server/lib/FG/Char.pm:869–882",
+        "as-libs/magicengine/controllers/MainRootAbstract.as:1891–1897"
+      ]
+    },
+    "LEAVEGROUP": {
+      "description": "Пустая группа обозначается LEAVEGROUP без result. Ненулевой result означает отказ и сохраняет локальный состав.",
+      "sources": [
+        "server/lib/Reg/Groups.pm:132–141",
+        "server/lib/Reg/Groups.pm:315–354"
+      ]
+    },
+    "LEVELUP": {
+      "description": "Пакет обновляет stats, stat_points, ability_points и perk. Уровень берётся из stats.",
+      "sources": [
+        "server/lib/FG/Char.pm:1414–1422"
+      ]
+    },
+    "OBJARRIVE": {
+      "description": "Полное представление объекта передаётся в корне пакета. Боевой сервер присылает этот тип при появлении персонажа.",
+      "sources": [
+        "server/lib/FG/Room.pm:555–561",
+        "as-libs/magicengine/controllers/MainRootAbstract.as:1511–1521",
+        "magic_world_bots/dev/tests/results/group-with-tags.jsonl"
+      ]
+    },
+    "OBJINFO": {
+      "description": "Вложенный data содержит поля для обновления найденного объекта obj_id.",
+      "sources": [
+        "server/lib/ZM/Battlemarker.pm:132–139",
+        "as-libs/magicengine/view/room/Room.as:755–761"
+      ]
+    },
+    "OBJQUESTSTATUS": {
+      "description": "Состояние задания для NPC передаётся полями obj_id и status.",
+      "sources": [
+        "server/lib/FG/Room.pm:299–314"
+      ]
+    },
+    "PING": {
+      "description": "Штатный клиент возвращает time из PING в ответе PONG.",
+      "sources": [
+        "as-libs/magicengine/controllers/MainRootAbstract.as:1812–1814"
+      ]
+    },
+    "SETEFFECTS": {
+      "description": "Поле effects содержит отображение идентификатора объекта на список активных эффектов. Пустой список снимает прежние эффекты этого объекта.",
+      "sources": [
+        "server/lib/BM/Effects.pm:13–27",
+        "as-libs/magicengine/controllers/MainRootAbstract.as:1770–1785"
+      ]
+    },
+    "SOUNDGET": {
+      "description": "Звук приходит бинарным приложением, которое отделяется после распаковки серверного кадра. Обработка JSON-объекта без приложения не составляет полного приёма звука.",
+      "sources": [
+        "as-libs/magicengine/net/BufferParser.as:73–120",
+        "as-libs/magicengine/controllers/MainRootAbstract.as:3243–3245"
+      ]
+    },
+    "TURNFINISH": {
+      "description": "Ответ result=200 завершает право на текущий ход.",
+      "sources": [
+        "as-libs/magicengine/controllers/MainRootAbstract.as:1786–1797"
+      ]
+    }
+  }
+}

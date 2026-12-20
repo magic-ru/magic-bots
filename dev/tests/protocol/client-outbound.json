@@ -1,0 +1,1097 @@
+{
+  "source": {
+    "checkout": "magic_world",
+    "commit": "24778153ad452c7f78017434f7cfcd86cddfd7c6",
+    "scan_roots": [
+      "as-libs",
+      "magic-src",
+      "magic-air/src",
+      "loader-src"
+    ],
+    "socket_api": "as-libs/magicengine/net/CustomSocket.as:98",
+    "note": "Ссылки на строки относятся к локальному дереву. Имена извлечены из активных вызовов sendRequest и прослеженных присваиваний, передаваемых в него."
+  },
+  "baseline": {
+    "magic_bots_commit": "fc9357b34f62697d10c7c2cf1cb6734ac9787f0e"
+  },
+  "counts": {
+    "player_outbound": 128,
+    "literal": 104,
+    "reconstructed": 24,
+    "magic_bots_explicit_senders_before": 38,
+    "without_magic_bots_explicit_sender_before": 90,
+    "by_family": {
+      "abilities": 6,
+      "auction": 3,
+      "character": 12,
+      "combat": 11,
+      "exchange": 6,
+      "groups": 5,
+      "inventory": 16,
+      "mail": 2,
+      "quests": 5,
+      "session": 8,
+      "social": 16,
+      "support_media": 3,
+      "tournaments": 11,
+      "trade": 8,
+      "warehouse": 5,
+      "world": 11
+    }
+  },
+  "packets": {
+    "ACHIVEMENTS": {
+      "family": "character",
+      "sources": [
+        "as-libs/magicengine/view/charstats/ReputationSubpanel.as:74",
+        "as-libs/magicengine/view/charstats/achievements/AchievementsSubpanel.as:71"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "ACHIVEMENTSET": {
+      "family": "character",
+      "sources": [
+        "as-libs/magicengine/view/charstats/ReputationSubpanel.as:210",
+        "as-libs/magicengine/view/charstats/ReputationSubpanel.as:237",
+        "as-libs/magicengine/view/charstats/achievements/AchievementsSubpanel.as:204",
+        "as-libs/magicengine/view/charstats/achievements/AchievementsSubpanel.as:233"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "ADDBUYITEM": {
+      "family": "trade",
+      "sources": [
+        "as-libs/magicengine/controllers/MainRootAbstract.as:457",
+        "as-libs/magicengine/view/inventory/InventoryItemsController.as:1047",
+        "as-libs/magicengine/view/inventory/InventoryItemsController.as:389",
+        "as-libs/magicengine/view/inventory/RealShopItem.as:152",
+        "as-libs/magicengine/view/inventory/RealShopStorage.as:747"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "ADDFOE": {
+      "family": "social",
+      "sources": [
+        "as-libs/magicengine/view/chat/ChatPlayerListPart.as:167",
+        "as-libs/magicengine/view/room/DObject.as:555",
+        "as-libs/magicengine/view/socialgroups/FriendListItem.as:373"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "ADDFRIEND": {
+      "family": "social",
+      "sources": [
+        "as-libs/magicengine/view/chat/ChatPlayerListPart.as:161",
+        "as-libs/magicengine/view/room/DObject.as:549",
+        "as-libs/magicengine/view/socialgroups/FriendListItem.as:366"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "ADDSELLITEM": {
+      "family": "trade",
+      "sources": [
+        "as-libs/magicengine/view/inventory/InventoryItemsController.as:1072",
+        "as-libs/magicengine/view/inventory/InventoryItemsController.as:403"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "AUCTION_ADD": {
+      "family": "auction",
+      "sources": [
+        "as-libs/magicengine/view/inventory/AuctionHouse.as:589"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "AUCTION_BID": {
+      "family": "auction",
+      "sources": [
+        "as-libs/magicengine/view/inventory/AuctionItem.as:109",
+        "as-libs/magicengine/view/inventory/AuctionItem.as:150"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "AUCTION_LIST": {
+      "family": "auction",
+      "sources": [
+        "as-libs/magicengine/controllers/MainRootAbstract.as:1865",
+        "as-libs/magicengine/view/inventory/AuctionHouse.as:438"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "BATTLESTATUS": {
+      "family": "combat",
+      "sources": [
+        "as-libs/magicengine/controllers/GUI.as:1841",
+        "as-libs/magicengine/controllers/GUI.as:1854"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "BUGREPORT": {
+      "family": "support_media",
+      "sources": [
+        "as-libs/magicengine/controllers/MainRootAbstract.as:534",
+        "as-libs/magicengine/controllers/MainRootAbstract.as:550"
+      ],
+      "magic_bots_explicit_sender_before": false,
+      "request_attachment": true
+    },
+    "CHARABILITY": {
+      "family": "combat",
+      "sources": [
+        "as-libs/magicengine/controllers/AbilitiesController.as:363",
+        "as-libs/magicengine/controllers/AbilitiesController.as:390",
+        "as-libs/magicengine/controllers/GameEngine.as:570",
+        "as-libs/magicengine/controllers/GameEngine.as:673"
+      ],
+      "magic_bots_explicit_sender_before": true
+    },
+    "CHARCREATE": {
+      "family": "session",
+      "sources": [
+        "as-libs/magicengine/view/lobby/character/CharacterCreate.as:708",
+        "as-libs/magicengine/view/lobby/character/CharacterCreateNew.as:617"
+      ],
+      "magic_bots_explicit_sender_before": true
+    },
+    "CHARDELETE": {
+      "family": "session",
+      "sources": [
+        "as-libs/magicengine/view/lobby/CharacterSelect.as:423"
+      ],
+      "magic_bots_explicit_sender_before": true
+    },
+    "CHARLIST": {
+      "family": "session",
+      "sources": [
+        "as-libs/magicengine/view/lobby/CharacterSelect.as:149"
+      ],
+      "magic_bots_explicit_sender_before": true
+    },
+    "CHARMOVE": {
+      "family": "world",
+      "sources": [
+        "as-libs/magicengine/view/room/CharDObject.as:203",
+        "as-libs/magicengine/view/room/CharDObject.as:245"
+      ],
+      "magic_bots_explicit_sender_before": true
+    },
+    "CHARNOOB": {
+      "family": "character",
+      "sources": [
+        "as-libs/magicengine/controllers/AbilitiesController.as:294",
+        "as-libs/magicengine/controllers/AbilitiesController.as:297",
+        "as-libs/magicengine/controllers/AbilitiesController.as:300",
+        "as-libs/magicengine/controllers/AbilitiesController.as:303",
+        "as-libs/magicengine/controllers/AbilitiesController.as:306",
+        "as-libs/magicengine/controllers/AbilitiesController.as:309",
+        "as-libs/magicengine/controllers/AbilitiesController.as:312",
+        "as-libs/magicengine/controllers/AbilitiesController.as:315",
+        "as-libs/magicengine/controllers/AbilitiesController.as:318",
+        "as-libs/magicengine/controllers/AbilitiesController.as:321",
+        "as-libs/magicengine/controllers/AbilitiesController.as:324",
+        "as-libs/magicengine/controllers/AbilitiesController.as:327",
+        "as-libs/magicengine/controllers/AbilitiesController.as:330",
+        "as-libs/magicengine/controllers/GUI.as:2023",
+        "as-libs/magicengine/controllers/GUI.as:2024",
+        "as-libs/magicengine/view/DialogPanel.as:131",
+        "as-libs/magicui/BookComponent.as:79",
+        "as-libs/magicui/BookComponent.as:80"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "CHARPLACE": {
+      "family": "combat",
+      "sources": [
+        "as-libs/magicengine/controllers/GameEngine.as:541"
+      ],
+      "magic_bots_explicit_sender_before": true
+    },
+    "CHARPOSITION": {
+      "family": "world",
+      "sources": [
+        "as-libs/magicengine/view/room/CharDObject.as:420"
+      ],
+      "magic_bots_explicit_sender_before": true
+    },
+    "CHARREADY": {
+      "family": "combat",
+      "sources": [
+        "as-libs/magicengine/controllers/FightController.as:233"
+      ],
+      "magic_bots_explicit_sender_before": true
+    },
+    "CHARREST": {
+      "family": "world",
+      "sources": [
+        "as-libs/magicengine/view/room/CharDObject.as:481"
+      ],
+      "magic_bots_explicit_sender_before": true
+    },
+    "CHARRETREAT": {
+      "family": "combat",
+      "sources": [
+        "as-libs/magicengine/controllers/GUI.as:1871"
+      ],
+      "magic_bots_explicit_sender_before": true
+    },
+    "CHARSAVE": {
+      "family": "session",
+      "sources": [
+        "as-libs/magicengine/view/MainMenu.as:426"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "CHARSELECT": {
+      "family": "session",
+      "sources": [
+        "as-libs/magicengine/controllers/MainRootAbstract.as:841",
+        "as-libs/magicengine/view/lobby/CharacterSelect.as:446"
+      ],
+      "magic_bots_explicit_sender_before": true
+    },
+    "CHARSTAND": {
+      "family": "world",
+      "sources": [
+        "as-libs/magicengine/view/room/Room.as:272"
+      ],
+      "magic_bots_explicit_sender_before": true
+    },
+    "CHARSTOP": {
+      "family": "world",
+      "sources": [
+        "as-libs/magicengine/view/room/CharDObject.as:395"
+      ],
+      "magic_bots_explicit_sender_before": true
+    },
+    "CHATLIST": {
+      "family": "social",
+      "sources": [
+        "as-libs/magicengine/view/chat/ChatPlayerList.as:86"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "CHATMESSAGE": {
+      "family": "social",
+      "sources": [
+        "as-libs/magicengine/view/chat/ChatPanel.as:897",
+        "as-libs/magicengine/view/chat/ChatPanel.as:940"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "CHATMESSAGECLAN": {
+      "family": "social",
+      "sources": [
+        "as-libs/magicengine/view/chat/ChatPanel.as:897"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "CHATMESSAGEGROUP": {
+      "family": "social",
+      "sources": [
+        "as-libs/magicengine/view/chat/ChatPanel.as:897"
+      ],
+      "magic_bots_explicit_sender_before": true
+    },
+    "CHATMESSAGEREGULAR": {
+      "family": "social",
+      "sources": [
+        "as-libs/magicengine/view/chat/ChatWindow.as:382",
+        "as-libs/magicengine/view/chat/ChatWindow.as:615"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "CHATMESSAGETRADE": {
+      "family": "social",
+      "sources": [
+        "as-libs/magicengine/view/chat/ChatPanel.as:897"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "CLANCONFIRMANSWER": {
+      "family": "social",
+      "sources": [
+        "as-libs/magicengine/controllers/ClanController.as:59",
+        "as-libs/magicengine/controllers/ClanController.as:67"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "CLANINVITE": {
+      "family": "social",
+      "sources": [
+        "as-libs/magicengine/view/chat/ChatPlayerListPart.as:240",
+        "as-libs/magicengine/view/room/DObject.as:487",
+        "as-libs/magicengine/view/socialgroups/FriendListItem.as:273"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "CLANLEAVE": {
+      "family": "social",
+      "sources": [
+        "as-libs/magicengine/view/socialgroups/FriendListItem.as:310"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "CLANOUT": {
+      "family": "social",
+      "sources": [
+        "as-libs/magicengine/controllers/ClanController.as:98"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "CREATETEAM": {
+      "family": "tournaments",
+      "sources": [
+        "as-libs/magicengine/view/tournament/PVPScreen2.as:507"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "CREDIT": {
+      "family": "trade",
+      "sources": [
+        "as-libs/magicengine/view/inventory/RealShopStorage.as:118",
+        "as-libs/magicengine/view/inventory/RealShopStorage.as:568",
+        "as-libs/magicengine/view/inventory/RealShopStorage.as:573"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "CUSTOMIZE": {
+      "family": "character",
+      "sources": [
+        "as-libs/magicengine/view/CharacterCustomizePanel.as:431",
+        "as-libs/magicengine/view/lobby/character/CharacterCreate.as:640"
+      ],
+      "magic_bots_explicit_sender_before": true
+    },
+    "DELEFFECT": {
+      "family": "abilities",
+      "sources": [
+        "as-libs/magicengine/view/charpanel/SpellEffectIcon.as:194"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "DIALOGANSWER": {
+      "family": "quests",
+      "sources": [
+        "as-libs/magicengine/view/DialogPanel.as:425"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "DISBANDTEAM": {
+      "family": "tournaments",
+      "sources": [
+        "as-libs/magicengine/view/tournament/PVPScreen2.as:520"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "EXCHANGEADDITEM": {
+      "family": "exchange",
+      "sources": [
+        "as-libs/magicengine/view/inventory/InventoryItemsController.as:1001"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "EXCHANGECANCEL": {
+      "family": "exchange",
+      "sources": [
+        "as-libs/magicengine/view/inventory/BankPanel.as:239",
+        "as-libs/magicengine/view/inventory/BarterPanel.as:125"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "EXCHANGECONFIRMANSWER": {
+      "family": "exchange",
+      "sources": [
+        "as-libs/magicengine/controllers/BarterController.as:28",
+        "as-libs/magicengine/controllers/BarterController.as:56",
+        "as-libs/magicengine/controllers/BarterController.as:65"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "EXCHANGEMONEY": {
+      "family": "exchange",
+      "sources": [
+        "as-libs/magicengine/view/inventory/BankPanel.as:322",
+        "as-libs/magicengine/view/inventory/BarterPanel.as:209"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "EXCHANGEREMOVEITEM": {
+      "family": "exchange",
+      "sources": [
+        "as-libs/magicengine/view/inventory/InventoryItemsController.as:1012"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "EXCHANGESUBMIT": {
+      "family": "exchange",
+      "sources": [
+        "as-libs/magicengine/view/inventory/BankPanel.as:288",
+        "as-libs/magicengine/view/inventory/BarterPanel.as:175"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "FIGHTCONFIRMANSWER": {
+      "family": "combat",
+      "sources": [
+        "as-libs/magicengine/controllers/FightController.as:390",
+        "as-libs/magicengine/controllers/FightController.as:407",
+        "as-libs/magicengine/controllers/FightController.as:417",
+        "as-libs/magicengine/controllers/FightController.as:455"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "FRIENDLIST": {
+      "family": "social",
+      "sources": [
+        "as-libs/magicengine/controllers/GUI.as:676",
+        "as-libs/magicengine/controllers/MainRootAbstract.as:2694",
+        "as-libs/magicengine/controllers/MainRootAbstract.as:2706",
+        "as-libs/magicengine/controllers/MainRootAbstract.as:2716",
+        "as-libs/magicengine/controllers/MainRootAbstract.as:2727",
+        "as-libs/magicengine/view/chat/ChatPanel.as:207",
+        "as-libs/magicengine/view/chat/ChatPlayerList.as:62",
+        "as-libs/magicengine/view/lobby/CharacterSelect.as:432",
+        "as-libs/magicengine/view/socialgroups/FriendListPanel.as:200",
+        "as-libs/magicengine/view/socialgroups/FriendListPanel.as:381",
+        "as-libs/magicengine/view/socialgroups/FriendListPanel.as:385"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "GETBATTLEINFO": {
+      "family": "combat",
+      "sources": [
+        "as-libs/magicengine/controllers/FightController.as:307",
+        "as-libs/magicengine/controllers/GameEngine.as:749"
+      ],
+      "magic_bots_explicit_sender_before": true
+    },
+    "GETCHARINFO": {
+      "family": "character",
+      "sources": [
+        "as-libs/magicengine/controllers/GUI.as:995",
+        "as-libs/magicengine/controllers/GameEngine.as:299",
+        "as-libs/magicengine/controllers/GameEngine.as:341",
+        "as-libs/magicengine/controllers/MainRootAbstract.as:1855"
+      ],
+      "magic_bots_explicit_sender_before": true
+    },
+    "GETGROUPINFO": {
+      "family": "groups",
+      "sources": [
+        "as-libs/magicengine/view/room/Room.as:236"
+      ],
+      "magic_bots_explicit_sender_before": true
+    },
+    "GETITEMINFO": {
+      "family": "inventory",
+      "sources": [
+        "as-libs/magicengine/view/chat/ChatWindow.as:623"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "GETOBJINFO": {
+      "family": "world",
+      "sources": [
+        "as-libs/magicengine/view/chat/ChatPlayerListPart.as:155",
+        "as-libs/magicengine/view/chat/ChatWindow.as:779",
+        "as-libs/magicengine/view/room/DObject.as:541",
+        "as-libs/magicengine/view/socialgroups/FriendListItem.as:327"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "GETROOM": {
+      "family": "world",
+      "sources": [
+        "as-libs/magicengine/controllers/GameEngine.as:236"
+      ],
+      "magic_bots_explicit_sender_before": true
+    },
+    "GETSPELLBOOK": {
+      "family": "abilities",
+      "sources": [
+        "as-libs/magicengine/controllers/GUI.as:1909"
+      ],
+      "magic_bots_explicit_sender_before": true
+    },
+    "GETSPELLMODIFIERS": {
+      "family": "abilities",
+      "sources": [
+        "as-libs/magicengine/view/spellbook/SpellBookItem.as:215"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "GETTOURNEYINFO": {
+      "family": "tournaments",
+      "sources": [
+        "as-libs/magicengine/view/tournament/TournamentIndicator.as:161"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "GETTOURNEYLIST": {
+      "family": "tournaments",
+      "sources": [
+        "as-libs/magicengine/controllers/GUI.as:2162"
+      ],
+      "magic_bots_explicit_sender_before": true
+    },
+    "GETTOURNEYRATE": {
+      "family": "tournaments",
+      "sources": [
+        "as-libs/magicengine/controllers/GUI.as:486",
+        "as-libs/magicengine/controllers/GUI.as:982",
+        "as-libs/magicengine/view/chat/ChatPlayerListPart.as:154",
+        "as-libs/magicengine/view/chat/ChatWindow.as:778",
+        "as-libs/magicengine/view/room/DObject.as:292",
+        "as-libs/magicengine/view/room/DObject.as:540",
+        "as-libs/magicengine/view/socialgroups/FriendListItem.as:182",
+        "as-libs/magicengine/view/socialgroups/FriendListItem.as:326"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "GETTOURNEYSTATUS": {
+      "family": "tournaments",
+      "sources": [
+        "as-libs/magicengine/controllers/GUI.as:2207"
+      ],
+      "magic_bots_explicit_sender_before": true
+    },
+    "GETTRADE": {
+      "family": "trade",
+      "sources": [
+        "as-libs/magicengine/controllers/GUI.as:1292",
+        "as-libs/magicengine/controllers/GUI.as:1470",
+        "as-libs/magicengine/controllers/GUI.as:1575"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "GETWAREHOUSEINFO": {
+      "family": "warehouse",
+      "sources": [
+        "as-libs/magicengine/controllers/MainRootAbstract.as:645"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "GETWORLDMAP": {
+      "family": "world",
+      "sources": [
+        "as-libs/magicengine/view/WorldMap.as:176",
+        "as-libs/magicengine/view/WorldMap.as:178"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "GROUPFIGHTCONFIRMANSWER": {
+      "family": "combat",
+      "sources": [
+        "as-libs/magicengine/controllers/GroupController.as:71"
+      ],
+      "magic_bots_explicit_sender_before": true
+    },
+    "HELLO": {
+      "family": "session",
+      "sources": [
+        "as-libs/magicengine/net/CustomSocket.as:183"
+      ],
+      "magic_bots_explicit_sender_before": true
+    },
+    "INTERACT": {
+      "family": "world",
+      "sources": [
+        "as-libs/magicengine/view/BattleMark.as:105",
+        "as-libs/magicengine/view/chat/ChatWindow.as:774",
+        "as-libs/magicengine/view/room/DObject.as:298",
+        "as-libs/magicengine/view/room/DObject.as:394",
+        "as-libs/magicengine/view/room/DObject.as:499",
+        "as-libs/magicengine/view/room/DObject.as:528"
+      ],
+      "magic_bots_explicit_sender_before": true
+    },
+    "INVENTORY": {
+      "family": "inventory",
+      "sources": [
+        "as-libs/magicengine/controllers/GUI.as:1012",
+        "as-libs/magicengine/controllers/GUI.as:1034",
+        "as-libs/magicengine/controllers/GUI.as:1175",
+        "as-libs/magicengine/controllers/GUI.as:1524",
+        "as-libs/magicengine/controllers/GUI.as:485",
+        "as-libs/magicengine/controllers/GUI.as:992",
+        "as-libs/magicengine/controllers/MainRootAbstract.as:2588",
+        "as-libs/magicengine/controllers/MainRootAbstract.as:2884",
+        "as-libs/magicengine/view/chat/ChatPlayerListPart.as:188",
+        "as-libs/magicengine/view/inventory/DollPanel.as:495",
+        "as-libs/magicengine/view/inventory/ItemUpgradeSubpanel.as:282",
+        "as-libs/magicengine/view/socialgroups/FriendListItem.as:384"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "INVENTORY_USABLE": {
+      "family": "inventory",
+      "sources": [
+        "as-libs/magicengine/controllers/GUI.as:700"
+      ],
+      "magic_bots_explicit_sender_before": true
+    },
+    "INVITEGROUP": {
+      "family": "groups",
+      "sources": [
+        "as-libs/magicengine/view/chat/ChatPlayerListPart.as:173",
+        "as-libs/magicengine/view/chat/ChatWindow.as:783",
+        "as-libs/magicengine/view/room/DObject.as:561",
+        "as-libs/magicengine/view/socialgroups/FriendListItem.as:345"
+      ],
+      "magic_bots_explicit_sender_before": true
+    },
+    "ITEMBIND": {
+      "family": "inventory",
+      "sources": [
+        "as-libs/magicengine/view/inventory/InventoryItemsController.as:429"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "ITEMCAST": {
+      "family": "inventory",
+      "sources": [
+        "as-libs/magicengine/view/charstats/PostCastPanel.as:93"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "ITEMDESTROY": {
+      "family": "inventory",
+      "sources": [
+        "as-libs/magicengine/view/inventory/InventoryItemContainer.as:92",
+        "as-libs/magicengine/view/inventory/PetsSubpanel.as:273"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "ITEMDRESS": {
+      "family": "inventory",
+      "sources": [
+        "as-libs/magicengine/view/inventory/InventoryItemsController.as:452",
+        "as-libs/magicengine/view/inventory/InventoryItemsController.as:594"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "ITEMENCHANTUPGRADEPREVIEW": {
+      "family": "inventory",
+      "sources": [
+        "as-libs/magicengine/view/inventory/ItemUpgradeSubpanel.as:250",
+        "as-libs/magicengine/view/inventory/ItemUpgradeSubpanel.as:309"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "ITEMGIFT": {
+      "family": "inventory",
+      "sources": [
+        "as-libs/magicengine/view/charstats/PostGiftPanel.as:221"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "ITEMTOCAST": {
+      "family": "inventory",
+      "sources": [
+        "as-libs/magicengine/view/charstats/PostCastPanel.as:62"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "ITEMTOGIFT": {
+      "family": "inventory",
+      "sources": [
+        "as-libs/magicengine/view/charstats/PostGiftPanel.as:100"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "ITEMUNDRESS": {
+      "family": "inventory",
+      "sources": [
+        "as-libs/magicengine/view/inventory/InventoryItemsController.as:321",
+        "as-libs/magicengine/view/inventory/InventoryItemsController.as:488"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "ITEMUPGRADE": {
+      "family": "inventory",
+      "sources": [
+        "as-libs/magicengine/view/inventory/ItemUpgradeSubpanel.as:280"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "ITEMUPGRADEMONEY": {
+      "family": "inventory",
+      "sources": [
+        "as-libs/magicengine/view/inventory/ItemUpgradeSubpanel.as:277"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "ITEMUPGRADEPREVIEW": {
+      "family": "inventory",
+      "sources": [
+        "as-libs/magicengine/view/inventory/ItemUpgradeSubpanel.as:230",
+        "as-libs/magicengine/view/inventory/ItemUpgradeSubpanel.as:266",
+        "as-libs/magicengine/view/inventory/ItemUpgradeSubpanel.as:307"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "ITEMUSE": {
+      "family": "inventory",
+      "sources": [
+        "as-libs/magicengine/view/charstats/WorldTeleportPanel.as:47",
+        "as-libs/magicengine/view/inventory/InventoryItemsController.as:614",
+        "as-libs/magicengine/view/inventory/PetsSubpanel.as:265"
+      ],
+      "magic_bots_explicit_sender_before": true
+    },
+    "JOINCONFIRMANSWER": {
+      "family": "groups",
+      "sources": [
+        "as-libs/magicengine/controllers/GroupController.as:97",
+        "as-libs/magicengine/controllers/MainRootAbstract.as:2752"
+      ],
+      "magic_bots_explicit_sender_before": true
+    },
+    "JOINTOURNEY": {
+      "family": "tournaments",
+      "sources": [
+        "as-libs/magicengine/view/tournament/PVPExtendedPanel.as:178",
+        "as-libs/magicengine/view/tournament/TournamentInfo.as:1466"
+      ],
+      "magic_bots_explicit_sender_before": true
+    },
+    "LEADERGROUP": {
+      "family": "groups",
+      "sources": [
+        "as-libs/magicengine/controllers/GroupController.as:150"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "LEAVEGROUP": {
+      "family": "groups",
+      "sources": [
+        "as-libs/magicengine/controllers/GroupController.as:145",
+        "as-libs/magicengine/controllers/GroupController.as:154"
+      ],
+      "magic_bots_explicit_sender_before": true
+    },
+    "LEAVETEAM": {
+      "family": "tournaments",
+      "sources": [
+        "as-libs/magicengine/view/tournament/PVPScreen2.as:543"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "LEAVETOURNEY": {
+      "family": "tournaments",
+      "sources": [
+        "as-libs/magicengine/view/tournament/TournamentIndicator.as:175"
+      ],
+      "magic_bots_explicit_sender_before": true
+    },
+    "LOGIN": {
+      "family": "session",
+      "sources": [
+        "as-libs/magicengine/controllers/MainRootAbstract.as:3420",
+        "as-libs/magicengine/view/lobby/Authorizer.as:169"
+      ],
+      "magic_bots_explicit_sender_before": true
+    },
+    "OBJKICK": {
+      "family": "combat",
+      "sources": [
+        "as-libs/magicengine/view/room/DObject.as:534"
+      ],
+      "magic_bots_explicit_sender_before": false,
+      "game_role": "pve_encounter_initiator"
+    },
+    "OPENMAP": {
+      "family": "world",
+      "sources": [
+        "as-libs/magicengine/controllers/GUI.as:1767"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "PERKBUY": {
+      "family": "character",
+      "sources": [
+        "as-libs/magicengine/view/charstats/perks/PerkSelect.as:29"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "PERKLIST": {
+      "family": "character",
+      "sources": [
+        "as-libs/magicengine/view/charstats/perks/PerkSubpanel.as:68"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "PERKRATIO": {
+      "family": "character",
+      "sources": [
+        "as-libs/magicengine/view/charstats/perks/PerkSubpanel.as:191",
+        "as-libs/magicengine/view/charstats/perks/PerkSubpanel.as:196",
+        "as-libs/magicengine/view/charstats/perks/PerkSubpanel.as:216"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "PLACEFINISH": {
+      "family": "combat",
+      "sources": [
+        "as-libs/magicengine/controllers/FightController.as:352",
+        "as-libs/magicengine/controllers/GUI.as:1800"
+      ],
+      "magic_bots_explicit_sender_before": true
+    },
+    "PONG": {
+      "family": "session",
+      "sources": [
+        "as-libs/magicengine/controllers/MainRootAbstract.as:1813"
+      ],
+      "magic_bots_explicit_sender_before": true
+    },
+    "POSTBOX_LIST": {
+      "family": "mail",
+      "sources": [
+        "as-libs/magicengine/controllers/GUI.as:1009",
+        "as-libs/magicengine/controllers/GUI.as:2888",
+        "as-libs/magicengine/view/chat/ChatPlayerListPart.as:185",
+        "as-libs/magicengine/view/socialgroups/FriendListItem.as:381"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "POSTBOX_PROCESS": {
+      "family": "mail",
+      "sources": [
+        "as-libs/magicengine/view/inventory/MailPanel.as:433",
+        "as-libs/magicengine/view/inventory/MailPanel.as:446",
+        "as-libs/magicengine/view/inventory/MailPanel.as:508",
+        "as-libs/magicengine/view/inventory/MailPanel.as:534",
+        "as-libs/magicengine/view/inventory/MailPanel.as:555",
+        "as-libs/magicengine/view/inventory/MailPanel.as:582",
+        "as-libs/magicengine/view/inventory/MailPanel.as:731"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "QUESTDECLINE": {
+      "family": "quests",
+      "sources": [
+        "as-libs/magicengine/view/quests/QuestBookPanel.as:348"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "QUESTGET": {
+      "family": "quests",
+      "sources": [
+        "as-libs/magicengine/view/quests/QuestBookPanel.as:278",
+        "as-libs/magicengine/view/quests/QuestBookPanel.as:305"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "QUESTLIST": {
+      "family": "quests",
+      "sources": [
+        "as-libs/magicengine/controllers/GUI.as:1942"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "QUESTREWARDSUBMIT": {
+      "family": "quests",
+      "sources": [
+        "as-libs/magicengine/view/quests/QuestRewardPanel.as:149"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "READYTOURNEY": {
+      "family": "tournaments",
+      "sources": [
+        "as-libs/magicengine/view/tournament/TournamentIndicator.as:182"
+      ],
+      "magic_bots_explicit_sender_before": true
+    },
+    "REALSHOP": {
+      "family": "trade",
+      "sources": [
+        "as-libs/magicengine/controllers/GUI.as:1412"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "REMOVEFOE": {
+      "family": "social",
+      "sources": [
+        "as-libs/magicengine/view/socialgroups/FriendListItem.as:359"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "REMOVEFRIEND": {
+      "family": "social",
+      "sources": [
+        "as-libs/magicengine/view/socialgroups/FriendListItem.as:352"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "SEARCHPERSON": {
+      "family": "social",
+      "sources": [
+        "as-libs/magicengine/view/CharacterCustomizePanel.as:457",
+        "as-libs/magicengine/view/chat/ChatPanel.as:891",
+        "as-libs/magicengine/view/inventory/MailPanel.as:770",
+        "as-libs/magicengine/view/lobby/character/CharacterCreate.as:670",
+        "as-libs/magicengine/view/socialgroups/FriendListPanel.as:551"
+      ],
+      "magic_bots_explicit_sender_before": true
+    },
+    "SETCHARSETTINGS": {
+      "family": "character",
+      "sources": [
+        "as-libs/magicengine/controllers/GameEngine.as:300",
+        "as-libs/magicengine/view/MainMenu.as:321",
+        "as-libs/magicengine/view/lobby/CharacterSelect.as:431",
+        "as-libs/magicengine/view/room/RoomInteractiveArea.as:334",
+        "as-libs/magicengine/view/room/RoomInteractiveArea.as:337"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "SHOWCELL": {
+      "family": "world",
+      "sources": [
+        "as-libs/magicengine/controllers/GameEngine.as:545",
+        "as-libs/magicengine/controllers/GameEngine.as:646"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "SHOWHELMET": {
+      "family": "character",
+      "sources": [
+        "as-libs/magicengine/view/inventory/DollPanel.as:491"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "SILENCE_PAY_REMOVE": {
+      "family": "trade",
+      "sources": [
+        "as-libs/magicengine/view/SilenceCancel.as:72"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "SOUNDGET": {
+      "family": "support_media",
+      "sources": [
+        "as-libs/magicengine/controllers/MainRootAbstract.as:623"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "SOUNDSET": {
+      "family": "support_media",
+      "sources": [
+        "as-libs/magicengine/controllers/MainRootAbstract.as:615"
+      ],
+      "magic_bots_explicit_sender_before": false,
+      "request_attachment": true
+    },
+    "SPELLBIND": {
+      "family": "abilities",
+      "sources": [
+        "as-libs/magicengine/view/spellbook/SpellBookItem.as:201"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "SPELLUNBIND": {
+      "family": "abilities",
+      "sources": [
+        "as-libs/magicengine/controllers/GUI.as:2763"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "SPELLUPGRADE": {
+      "family": "abilities",
+      "sources": [
+        "as-libs/magicengine/view/spellbook/SpellBookPanel.as:234"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "STATSCHANGE": {
+      "family": "character",
+      "sources": [
+        "as-libs/magicengine/view/charstats/PrimaryStatsSubpanel.as:479"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "STATSGET": {
+      "family": "character",
+      "sources": [
+        "as-libs/magicengine/controllers/MainRootAbstract.as:1971",
+        "as-libs/magicengine/controllers/MainRootAbstract.as:2001",
+        "as-libs/magicengine/controllers/MainRootAbstract.as:2108",
+        "as-libs/magicengine/controllers/MainRootAbstract.as:3136",
+        "as-libs/magicengine/controllers/MainRootAbstract.as:3154"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "TRADECLOSE": {
+      "family": "trade",
+      "sources": [
+        "as-libs/magicengine/controllers/GUI.as:2694"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "TRADESUBMIT": {
+      "family": "trade",
+      "sources": [
+        "as-libs/magicengine/controllers/MainRootAbstract.as:2535",
+        "as-libs/magicengine/controllers/MainRootAbstract.as:2565"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "TURNFINISH": {
+      "family": "combat",
+      "sources": [
+        "as-libs/magicengine/controllers/FightController.as:328"
+      ],
+      "magic_bots_explicit_sender_before": true
+    },
+    "UPDATETEAM": {
+      "family": "tournaments",
+      "sources": [
+        "as-libs/magicengine/view/tournament/PVPScreen2.as:531"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "WAREHOUSE_CELLS": {
+      "family": "warehouse",
+      "sources": [
+        "as-libs/magicengine/view/inventory/BankPanel.as:130"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "WAREHOUSE_LIST": {
+      "family": "warehouse",
+      "sources": [
+        "as-libs/magicengine/controllers/MainRootAbstract.as:2349",
+        "as-libs/magicengine/controllers/MainRootAbstract.as:2362",
+        "as-libs/magicengine/controllers/MainRootAbstract.as:605"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "WAREHOUSE_PROCESS": {
+      "family": "warehouse",
+      "sources": [
+        "as-libs/magicengine/view/inventory/InventoryItemsController.as:735",
+        "as-libs/magicengine/view/inventory/InventoryItemsController.as:745",
+        "as-libs/magicengine/view/inventory/InventoryItemsController.as:810",
+        "as-libs/magicengine/view/inventory/InventoryItemsController.as:826",
+        "as-libs/magicengine/view/inventory/InventoryItemsController.as:947",
+        "as-libs/magicengine/view/inventory/InventoryItemsController.as:965"
+      ],
+      "magic_bots_explicit_sender_before": false
+    },
+    "WAREHOUSE_RENT": {
+      "family": "warehouse",
+      "sources": [
+        "as-libs/magicengine/controllers/MainRootAbstract.as:642",
+        "as-libs/magicengine/view/inventory/BankPanel.as:143"
+      ],
+      "magic_bots_explicit_sender_before": false
+    }
+  },
+  "scope": [
+    "Таблица описывает исходящие пакеты штатного игрового клиента из этого исходного дерева. Серверные события и внутренние маршруты проверяются отдельными списками.",
+    "Консоль разработчика, служебные действия модератора, комментарии и HTTP-операции сайта не считаются отдельными игровыми пакетами.",
+    "Для живой проверки изменения игрового состояния нужны штатные права и подходящие тестовые данные."
+  ]
+}
