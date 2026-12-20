@@ -51,9 +51,26 @@ impl Arena {
     pub fn claim(&self) -> Option<String> {
         self.joined.clone()
     }
+    fn finish_match(&mut self, event: &Value) -> bool {
+        if event["type"] != "ENDFIGHT"
+            || !matches!(
+                event["tourneystatus"].as_str(),
+                Some("wintourney" | "losetourney")
+            )
+        {
+            return false;
+        }
+        self.reset();
+        self.eligible.clear();
+        self.next = Instant::now() + Duration::from_secs(1);
+        true
+    }
     pub fn tick(&mut self, client: &mut Client, events: &[Value]) -> Result<()> {
         let st = client.state.clone();
         for event in events {
+            if self.finish_match(event) {
+                continue;
+            }
             let kind = event["type"]
                 .as_str()
                 .or_else(|| event["tag"].as_str())
@@ -179,7 +196,19 @@ impl Arena {
 
 #[cfg(test)]
 mod tests {
-    use super::should_confirm;
+    use super::*;
+    #[test]
+    fn final_result_releases_a_seat_but_next_round_keeps_it() {
+        let shared = Arc::new(Shared::default());
+        let mut a = Arena::new("one".into(), json!({}), shared.clone());
+        a.joined = Some("77".into());
+        shared.squad.remember("one", "77");
+        assert!(!a.finish_match(&json!({"type":"ENDFIGHT","tourneystatus":"nexttour"})));
+        assert_eq!(shared.squad.size("77"), 1);
+        assert!(a.finish_match(&json!({"type":"ENDFIGHT","tourneystatus":"wintourney"})));
+        assert!(!a.busy());
+        assert_eq!(shared.squad.size("77"), 0);
+    }
 
     #[test]
     fn only_waiting_status_is_confirmed() {
