@@ -39,10 +39,10 @@ impl Arena {
         self.next = Instant::now();
     }
     pub fn in_battle(&mut self, client: &Client) {
-        if client.state["fight"].as_bool().unwrap_or(false) {
-            if let Some(id) = self.joined.as_deref() {
-                self.shared.squad.remember(&self.login, id)
-            }
+        if client.state["fight"].as_bool().unwrap_or(false)
+            && let Some(id) = self.joined.as_deref()
+        {
+            self.shared.squad.remember(&self.login, id)
         }
     }
     pub fn busy(&self) -> bool {
@@ -58,26 +58,29 @@ impl Arena {
                 .as_str()
                 .or_else(|| event["tag"].as_str())
                 .unwrap_or("");
-            if kind == "GETTOURNEYLIST" {
-                if let Some(rows) = event["list"].as_array() {
-                    let level = crate::num(&st["stats"]["level"]);
-                    let class = crate::text(&st["char"]["class"]).to_lowercase();
-                    self.eligible = rows
-                        .iter()
-                        .filter_map(|r| {
-                            let id = crate::text(&r["tourney_id"]);
-                            (!id.is_empty()).then(|| (id, crate::num(&r["can_join"]) != 0))
-                        })
-                        .collect();
-                    self.shared
-                        .squad
-                        .remember_list(rows, &format!("{level}:{class}"), &self.login)
-                }
+            if kind == "GETTOURNEYLIST"
+                && let Some(rows) = event["list"].as_array()
+            {
+                let level = crate::num(&st["stats"]["level"]);
+                let class = crate::text(&st["char"]["class"]).to_lowercase();
+                self.eligible = rows
+                    .iter()
+                    .filter_map(|r| {
+                        let id = crate::text(&r["tourney_id"]);
+                        (!id.is_empty()).then(|| (id, crate::num(&r["can_join"]) != 0))
+                    })
+                    .collect();
+                self.shared
+                    .squad
+                    .remember_list(rows, &format!("{level}:{class}"), &self.login)
             }
             if kind == "TOURNEYSTATUS" || kind == "GETTOURNEYSTATUS" {
                 self.shared.squad.update(event);
                 let id = crate::text(&event["tourney_id"]);
                 let status = event["status"].as_str().unwrap_or("");
+                if status == "ADMITTING" && self.joined.as_deref() == Some(id.as_str()) {
+                    self.shared.squad.remember(&self.login, &id);
+                }
                 if !id.is_empty() && ["WAITING", "READY", "BATTLE"].contains(&status) {
                     self.joined = Some(id.clone());
                     // The server accepts READYTOURNEY only for a live WAITING
@@ -88,10 +91,9 @@ impl Arena {
                 }
                 if ["CANCEL", "CANCELLED", "WIN", "LOSE", "FINISHED"]
                     .contains(&event["status"].as_str().unwrap_or(""))
+                    && self.joined.as_deref() == Some(&id)
                 {
-                    if self.joined.as_deref() == Some(&id) {
-                        self.reset()
-                    }
+                    self.reset()
                 }
             }
             if kind == "JOINTOURNEYERROR"

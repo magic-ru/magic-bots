@@ -26,10 +26,11 @@ impl Squad {
     pub fn watching(&self, login: &str, scope: &str) -> bool {
         let now = Instant::now();
         let mut s = self.state.lock().unwrap();
-        if let Some((owner, at)) = s.watchers.get(scope) {
-            if owner != login && now.duration_since(*at).as_secs_f64() < 4.0 {
-                return false;
-            }
+        if let Some((owner, at)) = s.watchers.get(scope)
+            && owner != login
+            && now.duration_since(*at).as_secs_f64() < 4.0
+        {
+            return false;
         }
         s.watchers.insert(scope.to_owned(), (login.to_owned(), now));
         true
@@ -72,11 +73,11 @@ impl Squad {
             if old.is_null() {
                 *old = Value::Object(Default::default());
             }
-            if !(old["status"] == "RUNNING" && clean["status"] == "ADMITTING") {
-                if let (Some(a), Some(b)) = (old.as_object_mut(), clean.as_object()) {
-                    for (k, v) in b {
-                        a.insert(k.clone(), v.clone());
-                    }
+            if !(old["status"] == "RUNNING" && clean["status"] == "ADMITTING")
+                && let (Some(a), Some(b)) = (old.as_object_mut(), clean.as_object())
+            {
+                for (k, v) in b {
+                    a.insert(k.clone(), v.clone());
                 }
             }
         }
@@ -185,6 +186,9 @@ impl Squad {
         let row = s.arenas.get(key).cloned().unwrap_or_default();
         let ours = s.claims.get(key);
         let Some(ours) = ours else { return vec![] };
+        if ours.values().any(|confirmed| !confirmed) {
+            return vec![];
+        }
         let humans =
             (integer(&row["claims"], 0) - ours.values().filter(|v| **v).count() as i64).max(0);
         let want = (integer(&row["req_claims"], 0) - humans.max(keep)).max(0) as usize;
@@ -223,7 +227,12 @@ mod tests {
         assert!(squad.may_join("one", "7", 1));
         squad.update(&json!({"tourney_id":"7","claims":4}));
         assert!(!squad.may_join("two", "7", 1));
-        assert_eq!(squad.surplus("7", 1), vec!["one"]);
+        // The server count may already include our pending signup.
+        assert!(squad.surplus("7", 1).is_empty());
+        squad.remember("one", "7");
+        assert!(squad.surplus("7", 1).is_empty());
+        // Reserve a second seat when the configuration changes.
+        assert_eq!(squad.surplus("7", 2), vec!["one"]);
         squad.dropped("one", Some("7"));
         assert_eq!(squad.size("7"), 2);
     }
