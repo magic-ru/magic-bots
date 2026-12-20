@@ -8,6 +8,10 @@ use std::{
     time::{Duration, Instant},
 };
 
+fn should_confirm(status: &str) -> bool {
+    status == "WAITING"
+}
+
 pub struct Arena {
     login: String,
     options: Value,
@@ -73,12 +77,14 @@ impl Arena {
             if kind == "TOURNEYSTATUS" || kind == "GETTOURNEYSTATUS" {
                 self.shared.squad.update(event);
                 let id = crate::text(&event["tourney_id"]);
-                if !id.is_empty()
-                    && ["WAITING", "READY", "BATTLE"]
-                        .contains(&event["status"].as_str().unwrap_or(""))
-                {
+                let status = event["status"].as_str().unwrap_or("");
+                if !id.is_empty() && ["WAITING", "READY", "BATTLE"].contains(&status) {
                     self.joined = Some(id.clone());
-                    client.send("READYTOURNEY", json!({"tourney_id":id}))?;
+                    // The server accepts READYTOURNEY only for a live WAITING
+                    // claim. READY/BATTLE are later states and must not be re-confirmed.
+                    if should_confirm(status) {
+                        client.send("READYTOURNEY", json!({"tourney_id":id}))?;
+                    }
                 }
                 if ["CANCEL", "CANCELLED", "WIN", "LOSE", "FINISHED"]
                     .contains(&event["status"].as_str().unwrap_or(""))
@@ -87,6 +93,15 @@ impl Arena {
                         self.reset()
                     }
                 }
+            }
+            if kind == "JOINTOURNEYERROR"
+                && self.joined.as_deref().is_some_and(|joined| {
+                    event["tourney_id"]
+                        .as_str()
+                        .is_none_or(|id| id.is_empty() || id == joined)
+                })
+            {
+                self.reset();
             }
         }
         if st["fight"].as_bool().unwrap_or(false) {
@@ -157,5 +172,21 @@ impl Arena {
             }
         }
         Ok(())
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::should_confirm;
+
+    #[test]
+    fn only_waiting_status_is_confirmed() {
+        assert!(should_confirm("WAITING"));
+        for status in ["READY", "BATTLE", "ADMITTING", "FINISHED"] {
+            assert!(
+                !should_confirm(status),
+                "unexpected confirmation for {status}"
+            );
+        }
     }
 }
