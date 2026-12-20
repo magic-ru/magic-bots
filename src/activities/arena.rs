@@ -1,0 +1,161 @@
+use super::Shared;
+use crate::client::Client;
+use anyhow::Result;
+use serde_json::{Value, json};
+use std::{
+    collections::HashMap,
+    sync::Arc,
+    time::{Duration, Instant},
+};
+
+pub struct Arena {
+    login: String,
+    options: Value,
+    shared: Arc<Shared>,
+    joined: Option<String>,
+    next: Instant,
+    eligible: HashMap<String, bool>,
+}
+impl Arena {
+    pub fn new(login: String, options: Value, shared: Arc<Shared>) -> Self {
+        Self {
+            login,
+            options,
+            shared,
+            joined: None,
+            next: Instant::now(),
+            eligible: HashMap::new(),
+        }
+    }
+    pub fn reset(&mut self) {
+        if let Some(id) = self.joined.take() {
+            self.shared.squad.dropped(&self.login, Some(&id));
+        }
+        self.shared.squad.stop_watching(&self.login);
+        self.next = Instant::now();
+    }
+    pub fn in_battle(&mut self, client: &Client) {
+        if client.state["fight"].as_bool().unwrap_or(false) {
+            if let Some(id) = self.joined.as_deref() {
+                self.shared.squad.remember(&self.login, id)
+            }
+        }
+    }
+    pub fn busy(&self) -> bool {
+        self.joined.is_some()
+    }
+    pub fn claim(&self) -> Option<String> {
+        self.joined.clone()
+    }
+    pub fn tick(&mut self, client: &mut Client, events: &[Value]) -> Result<()> {
+        let st = client.state.clone();
+        for event in events {
+            let kind = event["type"]
+                .as_str()
+                .or_else(|| event["tag"].as_str())
+                .unwrap_or("");
+            if kind == "GETTOURNEYLIST" {
+                if let Some(rows) = event["list"].as_array() {
+                    let level = crate::num(&st["stats"]["level"]);
+                    let class = crate::text(&st["char"]["class"]).to_lowercase();
+                    self.eligible = rows
+                        .iter()
+                        .filter_map(|r| {
+                            let id = crate::text(&r["tourney_id"]);
+                            (!id.is_empty()).then(|| (id, crate::num(&r["can_join"]) != 0))
+                        })
+                        .collect();
+                    self.shared
+                        .squad
+                        .remember_list(rows, &format!("{level}:{class}"), &self.login)
+                }
+            }
+            if kind == "TOURNEYSTATUS" || kind == "GETTOURNEYSTATUS" {
+                self.shared.squad.update(event);
+                let id = crate::text(&event["tourney_id"]);
+                if !id.is_empty()
+                    && ["WAITING", "READY", "BATTLE"]
+                        .contains(&event["status"].as_str().unwrap_or(""))
+                {
+                    self.joined = Some(id.clone());
+                    client.send("READYTOURNEY", json!({"tourney_id":id}))?;
+                }
+                if ["CANCEL", "CANCELLED", "WIN", "LOSE", "FINISHED"]
+                    .contains(&event["status"].as_str().unwrap_or(""))
+                {
+                    if self.joined.as_deref() == Some(&id) {
+                        self.reset()
+                    }
+                }
+            }
+        }
+        if st["fight"].as_bool().unwrap_or(false) {
+            return Ok(());
+        }
+        if let Some(id) = self.joined.clone() {
+            if self
+                .shared
+                .squad
+                .surplus(&id, self.options["humans"].as_i64().unwrap_or(1))
+                .contains(&self.login)
+            {
+                client.send("LEAVETOURNEY", json!({"tourney_id":id}))?;
+                self.reset();
+            }
+            return Ok(());
+        }
+        if Instant::now() < self.next {
+            return Ok(());
+        }
+        self.next = Instant::now()
+            + Duration::from_secs_f64(self.options["retry"].as_f64().unwrap_or(5.0).max(0.5));
+        let stats = &st["stats"];
+        let level = crate::num(&stats["level"]);
+        let class = crate::text(&st["char"]["class"]).to_lowercase();
+        let scope = format!("{level}:{class}");
+        if self.shared.squad.watching(&self.login, &scope) {
+            client.send("GETTOURNEYLIST", json!({}))?;
+        }
+        let rows = self.shared.squad.arenas_known(&scope);
+        let wanted = &self.options["tourney"];
+        let selected = rows
+            .iter()
+            .filter(|r| r["status"] == "ADMITTING")
+            .filter(|r| {
+                crate::num(&r["min_level"]) <= level
+                    && (r["max_level"].is_null() || crate::num(&r["max_level"]) >= level)
+            })
+            .filter(|r| wanted.is_null() || crate::text(&r["tourney_id"]) == crate::text(wanted))
+            .filter(|r| {
+                self.options["any_level"].as_bool().unwrap_or(false)
+                    || crate::num(&r["max_level"]) - crate::num(&r["min_level"])
+                        <= self.options["span"].as_i64().unwrap_or(1)
+            })
+            .min_by_key(|r| {
+                (
+                    crate::num(&r["max_level"]) - crate::num(&r["min_level"]),
+                    crate::num(&r["req_claims"]) - crate::num(&r["claims"]),
+                )
+            });
+        if let Some(row) = selected {
+            let id = crate::text(&row["tourney_id"]);
+            if self.eligible.get(&id) == Some(&false) {
+                return Ok(());
+            }
+            let fee = crate::num(&row["fee"]["money"]);
+            let money = crate::num(&st["char"]["money"]);
+            if fee > 0 && money < fee {
+                return Ok(());
+            }
+            if self.shared.squad.may_join(
+                &self.login,
+                &id,
+                self.options["humans"].as_i64().unwrap_or(1),
+            ) {
+                self.joined = Some(id.clone());
+                client.send("JOINTOURNEY", json!({"tourney_id":id}))?;
+            }
+        }
+        Ok(())
+    }
+}

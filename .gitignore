@@ -6,3 +6,5 @@ __pycache__/
 *.log
 config.json
 accounts.txt
+/target/
+/gen/

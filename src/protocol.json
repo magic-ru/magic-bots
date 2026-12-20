@@ -1,0 +1,2424 @@
+{
+  "index": {
+    "commands": {
+      "world": [
+        "BUGREPORT",
+        "CHARCREATE",
+        "CHARDELETE",
+        "CHARLIST",
+        "CHARMOVE",
+        "CHARNOOB",
+        "CHARPOSITION",
+        "CHARREST",
+        "CHARSAVE",
+        "CHARSELECT",
+        "CHARSTAND",
+        "CHARSTOP",
+        "CUSTOMIZE",
+        "DIALOGANSWER",
+        "GETCHARINFO",
+        "GETCHARSETTINGS",
+        "GETOBJINFO",
+        "GETROOM",
+        "GETROOMOBJECTS",
+        "GETWORLDMAP",
+        "HELLO",
+        "INTERACT",
+        "LOGIN",
+        "OPENMAP",
+        "PONG",
+        "SETCHARSETTINGS",
+        "SOUNDGET",
+        "SOUNDSET"
+      ],
+      "combat": [
+        "BATTLESTATUS",
+        "CHARABILITY",
+        "CHARPLACE",
+        "CHARREADY",
+        "CHARRETREAT",
+        "CREATETEAM",
+        "DELEFFECT",
+        "DISBANDTEAM",
+        "FIGHTCONFIRMANSWER",
+        "GETBATTLEINFO",
+        "GETEFFECTS",
+        "GETFIGHTLIST",
+        "GETSPELLBOOK",
+        "GETSPELLMODIFIERS",
+        "GETTOURNEYINFO",
+        "GETTOURNEYLIST",
+        "GETTOURNEYRATE",
+        "GETTOURNEYSTATUS",
+        "GROUPFIGHTCONFIRMANSWER",
+        "JOINTOURNEY",
+        "LEAVETEAM",
+        "LEAVETOURNEY",
+        "OBJKICK",
+        "PLACEFINISH",
+        "READYTOURNEY",
+        "SHOWCELL",
+        "SPELLBIND",
+        "SPELLUNBIND",
+        "SPELLUPGRADE",
+        "TURNFINISH",
+        "UPDATETEAM"
+      ],
+      "inventory": [
+        "GETITEMINFO",
+        "INVENTORY",
+        "INVENTORY_USABLE",
+        "ITEMBIND",
+        "ITEMDESTROY",
+        "ITEMDRESS",
+        "ITEMENCHANTUPGRADEPREVIEW",
+        "ITEMUNBIND",
+        "ITEMUNDRESS",
+        "ITEMUPGRADE",
+        "ITEMUPGRADEMONEY",
+        "ITEMUPGRADEPREVIEW",
+        "ITEMUSE",
+        "SHOWHELMET"
+      ],
+      "commerce": [
+        "ADDBUYITEM",
+        "ADDSELLITEM",
+        "AUCTION_ADD",
+        "AUCTION_BID",
+        "AUCTION_LIST",
+        "CREDIT",
+        "EXCHANGEADDITEM",
+        "EXCHANGECANCEL",
+        "EXCHANGECONFIRMANSWER",
+        "EXCHANGEMONEY",
+        "EXCHANGEREMOVEITEM",
+        "EXCHANGESUBMIT",
+        "GETTRADE",
+        "GETWAREHOUSEINFO",
+        "REALSHOP",
+        "SILENCE_PAY_REMOVE",
+        "TRADECLOSE",
+        "TRADESUBMIT",
+        "WAREHOUSE_CELLS",
+        "WAREHOUSE_LIST",
+        "WAREHOUSE_PROCESS",
+        "WAREHOUSE_RENT"
+      ],
+      "social": [
+        "ADDFOE",
+        "ADDFRIEND",
+        "CHATLIST",
+        "CHATMESSAGE",
+        "CHATMESSAGECLAN",
+        "CHATMESSAGEGROUP",
+        "CHATMESSAGEPRIVATE",
+        "CHATMESSAGEREGULAR",
+        "CHATMESSAGETRADE",
+        "CLANCONFIRMANSWER",
+        "CLANINVITE",
+        "CLANLEAVE",
+        "CLANOUT",
+        "FRIENDLIST",
+        "GETGROUPINFO",
+        "GIFTLIST",
+        "INVITEGROUP",
+        "ITEMCAST",
+        "ITEMCHATMESSAGE",
+        "ITEMGIFT",
+        "ITEMTOCAST",
+        "ITEMTOGIFT",
+        "JOINCONFIRMANSWER",
+        "LEADERGROUP",
+        "LEAVEGROUP",
+        "POSTBOX_LIST",
+        "POSTBOX_PROCESS",
+        "REMOVEFOE",
+        "REMOVEFRIEND",
+        "SEARCHPERSON"
+      ],
+      "progression": [
+        "ACHIVEMENTS",
+        "ACHIVEMENTSET",
+        "GETRANK",
+        "PERKBUY",
+        "PERKLIST",
+        "PERKRATIO",
+        "QUESTDECLINE",
+        "QUESTGET",
+        "QUESTLIST",
+        "QUESTREWARDSUBMIT",
+        "STATSCHANGE",
+        "STATSGET"
+      ]
+    },
+    "events": [
+      "ACHIVEMENTS",
+      "ACHIVEMENTSET",
+      "ADDBUYITEM",
+      "ADDFOE",
+      "ADDFRIEND",
+      "ADDSELLITEM",
+      "AUCTION_ERROR",
+      "AUCTION_LIST",
+      "BATTLESTATUS",
+      "BONUSEFFECT",
+      "BUGREPORT",
+      "CHALLENGE",
+      "CHALLENGE_DROP",
+      "CHALLENGE_WAIT",
+      "CHANGEROOM",
+      "CHARABILITY",
+      "CHARCREATE",
+      "CHARDELETE",
+      "CHARLIST",
+      "CHARMOVE",
+      "CHARNOOB",
+      "CHARPLACE",
+      "CHARPOSITION",
+      "CHARREST",
+      "CHARRETREAT",
+      "CHARROUND",
+      "CHARSAVE",
+      "CHARSELECT",
+      "CHARSTAND",
+      "CHARSTOP",
+      "CHARTELEPORT",
+      "CHATLIST",
+      "CHATMESSAGE",
+      "CHATSILENCE",
+      "CLANCONFIRMANSWER",
+      "CLANCONFIRMSHOW",
+      "CLANINVITE",
+      "CLANLEAVE",
+      "CLANOUT",
+      "COMPASS",
+      "CREATETEAM",
+      "CREDIT",
+      "CUSTOMIZE",
+      "DIALOGANSWER",
+      "DIALOGEND",
+      "DIALOGSTART",
+      "DISBANDTEAM",
+      "ENDFIGHT",
+      "ERROR",
+      "EXCHANGEADDITEM",
+      "EXCHANGECANCEL",
+      "EXCHANGECOMPLETE",
+      "EXCHANGECONFIRMANSWER",
+      "EXCHANGECONFIRMSHOW",
+      "EXCHANGEMONEY",
+      "EXCHANGEREMOVEITEM",
+      "EXCHANGESUBMIT",
+      "FIGHTCONFIRMANSWER",
+      "FIGHTCONFIRMSHOW",
+      "FIGHTLIST",
+      "FIGHTQUEUENUM",
+      "FRIENDLIST",
+      "GETBATTLEINFO",
+      "GETCHARINFO",
+      "GETCHARSETTINGS",
+      "GETITEMINFO",
+      "GETOBJINFO",
+      "GETRANK",
+      "GETROOM",
+      "GETROOMOBJECTS",
+      "GETSPELLBOOK",
+      "GETSPELLMODIFIERS",
+      "GETTOURNEYINFO",
+      "GETTOURNEYLIST",
+      "GETTOURNEYRATE",
+      "GETTOURNEYSTATUS",
+      "GETTRADE",
+      "GETWAREHOUSEINFO",
+      "GETWORLDMAP",
+      "GIFTLIST",
+      "GROUPFIGHTCONFIRMANSWER",
+      "GROUPFIGHTCONFIRMSHOW",
+      "GROUPINFO",
+      "HELLO",
+      "INTERACT",
+      "INVENTORY",
+      "INVENTORY_ITEM_ADD",
+      "INVENTORY_USABLE",
+      "INVITEGROUP",
+      "ITEMBIND",
+      "ITEMCAST",
+      "ITEMDESTROY",
+      "ITEMDRESS",
+      "ITEMGIFT",
+      "ITEMTOCAST",
+      "ITEMTOGIFT",
+      "ITEMUNBIND",
+      "ITEMUNDRESS",
+      "ITEMUPGRADE",
+      "ITEMUPGRADEMONEY",
+      "ITEMUPGRADEPREVIEW",
+      "ITEMUSE",
+      "JOINCONFIRMANSWER",
+      "JOINCONFIRMSHOW",
+      "JOINFIGHT",
+      "JOINTOURNEYERROR",
+      "LEADERGROUP",
+      "LEAVEGROUP",
+      "LEAVETEAM",
+      "LEVELUP",
+      "LOGIN",
+      "MAILCANCEL",
+      "MOBROUND",
+      "MODERATORLAWS",
+      "OBJABILITY",
+      "OBJAGROSTATUS",
+      "OBJANIMATE",
+      "OBJAPPEAR",
+      "OBJARRIVE",
+      "OBJDRESS",
+      "OBJINFO",
+      "OBJKICK",
+      "OBJLEAVE",
+      "OBJMOVE",
+      "OBJQUESTSTATUS",
+      "OBJSTATS",
+      "OBJUNDRESS",
+      "ONLINE",
+      "PERKBUY",
+      "PERKLIST",
+      "PERKRATIO",
+      "PING",
+      "PLACEFINISH",
+      "POSTBOX_LIST",
+      "POSTBOX_PROCESS",
+      "QUESTACCEPTED",
+      "QUESTDECLINE",
+      "QUESTGET",
+      "QUESTGETPROGRESS",
+      "QUESTLIST",
+      "QUESTREWARD",
+      "REALSHOP",
+      "REMOVEBUYITEM",
+      "REMOVEFOE",
+      "REMOVEFRIEND",
+      "REMOVESELLITEM",
+      "RSIDFAIL",
+      "SEARCHPERSON",
+      "SETCHARSETTINGS",
+      "SETEFFECTS",
+      "SHOWCELL",
+      "SHOWTELEPORTMAP",
+      "SHOWWARN",
+      "SILENCE_PAY_REMOVE",
+      "SOUNDGET",
+      "SOUNDSET",
+      "SPELLBIND",
+      "SPELLUNBIND",
+      "SPELLUPGRADE",
+      "STARTFIGHT",
+      "STARTPLACEMENT",
+      "STARTSPECTATE",
+      "STATSCHANGE",
+      "STATSSET",
+      "TEAMINFO",
+      "TOURNEYINFOSHOW",
+      "TOURNEYSTATUS",
+      "TRADE",
+      "TRADECLOSE",
+      "TRADESUBMIT",
+      "TURNFINISH",
+      "TUTORIAL",
+      "UPDATETEAM",
+      "WAREHOUSE_CELLS",
+      "WAREHOUSE_LIST",
+      "WAREHOUSE_PROCESS",
+      "WAREHOUSE_RENT"
+    ]
+  },
+  "details": {
+    "ACHIVEMENTS": {
+      "command": "ACHIVEMENTS",
+      "required": [],
+      "optional": [
+        "id"
+      ],
+      "one_of": [],
+      "replies": [
+        "ACHIVEMENTS"
+      ],
+      "untagged": [],
+      "read_only": true,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "ACHIVEMENTSET": {
+      "command": "ACHIVEMENTSET",
+      "required": [
+        "rank_id",
+        "is_active"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "ACHIVEMENTSET"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "ADDBUYITEM": {
+      "command": "ADDBUYITEM",
+      "required": [
+        "item_id"
+      ],
+      "optional": [
+        "count",
+        "reason"
+      ],
+      "one_of": [],
+      "replies": [
+        "ADDBUYITEM"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "ADDFOE": {
+      "command": "ADDFOE",
+      "required": [],
+      "optional": [
+        "id",
+        "name"
+      ],
+      "one_of": [
+        "id",
+        "name"
+      ],
+      "replies": [
+        "ADDFOE"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "ADDFRIEND": {
+      "command": "ADDFRIEND",
+      "required": [],
+      "optional": [
+        "id",
+        "name"
+      ],
+      "one_of": [
+        "id",
+        "name"
+      ],
+      "replies": [
+        "ADDFRIEND"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "ADDSELLITEM": {
+      "command": "ADDSELLITEM",
+      "required": [
+        "item_id"
+      ],
+      "optional": [
+        "count"
+      ],
+      "one_of": [],
+      "replies": [
+        "ADDSELLITEM"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "AUCTION_ADD": {
+      "command": "AUCTION_ADD",
+      "required": [
+        "buyout",
+        "item_id",
+        "item_num"
+      ],
+      "optional": [
+        "expire_time"
+      ],
+      "one_of": [],
+      "replies": [],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "AUCTION_BID": {
+      "command": "AUCTION_BID",
+      "required": [
+        "auction_id",
+        "bid"
+      ],
+      "optional": [
+        "forward"
+      ],
+      "one_of": [],
+      "replies": [],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "AUCTION_LIST": {
+      "command": "AUCTION_LIST",
+      "required": [],
+      "optional": [
+        "short",
+        "prime_stat",
+        "prime_val",
+        "second_stat",
+        "second_val",
+        "req_class",
+        "equipment_type",
+        "item_name",
+        "lvl_min",
+        "lvl_max",
+        "price",
+        "page",
+        "forward"
+      ],
+      "one_of": [],
+      "replies": [
+        "AUCTION_LIST"
+      ],
+      "untagged": [],
+      "read_only": true,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "BATTLESTATUS": {
+      "command": "BATTLESTATUS",
+      "required": [
+        "state"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "BATTLESTATUS"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "BUGREPORT": {
+      "command": "BUGREPORT",
+      "required": [
+        "report"
+      ],
+      "optional": [
+        "log"
+      ],
+      "one_of": [],
+      "replies": [],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "optional",
+      "raw_limit": null
+    },
+    "CHARABILITY": {
+      "command": "CHARABILITY",
+      "required": [
+        "coords"
+      ],
+      "optional": [
+        "ability_id",
+        "item_id",
+        "slot_id"
+      ],
+      "one_of": [
+        "ability_id",
+        "item_id",
+        "slot_id"
+      ],
+      "replies": [
+        "CHARABILITY"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "CHARCREATE": {
+      "command": "CHARCREATE",
+      "required": [
+        "name",
+        "race",
+        "class",
+        "gender"
+      ],
+      "optional": [
+        "misc",
+        "errorHandler"
+      ],
+      "one_of": [],
+      "replies": [
+        "CHARCREATE"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "CHARDELETE": {
+      "command": "CHARDELETE",
+      "required": [
+        "id"
+      ],
+      "optional": [
+        "errorHandler"
+      ],
+      "one_of": [],
+      "replies": [
+        "CHARDELETE"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "CHARLIST": {
+      "command": "CHARLIST",
+      "required": [],
+      "optional": [
+        "errorHandler"
+      ],
+      "one_of": [],
+      "replies": [
+        "CHARLIST"
+      ],
+      "untagged": [],
+      "read_only": true,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "CHARMOVE": {
+      "command": "CHARMOVE",
+      "required": [
+        "start",
+        "finish",
+        "path"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "CHARMOVE"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "CHARNOOB": {
+      "command": "CHARNOOB",
+      "required": [
+        "noobset"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "CHARPLACE": {
+      "command": "CHARPLACE",
+      "required": [
+        "coords"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "CHARPLACE"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "CHARPOSITION": {
+      "command": "CHARPOSITION",
+      "required": [],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "CHARPOSITION"
+      ],
+      "untagged": [],
+      "read_only": true,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "CHARREADY": {
+      "command": "CHARREADY",
+      "required": [],
+      "optional": [],
+      "one_of": [],
+      "replies": [],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "CHARREST": {
+      "command": "CHARREST",
+      "required": [],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "CHARREST"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "CHARRETREAT": {
+      "command": "CHARRETREAT",
+      "required": [],
+      "optional": [],
+      "one_of": [],
+      "replies": [],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "CHARSAVE": {
+      "command": "CHARSAVE",
+      "required": [],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "CHARSAVE"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "CHARSELECT": {
+      "command": "CHARSELECT",
+      "required": [
+        "id"
+      ],
+      "optional": [
+        "errorHandler"
+      ],
+      "one_of": [],
+      "replies": [
+        "CHARSELECT"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "CHARSTAND": {
+      "command": "CHARSTAND",
+      "required": [],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "CHARSTAND"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "CHARSTOP": {
+      "command": "CHARSTOP",
+      "required": [
+        "finish"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "CHARSTOP"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "CHATLIST": {
+      "command": "CHATLIST",
+      "required": [],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "CHATLIST"
+      ],
+      "untagged": [],
+      "read_only": true,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "CHATMESSAGE": {
+      "command": "CHATMESSAGE",
+      "required": [
+        "text"
+      ],
+      "optional": [
+        "channel",
+        "target"
+      ],
+      "one_of": [],
+      "replies": [],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "CHATMESSAGECLAN": {
+      "command": "CHATMESSAGECLAN",
+      "required": [
+        "text"
+      ],
+      "optional": [
+        "channel",
+        "target"
+      ],
+      "one_of": [],
+      "replies": [],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "CHATMESSAGEGROUP": {
+      "command": "CHATMESSAGEGROUP",
+      "required": [
+        "text"
+      ],
+      "optional": [
+        "channel",
+        "target"
+      ],
+      "one_of": [],
+      "replies": [],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "CHATMESSAGEPRIVATE": {
+      "command": "CHATMESSAGEPRIVATE",
+      "required": [
+        "text",
+        "target"
+      ],
+      "optional": [
+        "channel"
+      ],
+      "one_of": [],
+      "replies": [],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "CHATMESSAGEREGULAR": {
+      "command": "CHATMESSAGEREGULAR",
+      "required": [
+        "text"
+      ],
+      "optional": [
+        "channel",
+        "target"
+      ],
+      "one_of": [],
+      "replies": [],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "CHATMESSAGETRADE": {
+      "command": "CHATMESSAGETRADE",
+      "required": [
+        "text"
+      ],
+      "optional": [
+        "channel",
+        "target"
+      ],
+      "one_of": [],
+      "replies": [],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "CLANCONFIRMANSWER": {
+      "command": "CLANCONFIRMANSWER",
+      "required": [
+        "id",
+        "answer"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "CLANINVITE": {
+      "command": "CLANINVITE",
+      "required": [
+        "id"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "CLANINVITE"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "CLANLEAVE": {
+      "command": "CLANLEAVE",
+      "required": [],
+      "optional": [],
+      "one_of": [],
+      "replies": [],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "CLANOUT": {
+      "command": "CLANOUT",
+      "required": [
+        "id"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "CLANOUT"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "CREATETEAM": {
+      "command": "CREATETEAM",
+      "required": [
+        "name",
+        "size"
+      ],
+      "optional": [
+        "logo"
+      ],
+      "one_of": [],
+      "replies": [],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "CREDIT": {
+      "command": "CREDIT",
+      "required": [],
+      "optional": [
+        "loan",
+        "repay"
+      ],
+      "one_of": [],
+      "replies": [
+        "CREDIT"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "CUSTOMIZE": {
+      "command": "CUSTOMIZE",
+      "required": [],
+      "optional": [
+        "misc",
+        "name",
+        "race",
+        "class",
+        "gender"
+      ],
+      "one_of": [
+        "misc",
+        "name",
+        "race",
+        "class",
+        "gender"
+      ],
+      "replies": [
+        "CUSTOMIZE"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "DELEFFECT": {
+      "command": "DELEFFECT",
+      "required": [
+        "effect_id"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "DIALOGANSWER": {
+      "command": "DIALOGANSWER",
+      "required": [
+        "answer_id"
+      ],
+      "optional": [
+        "dialog_id"
+      ],
+      "one_of": [],
+      "replies": [],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "DISBANDTEAM": {
+      "command": "DISBANDTEAM",
+      "required": [
+        "size"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "EXCHANGEADDITEM": {
+      "command": "EXCHANGEADDITEM",
+      "required": [
+        "item_id"
+      ],
+      "optional": [
+        "count"
+      ],
+      "one_of": [],
+      "replies": [
+        "EXCHANGEADDITEM"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "EXCHANGECANCEL": {
+      "command": "EXCHANGECANCEL",
+      "required": [],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "EXCHANGECANCEL"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "EXCHANGECONFIRMANSWER": {
+      "command": "EXCHANGECONFIRMANSWER",
+      "required": [
+        "answer"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "EXCHANGECONFIRMANSWER"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "EXCHANGEMONEY": {
+      "command": "EXCHANGEMONEY",
+      "required": [
+        "money"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "EXCHANGEMONEY"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "EXCHANGEREMOVEITEM": {
+      "command": "EXCHANGEREMOVEITEM",
+      "required": [
+        "item_id"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "EXCHANGEREMOVEITEM"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "EXCHANGESUBMIT": {
+      "command": "EXCHANGESUBMIT",
+      "required": [],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "EXCHANGESUBMIT",
+        "EXCHANGECOMPLETE"
+      ],
+      "untagged": [
+        "EXCHANGECOMPLETE"
+      ],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "FIGHTCONFIRMANSWER": {
+      "command": "FIGHTCONFIRMANSWER",
+      "required": [
+        "answer"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "FRIENDLIST": {
+      "command": "FRIENDLIST",
+      "required": [],
+      "optional": [
+        "filter"
+      ],
+      "one_of": [],
+      "replies": [
+        "FRIENDLIST"
+      ],
+      "untagged": [],
+      "read_only": true,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "GETBATTLEINFO": {
+      "command": "GETBATTLEINFO",
+      "required": [],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "GETBATTLEINFO"
+      ],
+      "untagged": [],
+      "read_only": true,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "GETCHARINFO": {
+      "command": "GETCHARINFO",
+      "required": [],
+      "optional": [
+        "id",
+        "short",
+        "nonoob"
+      ],
+      "one_of": [],
+      "replies": [
+        "GETCHARINFO"
+      ],
+      "untagged": [],
+      "read_only": true,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "GETCHARSETTINGS": {
+      "command": "GETCHARSETTINGS",
+      "required": [],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "GETCHARSETTINGS"
+      ],
+      "untagged": [],
+      "read_only": true,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "GETEFFECTS": {
+      "command": "GETEFFECTS",
+      "required": [],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "SETEFFECTS"
+      ],
+      "untagged": [],
+      "read_only": true,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "GETFIGHTLIST": {
+      "command": "GETFIGHTLIST",
+      "required": [],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "FIGHTLIST"
+      ],
+      "untagged": [],
+      "read_only": true,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "GETGROUPINFO": {
+      "command": "GETGROUPINFO",
+      "required": [],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "GROUPINFO",
+        "LEAVEGROUP"
+      ],
+      "untagged": [
+        "GROUPINFO",
+        "LEAVEGROUP"
+      ],
+      "read_only": true,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "GETITEMINFO": {
+      "command": "GETITEMINFO",
+      "required": [
+        "item_id"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "GETITEMINFO"
+      ],
+      "untagged": [],
+      "read_only": true,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "GETOBJINFO": {
+      "command": "GETOBJINFO",
+      "required": [
+        "id"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "GETOBJINFO"
+      ],
+      "untagged": [],
+      "read_only": true,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "GETRANK": {
+      "command": "GETRANK",
+      "required": [
+        "rank"
+      ],
+      "optional": [
+        "id"
+      ],
+      "one_of": [],
+      "replies": [
+        "GETRANK"
+      ],
+      "untagged": [],
+      "read_only": true,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "GETROOM": {
+      "command": "GETROOM",
+      "required": [],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "GETROOM"
+      ],
+      "untagged": [],
+      "read_only": true,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "GETROOMOBJECTS": {
+      "command": "GETROOMOBJECTS",
+      "required": [],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "GETROOMOBJECTS"
+      ],
+      "untagged": [],
+      "read_only": true,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "GETSPELLBOOK": {
+      "command": "GETSPELLBOOK",
+      "required": [],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "GETSPELLBOOK"
+      ],
+      "untagged": [],
+      "read_only": true,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "GETSPELLMODIFIERS": {
+      "command": "GETSPELLMODIFIERS",
+      "required": [
+        "ability_id"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "GETSPELLMODIFIERS"
+      ],
+      "untagged": [],
+      "read_only": true,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "GETTOURNEYINFO": {
+      "command": "GETTOURNEYINFO",
+      "required": [
+        "tourney_id"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "GETTOURNEYINFO"
+      ],
+      "untagged": [],
+      "read_only": true,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "GETTOURNEYLIST": {
+      "command": "GETTOURNEYLIST",
+      "required": [],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "GETTOURNEYLIST"
+      ],
+      "untagged": [],
+      "read_only": true,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "GETTOURNEYRATE": {
+      "command": "GETTOURNEYRATE",
+      "required": [],
+      "optional": [
+        "uid"
+      ],
+      "one_of": [],
+      "replies": [
+        "GETTOURNEYRATE"
+      ],
+      "untagged": [],
+      "read_only": true,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "GETTOURNEYSTATUS": {
+      "command": "GETTOURNEYSTATUS",
+      "required": [
+        "tourney_id"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [],
+      "untagged": [],
+      "read_only": true,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "GETTRADE": {
+      "command": "GETTRADE",
+      "required": [],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "GETTRADE"
+      ],
+      "untagged": [
+        "GETTRADE"
+      ],
+      "read_only": true,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "GETWAREHOUSEINFO": {
+      "command": "GETWAREHOUSEINFO",
+      "required": [],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "GETWAREHOUSEINFO"
+      ],
+      "untagged": [
+        "GETWAREHOUSEINFO"
+      ],
+      "read_only": true,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "GETWORLDMAP": {
+      "command": "GETWORLDMAP",
+      "required": [],
+      "optional": [
+        "world_id"
+      ],
+      "one_of": [],
+      "replies": [
+        "GETWORLDMAP"
+      ],
+      "untagged": [],
+      "read_only": true,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "GIFTLIST": {
+      "command": "GIFTLIST",
+      "required": [],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "GIFTLIST"
+      ],
+      "untagged": [],
+      "read_only": true,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "GROUPFIGHTCONFIRMANSWER": {
+      "command": "GROUPFIGHTCONFIRMANSWER",
+      "required": [
+        "battle_id",
+        "answer"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "HELLO": {
+      "command": "HELLO",
+      "required": [],
+      "optional": [
+        "caller"
+      ],
+      "one_of": [],
+      "replies": [
+        "HELLO"
+      ],
+      "untagged": [],
+      "read_only": true,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "INTERACT": {
+      "command": "INTERACT",
+      "required": [
+        "id"
+      ],
+      "optional": [
+        "action",
+        "color"
+      ],
+      "one_of": [],
+      "replies": [],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "INVENTORY": {
+      "command": "INVENTORY",
+      "required": [],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "INVENTORY"
+      ],
+      "untagged": [],
+      "read_only": true,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "INVENTORY_USABLE": {
+      "command": "INVENTORY_USABLE",
+      "required": [],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "INVENTORY_USABLE"
+      ],
+      "untagged": [],
+      "read_only": true,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "INVITEGROUP": {
+      "command": "INVITEGROUP",
+      "required": [
+        "id"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "INVITEGROUP"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "ITEMBIND": {
+      "command": "ITEMBIND",
+      "required": [
+        "item_id",
+        "slot_id"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "ITEMBIND"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "ITEMCAST": {
+      "command": "ITEMCAST",
+      "required": [
+        "item_id",
+        "target_id"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "ITEMCHATMESSAGE": {
+      "command": "ITEMCHATMESSAGE",
+      "required": [
+        "text"
+      ],
+      "optional": [
+        "target"
+      ],
+      "one_of": [],
+      "replies": [],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "ITEMDESTROY": {
+      "command": "ITEMDESTROY",
+      "required": [
+        "item_id"
+      ],
+      "optional": [
+        "count"
+      ],
+      "one_of": [],
+      "replies": [],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "ITEMDRESS": {
+      "command": "ITEMDRESS",
+      "required": [
+        "item_id",
+        "slot"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "ITEMDRESS"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "ITEMENCHANTUPGRADEPREVIEW": {
+      "command": "ITEMENCHANTUPGRADEPREVIEW",
+      "required": [
+        "item_id"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "ITEMUPGRADEPREVIEW"
+      ],
+      "untagged": [],
+      "read_only": true,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "ITEMGIFT": {
+      "command": "ITEMGIFT",
+      "required": [
+        "item_id",
+        "target_id"
+      ],
+      "optional": [
+        "message"
+      ],
+      "one_of": [],
+      "replies": [],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "ITEMTOCAST": {
+      "command": "ITEMTOCAST",
+      "required": [],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "ITEMTOCAST"
+      ],
+      "untagged": [],
+      "read_only": true,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "ITEMTOGIFT": {
+      "command": "ITEMTOGIFT",
+      "required": [],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "ITEMTOGIFT"
+      ],
+      "untagged": [],
+      "read_only": true,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "ITEMUNBIND": {
+      "command": "ITEMUNBIND",
+      "required": [
+        "item_id"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "ITEMUNBIND"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "ITEMUNDRESS": {
+      "command": "ITEMUNDRESS",
+      "required": [
+        "item_id"
+      ],
+      "optional": [
+        "slot"
+      ],
+      "one_of": [],
+      "replies": [
+        "ITEMUNDRESS"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "ITEMUPGRADE": {
+      "command": "ITEMUPGRADE",
+      "required": [
+        "item_id",
+        "component_id",
+        "count"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "ITEMUPGRADE"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "ITEMUPGRADEMONEY": {
+      "command": "ITEMUPGRADEMONEY",
+      "required": [
+        "item_id"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "ITEMUPGRADEMONEY"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "ITEMUPGRADEPREVIEW": {
+      "command": "ITEMUPGRADEPREVIEW",
+      "required": [
+        "item_id"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "ITEMUPGRADEPREVIEW"
+      ],
+      "untagged": [],
+      "read_only": true,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "ITEMUSE": {
+      "command": "ITEMUSE",
+      "required": [
+        "item_id"
+      ],
+      "optional": [
+        "room_id"
+      ],
+      "one_of": [],
+      "replies": [
+        "ITEMUSE"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "JOINCONFIRMANSWER": {
+      "command": "JOINCONFIRMANSWER",
+      "required": [
+        "id",
+        "answer"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "JOINCONFIRMANSWER"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "JOINTOURNEY": {
+      "command": "JOINTOURNEY",
+      "required": [
+        "tourney_id"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "LEADERGROUP": {
+      "command": "LEADERGROUP",
+      "required": [
+        "id"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "LEAVEGROUP": {
+      "command": "LEAVEGROUP",
+      "required": [],
+      "optional": [
+        "id"
+      ],
+      "one_of": [],
+      "replies": [],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "LEAVETEAM": {
+      "command": "LEAVETEAM",
+      "required": [
+        "size"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "LEAVETOURNEY": {
+      "command": "LEAVETOURNEY",
+      "required": [
+        "tourney_id"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "LOGIN": {
+      "command": "LOGIN",
+      "required": [],
+      "optional": [
+        "login",
+        "auth",
+        "errorHandler",
+        "foo",
+        "rid",
+        "cache",
+        "rsid",
+        "tk"
+      ],
+      "one_of": [],
+      "replies": [
+        "LOGIN",
+        "RSIDFAIL"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "OBJKICK": {
+      "command": "OBJKICK",
+      "required": [
+        "id"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "OPENMAP": {
+      "command": "OPENMAP",
+      "required": [],
+      "optional": [
+        "uid"
+      ],
+      "one_of": [],
+      "replies": [],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "PERKBUY": {
+      "command": "PERKBUY",
+      "required": [
+        "perk_id"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "PERKBUY"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "PERKLIST": {
+      "command": "PERKLIST",
+      "required": [],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "PERKLIST"
+      ],
+      "untagged": [],
+      "read_only": true,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "PERKRATIO": {
+      "command": "PERKRATIO",
+      "required": [],
+      "optional": [
+        "ratio"
+      ],
+      "one_of": [],
+      "replies": [
+        "PERKRATIO"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "PLACEFINISH": {
+      "command": "PLACEFINISH",
+      "required": [],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "PLACEFINISH"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "PONG": {
+      "command": "PONG",
+      "required": [],
+      "optional": [
+        "time"
+      ],
+      "one_of": [],
+      "replies": [],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "POSTBOX_LIST": {
+      "command": "POSTBOX_LIST",
+      "required": [],
+      "optional": [
+        "short",
+        "forward"
+      ],
+      "one_of": [],
+      "replies": [
+        "POSTBOX_LIST"
+      ],
+      "untagged": [],
+      "read_only": true,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "POSTBOX_PROCESS": {
+      "command": "POSTBOX_PROCESS",
+      "required": [
+        "cmd"
+      ],
+      "optional": [
+        "item_id",
+        "login",
+        "header",
+        "body",
+        "money",
+        "items",
+        "style"
+      ],
+      "one_of": [],
+      "replies": [],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "QUESTDECLINE": {
+      "command": "QUESTDECLINE",
+      "required": [
+        "quest_id"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "QUESTDECLINE"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "QUESTGET": {
+      "command": "QUESTGET",
+      "required": [
+        "quest_id"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "QUESTGET"
+      ],
+      "untagged": [],
+      "read_only": true,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "QUESTLIST": {
+      "command": "QUESTLIST",
+      "required": [],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "QUESTLIST"
+      ],
+      "untagged": [],
+      "read_only": true,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "QUESTREWARDSUBMIT": {
+      "command": "QUESTREWARDSUBMIT",
+      "required": [
+        "quest_id"
+      ],
+      "optional": [
+        "alter"
+      ],
+      "one_of": [],
+      "replies": [],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "READYTOURNEY": {
+      "command": "READYTOURNEY",
+      "required": [
+        "tourney_id"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "REALSHOP": {
+      "command": "REALSHOP",
+      "required": [],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "REALSHOP"
+      ],
+      "untagged": [
+        "REALSHOP"
+      ],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "REMOVEFOE": {
+      "command": "REMOVEFOE",
+      "required": [
+        "id"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "REMOVEFOE"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "REMOVEFRIEND": {
+      "command": "REMOVEFRIEND",
+      "required": [
+        "id"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "REMOVEFRIEND"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "SEARCHPERSON": {
+      "command": "SEARCHPERSON",
+      "required": [
+        "name_mask"
+      ],
+      "optional": [
+        "exact"
+      ],
+      "one_of": [],
+      "replies": [
+        "SEARCHPERSON"
+      ],
+      "untagged": [],
+      "read_only": true,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "SETCHARSETTINGS": {
+      "command": "SETCHARSETTINGS",
+      "required": [],
+      "optional": [
+        "cellGrid",
+        "ambientSoundsPlay",
+        "mobsSoundPlay",
+        "mastVol",
+        "tickTime",
+        "qualityF",
+        "show_tutorial",
+        "chatFontSize",
+        "loadSounds",
+        "showMoveZone",
+        "oldSVolume",
+        "show_auras",
+        "allow_aim",
+        "allow_tooltip",
+        "show_animation",
+        "animation_speed",
+        "signed",
+        "mute",
+        "hpbar",
+        "item_chat",
+        "breath",
+        "TrConf"
+      ],
+      "one_of": [],
+      "replies": [
+        "SETCHARSETTINGS"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "SHOWCELL": {
+      "command": "SHOWCELL",
+      "required": [
+        "coords"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "SHOWHELMET": {
+      "command": "SHOWHELMET",
+      "required": [
+        "visible"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "SILENCE_PAY_REMOVE": {
+      "command": "SILENCE_PAY_REMOVE",
+      "required": [],
+      "optional": [],
+      "one_of": [],
+      "replies": [],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "SOUNDGET": {
+      "command": "SOUNDGET",
+      "required": [
+        "uid"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "SOUNDGET"
+      ],
+      "untagged": [],
+      "read_only": true,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "SOUNDSET": {
+      "command": "SOUNDSET",
+      "required": [],
+      "optional": [
+        "text"
+      ],
+      "one_of": [],
+      "replies": [
+        "SOUNDSET"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "required",
+      "raw_limit": 250000
+    },
+    "SPELLBIND": {
+      "command": "SPELLBIND",
+      "required": [
+        "ability_id",
+        "slot_id"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "SPELLBIND"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "SPELLUNBIND": {
+      "command": "SPELLUNBIND",
+      "required": [],
+      "optional": [
+        "ability_id",
+        "slot_id"
+      ],
+      "one_of": [
+        "ability_id",
+        "slot_id"
+      ],
+      "replies": [
+        "SPELLUNBIND"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "SPELLUPGRADE": {
+      "command": "SPELLUPGRADE",
+      "required": [
+        "ability_id",
+        "modifier_id"
+      ],
+      "optional": [
+        "errorHandler"
+      ],
+      "one_of": [],
+      "replies": [
+        "SPELLUPGRADE"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "STATSCHANGE": {
+      "command": "STATSCHANGE",
+      "required": [
+        "stat_points"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "STATSCHANGE"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "STATSGET": {
+      "command": "STATSGET",
+      "required": [],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "STATSSET"
+      ],
+      "untagged": [],
+      "read_only": true,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "TRADECLOSE": {
+      "command": "TRADECLOSE",
+      "required": [],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "TRADECLOSE"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "TRADESUBMIT": {
+      "command": "TRADESUBMIT",
+      "required": [],
+      "optional": [
+        "reopen"
+      ],
+      "one_of": [],
+      "replies": [
+        "TRADESUBMIT"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "TURNFINISH": {
+      "command": "TURNFINISH",
+      "required": [],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "TURNFINISH"
+      ],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "UPDATETEAM": {
+      "command": "UPDATETEAM",
+      "required": [
+        "size"
+      ],
+      "optional": [],
+      "one_of": [],
+      "replies": [],
+      "untagged": [],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "WAREHOUSE_CELLS": {
+      "command": "WAREHOUSE_CELLS",
+      "required": [],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "WAREHOUSE_CELLS"
+      ],
+      "untagged": [
+        "WAREHOUSE_CELLS"
+      ],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "WAREHOUSE_LIST": {
+      "command": "WAREHOUSE_LIST",
+      "required": [],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "WAREHOUSE_LIST"
+      ],
+      "untagged": [],
+      "read_only": true,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "WAREHOUSE_PROCESS": {
+      "command": "WAREHOUSE_PROCESS",
+      "required": [
+        "cmd",
+        "item_id"
+      ],
+      "optional": [
+        "count"
+      ],
+      "one_of": [],
+      "replies": [
+        "WAREHOUSE_PROCESS"
+      ],
+      "untagged": [
+        "WAREHOUSE_PROCESS"
+      ],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    },
+    "WAREHOUSE_RENT": {
+      "command": "WAREHOUSE_RENT",
+      "required": [],
+      "optional": [],
+      "one_of": [],
+      "replies": [
+        "WAREHOUSE_RENT"
+      ],
+      "untagged": [
+        "WAREHOUSE_RENT"
+      ],
+      "read_only": false,
+      "raw_data": "none",
+      "raw_limit": null
+    }
+  }
+}

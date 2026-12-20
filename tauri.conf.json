@@ -1,0 +1,7 @@
+{
+  "productName": "Magic Bots",
+  "version": "0.1.0",
+  "identifier": "ru.magic.bots",
+  "app": { "windows": [] },
+  "bundle": { "active": false }
+}
