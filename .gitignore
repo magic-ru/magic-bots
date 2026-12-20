@@ -1,0 +1,8 @@
+logs/
+spells/
+__pycache__/
+*.out
+*.err
+*.log
+config.json
+accounts.txt
