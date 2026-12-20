@@ -44,6 +44,32 @@ pub struct Dungeon {
     crying: bool,
 }
 
+// In Classic the starter gate is hidden. The cave NPC opens the instance.
+fn enter_starter_cave(client: &mut Client) -> Result<bool> {
+    let Some(at) = crate::cell(&client.state["objects"]["npc-54"]["coords"]) else {
+        return Ok(false);
+    };
+    if !crate::travel::walk_to(client, at, true)? {
+        return Ok(false);
+    }
+    client.send("INTERACT", json!({"id":"npc-54","action":"dialog"}))?;
+    let dialog = client.wait_any(&["DIALOGSTART", "INTERACT"], Duration::from_secs(3))?;
+    if crate::num(&dialog["dialog_id"]) != 50
+        || !dialog["answers"]
+            .as_array()
+            .is_some_and(|answers| answers.iter().any(|a| crate::num(&a["answer_id"]) == 44))
+    {
+        return Ok(false);
+    }
+    client.send("DIALOGANSWER", json!({"answer_id":44}))?;
+    let entry = client.wait_any(&["CHANGEROOM", "DIALOGANSWER"], Duration::from_secs(3))?;
+    if crate::num(&entry["room_id"]) != 88 {
+        return Ok(false);
+    }
+    client.wait("GETROOM", Duration::from_secs(5))?;
+    Ok(crate::num(&client.state["room"]["room_id"]) == 88)
+}
+
 impl Dungeon {
     pub fn new(login: String, options: Value, shared: Arc<Shared>) -> Self {
         let enabled = options.get("dungeon").is_some();
@@ -346,7 +372,7 @@ impl Dungeon {
                     let _ = crate::travel::go_to(client, crate::num(&plan["first"]));
                     return Ok(self.result("иду на выход"));
                 }
-                let _ = client.send("GETGROUP", json!({}));
+                let _ = client.send("GETGROUPINFO", json!({}));
                 return Ok(self.result("жду товарищей"));
             }
             self.solo_since = None;
@@ -484,6 +510,10 @@ impl Dungeon {
             self.shared.party.gone(&self.login);
             return Ok(self.result("не подхожу по уровню"));
         }
+        if self.world() == "noob_dungeon" && (self.want() != 1 || crowd > 1) {
+            self.shared.party.gone(&self.login);
+            return Ok(self.result("в пещеру можно войти только одному"));
+        }
         if self.want() > 1 && crowd == 0 {
             let uid = crate::text(&client.state["invited"]["uid"]);
             if !uid.is_empty() && uid != crate::text(&client.state["uid"]) {
@@ -497,11 +527,22 @@ impl Dungeon {
         }
         if self.want() == 1 || crowd >= self.want() {
             self.shared.party.gone(&self.login);
-            if let Some(gate) = atlas.gate(from, Some(&self.world())) {
-                if let Some(at) = crate::cell(&gate["at"]) {
-                    let _ = crate::travel::walk_to(client, at, true)?;
-                }
-                let _ = crate::travel::touch(client, &crate::text(&gate["id"]));
+            let entered = if self.world() == "noob_dungeon"
+                && from == 25
+                && client.state["objects"].get("npc-54").is_some()
+            {
+                enter_starter_cave(client)?
+            } else if let Some(gate) = atlas.gate(from, Some(&self.world())) {
+                let Some(at) = crate::cell(&gate["at"]) else {
+                    return Ok(self.result("нет координат входа"));
+                };
+                crate::travel::walk_to(client, at, true)?
+                    && crate::travel::touch(client, &crate::text(&gate["id"]))?
+            } else {
+                false
+            };
+            if !entered {
+                return Ok(self.result("вход в подземелье недоступен"));
             }
             self.since = Some(Instant::now());
             return Ok(self.result("вхожу в подземелье"));

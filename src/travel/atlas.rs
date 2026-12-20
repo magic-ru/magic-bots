@@ -118,7 +118,10 @@ impl Atlas {
         self.room(room)["exits"]
             .as_array()?
             .iter()
-            .find(|d| d["to"].as_i64() == Some(to))
+            .find(|d| {
+                d["to"].as_i64() == Some(to)
+                    || d["to"].as_str().and_then(|value| value.parse::<i64>().ok()) == Some(to)
+            })
             .cloned()
     }
     pub fn dungeon(&self, key: &str) -> Value {
@@ -128,10 +131,15 @@ impl Atlas {
             .unwrap_or(serde_json::json!({}))
     }
     pub fn gate(&self, room: i64, world: Option<&str>) -> Option<Value> {
-        self.room(room)["gates"]
-            .as_array()?
+        let gates = self.room(room)["gates"].as_array()?.clone();
+        let preferred = world.and_then(|w| self.dungeon(w)["gate"].as_str().map(str::to_owned));
+        gates
             .iter()
-            .find(|g| world.is_none_or(|w| g["world"] == w))
+            .find(|g| {
+                world.is_none_or(|w| g["world"] == w)
+                    && preferred.as_deref().is_some_and(|id| g["id"] == id)
+            })
+            .or_else(|| gates.iter().find(|g| world.is_none_or(|w| g["world"] == w)))
             .cloned()
     }
 }
@@ -141,5 +149,47 @@ trait EmptyFallback {
 impl EmptyFallback for String {
     fn if_empty(self, fallback: String) -> String {
         if self.is_empty() { fallback } else { self }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn embedded_atlas_routes_match_every_real_exit() {
+        let atlas = Atlas::embedded();
+        for (room_id, room) in atlas.rooms.as_object().unwrap() {
+            let from = room_id.parse::<i64>().unwrap();
+            for exit in room["exits"].as_array().into_iter().flatten() {
+                let to = exit["to"]
+                    .as_i64()
+                    .or_else(|| exit["to"].as_str().and_then(|v| v.parse().ok()))
+                    .unwrap();
+                assert_eq!(atlas.door_to(from, to).unwrap()["to"], exit["to"]);
+                if atlas.world(from) == atlas.world(to) && !atlas.world(to).is_empty() {
+                    let hop = atlas.route(from, to).unwrap().remove(0);
+                    assert!(
+                        room["exits"]
+                            .as_array()
+                            .unwrap()
+                            .iter()
+                            .any(|candidate| candidate["to"] == exit["to"]
+                                && candidate["id"] == hop["id"])
+                    );
+                }
+            }
+        }
+    }
+
+    #[test]
+    fn embedded_dungeon_gates_match_their_source_room() {
+        let atlas = Atlas::embedded();
+        for (world, dungeon) in atlas.dungeons.as_object().unwrap() {
+            let from = dungeon["from"].as_i64().unwrap();
+            let gate = atlas.gate(from, Some(world)).unwrap();
+            assert_eq!(gate["id"], dungeon["gate"], "{world}");
+            assert!(atlas.room(dungeon["first"].as_i64().unwrap()).is_object());
+        }
     }
 }
