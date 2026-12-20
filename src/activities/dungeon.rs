@@ -44,30 +44,38 @@ pub struct Dungeon {
     crying: bool,
 }
 
-// In Classic the starter gate is hidden. The cave NPC opens the instance.
-fn enter_starter_cave(client: &mut Client) -> Result<bool> {
-    let Some(at) = crate::cell(&client.state["objects"]["npc-54"]["coords"]) else {
+// Classic exposes these entrances through NPC dialogue, not as clickable gates.
+fn enter_dialog(
+    client: &mut Client,
+    npc: &str,
+    dialog_id: i64,
+    answer: i64,
+    destination: i64,
+) -> Result<bool> {
+    let Some(at) = crate::cell(&client.state["objects"][npc]["coords"]) else {
         return Ok(false);
     };
     if !crate::travel::walk_to(client, at, true)? {
         return Ok(false);
     }
-    client.send("INTERACT", json!({"id":"npc-54","action":"dialog"}))?;
+    client.send("INTERACT", json!({"id":npc,"action":"dialog"}))?;
     let dialog = client.wait_any(&["DIALOGSTART", "INTERACT"], Duration::from_secs(3))?;
-    if crate::num(&dialog["dialog_id"]) != 50
-        || !dialog["answers"]
-            .as_array()
-            .is_some_and(|answers| answers.iter().any(|a| crate::num(&a["answer_id"]) == 44))
+    if crate::num(&dialog["dialog_id"]) != dialog_id
+        || !dialog["answers"].as_array().is_some_and(|answers| {
+            answers
+                .iter()
+                .any(|a| crate::num(&a["answer_id"]) == answer)
+        })
     {
         return Ok(false);
     }
-    client.send("DIALOGANSWER", json!({"answer_id":44}))?;
+    client.send("DIALOGANSWER", json!({"answer_id":answer}))?;
     let entry = client.wait_any(&["CHANGEROOM", "DIALOGANSWER"], Duration::from_secs(3))?;
-    if crate::num(&entry["room_id"]) != 88 {
+    if crate::num(&entry["room_id"]) != destination {
         return Ok(false);
     }
     client.wait("GETROOM", Duration::from_secs(5))?;
-    Ok(crate::num(&client.state["room"]["room_id"]) == 88)
+    Ok(crate::num(&client.state["room"]["room_id"]) == destination)
 }
 
 impl Dungeon {
@@ -259,10 +267,10 @@ impl Dungeon {
     }
 
     fn use_object(&self, client: &mut Client, id: &str) -> Result<bool> {
-        if let Some(obj) = client.state["objects"].get(id) {
-            if let Some(cell) = crate::cell(&obj["cell"]).or_else(|| crate::cell(&obj["coords"])) {
-                let _ = crate::travel::walk_to(client, cell, true)?;
-            }
+        if let Some(obj) = client.state["objects"].get(id)
+            && let Some(cell) = crate::cell(&obj["cell"]).or_else(|| crate::cell(&obj["coords"]))
+        {
+            let _ = crate::travel::walk_to(client, cell, true)?;
         }
         crate::travel::touch(client, id)
     }
@@ -328,6 +336,21 @@ impl Dungeon {
         if !self.enabled {
             return Ok(json!({"doing":"","claim":false,"dungeon":false,"allow_combat":true}));
         }
+        if self.want() > 1
+            && client.state["group"]["members"]
+                .as_array()
+                .is_some_and(|m| m.len() > 1)
+            && let Some(battle) = _events
+                .iter()
+                .find(|p| p["type"] == "GROUPFIGHTCONFIRMSHOW")
+                .and_then(|p| p.get("battle_id"))
+        {
+            client.send(
+                "GROUPFIGHTCONFIRMANSWER",
+                json!({"battle_id":battle,"answer":"yes"}),
+            )?;
+            return Ok(self.result("присоединяюсь к бою группы"));
+        }
         let room_id = crate::num(&client.state["room"]["room_id"]);
         let room_text = room_id.to_string();
         let atlas = crate::travel::atlas::Atlas::embedded();
@@ -359,7 +382,7 @@ impl Dungeon {
                 let since = *self.solo_since.get_or_insert_with(Instant::now);
                 if since.elapsed() > Duration::from_secs(15) {
                     self.said.push("solo".into());
-                    if room_id.to_string() == plan["first"].to_string() {
+                    if room_id == crate::num(&plan["first"]) {
                         if let Some(exit) = client.state["objects"]
                             .as_object()
                             .and_then(|o| o.keys().find(|id| id.starts_with(WAY_OUT)))
@@ -413,7 +436,7 @@ impl Dungeon {
                     .since
                     .is_some_and(|t| t.elapsed() > Duration::from_secs(limit * 60))
             {
-                if room_id.to_string() == plan["first"].to_string() {
+                if room_id == crate::num(&plan["first"]) {
                     if let Some(exit) = client.state["objects"]
                         .as_object()
                         .and_then(|o| o.keys().find(|id| id.starts_with(WAY_OUT)))
@@ -531,7 +554,12 @@ impl Dungeon {
                 && from == 25
                 && client.state["objects"].get("npc-54").is_some()
             {
-                enter_starter_cave(client)?
+                enter_dialog(client, "npc-54", 50, 44, 88)?
+            } else if self.world() == "gojas_dungeon"
+                && from == 73
+                && client.state["objects"].get("npc-21487").is_some()
+            {
+                enter_dialog(client, "npc-21487", 627, 1312, 78)?
             } else if let Some(gate) = atlas.gate(from, Some(&self.world())) {
                 let Some(at) = crate::cell(&gate["at"]) else {
                     return Ok(self.result("нет координат входа"));
