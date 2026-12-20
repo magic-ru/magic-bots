@@ -205,10 +205,13 @@ impl Fleet {
                 i.plan.iter().map(|e| e.bot.clone()).collect::<Vec<_>>(),
             )
         };
+        stop.store(true, Ordering::SeqCst);
+        // Publish the fleet stop before waking each bot. A launcher may be
+        // raising another entry concurrently; it must see the stop flag
+        // before that bot can enter a session.
         for bot in &plan {
             bot.close();
         }
-        stop.store(true, Ordering::SeqCst);
         let deadline = Instant::now()
             .checked_add(STOP_WAIT)
             .unwrap_or_else(Instant::now);
