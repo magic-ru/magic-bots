@@ -26,22 +26,41 @@ struct Args {
     host: Option<IpAddr>,
     #[arg(long)]
     port: Option<u16>,
+    /// Временный ключ панели вместо сохранённого.
+    #[arg(long)]
+    token: Option<String>,
     #[arg(long)]
     minutes: Option<u32>,
-    #[arg(trailing_var_arg = true)]
+    /// register, chars, spellbook, probe, scout, protocol, atlas
+    #[arg(trailing_var_arg = true, allow_hyphen_values = true)]
     tool: Vec<String>,
 }
 
 fn main() -> Result<()> {
     let args = Args::parse();
     if !args.tool.is_empty() {
-        return tools::run(&args.tool, &settings::defaults());
+        let config = if args.config.exists() {
+            settings::load(&args.config)?
+        } else {
+            settings::defaults()
+        };
+        return match tools::run(&args.tool, &config) {
+            Err(e)
+                if e.downcast_ref::<clap::Error>()
+                    .is_some_and(|err| err.kind() == clap::error::ErrorKind::DisplayHelp) =>
+            {
+                print!("{e}");
+                Ok(())
+            }
+            result => result,
+        };
     }
     let mut config = settings::load(&args.config)?;
     let records = accounts::read(&accounts::path(&config))?;
     if let Some(minutes) = args.minutes {
         config["minutes"] = minutes.into();
     }
+    settings::validate(&config)?;
     let fleet = Fleet::new();
     if args.no_web {
         let handle = fleet.clone();
@@ -72,8 +91,10 @@ fn main() -> Result<()> {
         .block_on(tokio::net::TcpListener::bind(SocketAddr::new(host, port)))
         .context("не удалось открыть порт панели")?;
     let addr = listener.local_addr()?;
-    let token = config["web"]["token"]
-        .as_str()
+    let token = args
+        .token
+        .as_deref()
+        .or_else(|| config["web"]["token"].as_str())
         .context("не задан ключ панели")?;
     ensure!(!token.is_empty(), "пустой ключ панели");
     let mut url = url::Url::parse(&format!("http://{addr}/"))?;
@@ -83,7 +104,7 @@ fn main() -> Result<()> {
     if autostart {
         fleet.start(&config)?;
     }
-    let router = web::router(fleet.clone(), config, args.config);
+    let router = web::router_with_token(fleet.clone(), config, args.config, args.token);
     let server = runtime.spawn(async move { axum::serve(listener, router).await });
     let result = if desktop {
         desktop_window(url)

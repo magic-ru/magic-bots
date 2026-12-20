@@ -1,11 +1,28 @@
-//! Локальные справочные инструменты игрового клиента.
+//! Команды администрирования и проверки игрового клиента.
+mod atlas_export;
+mod chars;
+mod looks;
+mod probe;
+mod register;
+mod scout;
+mod spellbook;
 use serde_json::Value;
 
-pub fn run(args: &[String], _config: &Value) -> crate::Result<()> {
+pub fn run(args: &[String], config: &Value) -> crate::Result<()> {
     let Some(tool) = args.first().map(String::as_str) else {
-        anyhow::bail!("укажите инструмент: atlas или protocol");
+        anyhow::bail!(
+            "укажите инструмент: register, chars, spellbook, probe, scout, atlas или protocol"
+        );
     };
     match tool {
+        "register" => register::run(&args[1..], config),
+        "chars" => chars::run(&args[1..], config),
+        "probe" => probe::run(&args[1..], config),
+        "scout" => scout::run(&args[1..], config),
+        "spellbook" => spellbook::run(&args[1..], config),
+        "atlas" if args.get(1).is_some_and(|s| s.starts_with("-")) => {
+            atlas_export::run(&args[1..], config)
+        }
         "atlas" => atlas(args.get(1).map(String::as_str)),
         "protocol" => protocol(args.get(1).map(String::as_str)),
         other => anyhow::bail!("неизвестный инструмент: {other}"),

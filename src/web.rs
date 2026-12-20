@@ -22,12 +22,23 @@ struct App {
 }
 
 pub fn router(fleet: crate::fleet::Fleet, config: Value, path: PathBuf) -> Router {
-    let token = config
-        .get("web")
-        .and_then(|v| v.get("token"))
-        .and_then(Value::as_str)
-        .unwrap_or("")
-        .to_owned();
+    router_with_token(fleet, config, path, None)
+}
+
+pub fn router_with_token(
+    fleet: crate::fleet::Fleet,
+    config: Value,
+    path: PathBuf,
+    override_token: Option<String>,
+) -> Router {
+    let token = override_token.unwrap_or_else(|| {
+        config
+            .get("web")
+            .and_then(|v| v.get("token"))
+            .and_then(Value::as_str)
+            .unwrap_or("")
+            .to_owned()
+    });
     let app = App {
         fleet,
         config: Arc::new(Mutex::new(config)),
@@ -381,10 +392,10 @@ fn headers(r: &mut Response, c: Option<String>) {
     );
     r.headers_mut()
         .insert("referrer-policy", HeaderValue::from_static("no-referrer"));
-    if let Some(c) = c {
-        if let Ok(v) = HeaderValue::from_str(&c) {
-            r.headers_mut().insert(header::SET_COOKIE, v);
-        }
+    if let Some(c) = c
+        && let Ok(v) = HeaderValue::from_str(&c)
+    {
+        r.headers_mut().insert(header::SET_COOKIE, v);
     }
 }
 fn asset(p: &str) -> Option<(&'static [u8], &'static str)> {
