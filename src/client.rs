@@ -98,6 +98,10 @@ impl Client {
             .map(str::to_owned)
             .unwrap_or_else(|| id.to_string());
         c.request("GETCHARINFO", json!({"id":wire_id}))?;
+        if c.state["fight"] == true {
+            c.send("GETBATTLEINFO", json!({}))?;
+            c.send("CHARPOSITION", json!({}))?;
+        }
         Ok(c)
     }
     pub fn set_stop(&mut self, stop: Arc<AtomicBool>) {
@@ -196,12 +200,15 @@ impl Client {
             Some("CHANGEROOM") => {
                 self.send("GETROOM", json!({}))?;
                 self.send("GETBATTLEINFO", json!({}))?;
+                self.send("CHARPOSITION", json!({}))?;
             }
             Some("STARTFIGHT" | "ENDFIGHT") => {
                 self.send("GETROOM", json!({}))?;
             }
             Some("CHARROUND") if self.state["room_pending"] != true => {
                 self.send("CHARREADY", json!({}))?;
+                self.send("CHARPOSITION", json!({}))?;
+                self.send("GETCHARINFO", json!({"id":self.state["char"]["id"]}))?;
             }
             _ => {}
         }

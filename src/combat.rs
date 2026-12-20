@@ -22,8 +22,12 @@ impl Brain {
         client: &mut Client,
         _options: &Value,
         _human: &Value,
-        _events: &[Value],
+        events: &[Value],
     ) -> crate::Result<()> {
+        if events.iter().any(|e| e["type"] == "STARTFIGHT") {
+            self.last_round = 0;
+            self.cooling.clear();
+        }
         let state = &client.state;
         if state["fight"].as_bool() == Some(false) && state["battle"].is_null() {
             return Ok(());
@@ -46,6 +50,26 @@ impl Brain {
             return Ok(());
         }
         let round = crate::num(&state["round"]);
+        if events
+            .iter()
+            .rev()
+            .take_while(|e| e["type"] != "CHARROUND")
+            .any(|e| {
+                (e["type"] == "CHARMOVE" && crate::num(&e["result"]) == 141)
+                    || (e["type"] == "CHARABILITY" && crate::num(&e["result"]) != 190)
+            })
+        {
+            client.send("TURNFINISH", serde_json::json!({}))?;
+            client.state["my_turn"] = Value::Bool(false);
+            return Ok(());
+        }
+        // A charge can move the caster without a CHARMOVE acknowledgement.
+        if events.iter().any(|e| e["type"] == "CHARABILITY") {
+            client.request("CHARPOSITION", serde_json::json!({}))?;
+            if client.state["my_turn"] != true {
+                return Ok(());
+            }
+        }
         let fresh_turn = round != self.last_round;
         if fresh_turn {
             self.last_round = round;
@@ -56,8 +80,8 @@ impl Brain {
             client.ask_room()?;
         }
         let Some(me) = crate::state::my_cell(&client.state) else {
-            client.send("TURNFINISH", Value::Object(Default::default()))?;
-            client.state["my_turn"] = Value::Bool(false);
+            // CHARPOSITION can arrive just after the first CHARROUND. Keep the
+            // turn open so the next tick can act once the position is known.
             return Ok(());
         };
         let mut field = Field::from_room(&client.state["room"]);
@@ -86,16 +110,14 @@ impl Brain {
             })
             .collect();
         foes.sort_by_key(|(_, o, c)| {
-            let hp = crate::num(&o["stats"]["hp"]);
-            let max = crate::num(&o["stats"]["max_hp"]);
-            let share = if hp > 0 && max > 0 {
-                hp * 1000 / max
-            } else {
-                1000
-            };
+            let distance = distance(me, *c, true);
             (
-                i64::from(distance(me, *c, true)) * 1000 + share * 4,
-                distance(me, *c, true),
+                target_score(
+                    distance,
+                    crate::num(&o["stats"]["hp"]),
+                    crate::num(&o["stats"]["max_hp"]),
+                ),
+                distance,
             )
         });
         let Some((_, _, target)) = foes.first() else {
@@ -257,6 +279,15 @@ impl Brain {
     }
 }
 
+fn target_score(distance: i32, hp: i64, max_hp: i64) -> i64 {
+    let health_penalty = if hp > 0 && max_hp > 0 {
+        hp.saturating_mul(4000) / max_hp
+    } else {
+        4000
+    };
+    i64::from(distance) * 1000 + health_penalty
+}
+
 fn object_cell(o: &Value) -> Option<Cell> {
     crate::cell(&o["coords"])
         .or_else(|| crate::cell(&o["cell"]))
@@ -283,5 +314,13 @@ mod tests {
         );
         let points = aiming::aim_points(&a, (2, 2), &[(4, 2), (4, 3)], None);
         assert_eq!(aiming::covered(&a, (2, 2), points[0], &[(4, 2), (4, 3)]), 2);
+    }
+
+    #[test]
+    fn target_score_prioritizes_distance_and_then_missing_health() {
+        // A one-cell advantage outweighs a modest health difference.
+        assert!(target_score(2, 100, 100) <= target_score(3, 75, 100));
+        // At equal range, the wounded target is preferred.
+        assert!(target_score(2, 50, 100) < target_score(2, 100, 100));
     }
 }
